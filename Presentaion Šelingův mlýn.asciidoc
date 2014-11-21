@@ -13,6 +13,7 @@ https://github.com/fvacek/quickbox[https://github.com/fvacek/quickbox]
 === Pros
 * Qt is matured, cross-platform, well documented C++ framework
 * Qt is not just about widgets, there is also networking, databases, XML etc modules
+* Mobile devices support
 * C++ is imperative language, Qml declarative, we need both in our applications
 * Qml brings the scripting power to binary core
 * QML has seamless bounding to C++, you can start with Qml and run away to C++ if you will find Qml + JavaScript insufficient.
