@@ -10,11 +10,21 @@ https://github.com/fvacek/quickbox[https://github.com/fvacek/quickbox]
 * Plugin is a kind of sand-box
 
 == Why Qt, why QML
+=== Pros
 * Qt is matured, cross-platform, well documented C++ framework
 * Qt is not just about widgets, there is also networking, databases, XML etc modules
 * C++ is imperative language, Qml declarative, we need both in our applications
 * Qml brings the scripting power to binary core
 * QML has seamless bounding to C++, you can start with Qml and run away to C++ if you will find Qml + JavaScript insufficient.
+* Small change/fix in application doesn't require it's recompilation.
+
+=== Cons
+* There are some virtual functions overloading drawbacks when Qml componet is derived from C++ one
+* QMetaobject::invoke() have to be used for every virtual C++ function if it is supposed to be overloaded in Qml.
+* Qml objects created in C++ can have two possible ownerships, this can confuse newbies and make deallocation errors. Fortunately mostly covered by the framework library.
+* Qml/JavaScript is dynamically typed. C++ compiler does static code check during compilation, this kind of errors are not covered in Qml.
+
+=== What else
 * Java, Python, HTML5, NodeJS ??? why not but we have to choose one.
 
 == Architecture notes
@@ -52,8 +62,8 @@ https://github.com/fvacek/quickbox[https://github.com/fvacek/quickbox]
 * *FrameWork* - Application window, how it is visible from Qml
 * *PartWidget* - Plugin GUI component base
 * *DockWidget* - Main window dock widget base
-* *Label* - 
-* *LineEdit* - 
+* *Label* - Light Qml wrapper around QLabel + data awareness
+* *LineEdit* - same as the Label
 * *ComboBox* - 
 * *Splitter* - 
 * *ProgressBar* - 
