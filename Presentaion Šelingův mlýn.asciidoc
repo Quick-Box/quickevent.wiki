@@ -32,6 +32,7 @@ https://github.com/fvacek/quickbox[https://github.com/fvacek/quickbox]
 * Qml plugins only
 * Plugin dependence
 * Plugin can be Qml, C++, hybrid
+* Controller / Model / View everywhere
 
 === Plugin structure
 * Sub-directory in quickevent/plugins/qml containing Manifest.qml and main.qml
