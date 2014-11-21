@@ -1,0 +1,76 @@
+
+= Hello QuickBox
+
+https://github.com/fvacek/quickbox[https://github.com/fvacek/quickbox]
+
+== Mission
+* Application is just about tables, dialogs, reports. Nothing special.
+* Create components, handle them in Qml plug-ins
+* Qml+JavaScript is easy to learn comparing to C++, lot of contributors.
+* Plugin is a kind of sand-box
+
+== Why Qt, why QML
+* Qt is matured, cross-platform, well documented C++ framework
+* Qt is not just about widgets, there is also networking, databases, XML etc modules
+* C++ is imperative language, Qml declarative, we need both in our applications
+* Qml brings the scripting power to binary core
+* QML has seamless bounding to C++, you can start with Qml and run away to C++ if you will find Qml + JavaScript insufficient.
+* Java, Python, HTML5, NodeJS ??? why not but we have to choose one.
+
+== Architecture notes
+
+=== Database
+* Currently supported back-end is PostgreSql, client notification supported in Qt
+* Sqlite (MySql?) also planned
+* Qt drivers exist already
+* Something ORM-wise is part of quickbox, see: quickevent/plugins/qml/Event/DbSchema.qml
+
+=== Reports
+* Reports are defined also in Qml
+
+=== Application
+* Qml plugins only
+* Plugin dependence
+* Plugin can be Qml, C++, hybrid
+
+=== Plugin structure
+* Sub-directory in quickevent/plugins/qml containing Manifest.qml and main.qml
+* Manifest.qml - plugin registration (metadata), see libqf/libqfqmlwidgets/src/framework/pluginmanifest.h
+* main.qml - plugin instantiation, see libqf/libqfqmlwidgets/src/framework/plugin.h
+
+=== Main Qml components
+==== qf.core
+* *SqlQuery* - 
+* *SqlQueryBuilder* - helper to build SQL query strings
+* *TableModel* - data source for TableView
+* *DataDocument* - SQL persistent data object aka Competitor
+* *NetworkAccessManager* - QML networking
+* *NetworkReply* - HTTP request reply, see import from Oris
+
+==== qf.qmlwidgets
+* *FrameWork* - Application window, how it is visible from Qml
+* *PartWidget* - Plugin GUI component base
+* *DockWidget* - Main window dock widget base
+* *Label* - 
+* *LineEdit* - 
+* *ComboBox* - 
+* *Splitter* - 
+* *ProgressBar* - 
+* *Button* - 
+* *Frame* - GUI container with layout
+* *TableView* - GUI table
+* *TableViewToolBar* - 
+* *Action* - 
+* *Menu* - 
+* *MenuBar* - 
+* *ToolBar* - 
+* *StatusBar* - 
+* *Plugin* - 
+* *PluginManifest* - 
+* *DialogWidget* - 
+* *Dialog* - 
+* *ButtonBox* - 
+* *InputDialog* - 
+* *MessageBox* - 
+* *DataController* - 
+* *ReportViewWidget* - 
