@@ -33,6 +33,8 @@ https://github.com/fvacek/quickbox[https://github.com/fvacek/quickbox]
 * Data aware widgets 20%
 * Report framework 75%
 * QuickEvent application 20%, plugins Competitors, Start, Finish, Event
+* Card readout 90%
+* Strip printout 0%
 
 == What we need
 * More plugins, Speaker, multidays events, etc.
