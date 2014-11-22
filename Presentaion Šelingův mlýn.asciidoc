@@ -28,6 +28,17 @@ https://github.com/fvacek/quickbox[https://github.com/fvacek/quickbox]
 === What else
 * Java, Python, HTML5, NodeJS ??? why not but we have to choose one.
 
+== What do we have today
+* FrameWork 80%
+* Data aware widgets 20%
+* Report framework 75%
+* QuickEvent application 20%, plugins Competitors, Start, Finish, Event
+
+== What we need
+* More plugins, Speaker, multidays events, etc.
+* Localization to Czech
+* Documentation, DoxyGen, Tutorials, Example plugins 
+
 == Architecture notes
 
 === Database
