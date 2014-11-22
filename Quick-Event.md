@@ -1,1 +1,1 @@
-HOWTO
+[HowTo](HowTo)
