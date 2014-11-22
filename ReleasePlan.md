@@ -1,1 +1,1 @@
-M1 - First beta release Mach 2015
+M1 - First beta release March 2015
