@@ -2,6 +2,8 @@
 
 QuickBox is a set of aplications to organize the Orienteering Events.
 
-It is still in a very early stage, first beta release is planed for September 2014, so stay tuned.
+It is still in a very early stage, first beta release (mile-stone M1) is planed for March 2015, so stay tuned.
 
 [WishList](WishList)
+
+[Release Plan](ReleasePlan)
