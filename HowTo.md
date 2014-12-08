@@ -1,4 +1,9 @@
 # QuickBox environment setup step by step  
+
+**_Notice:_**  
+_1. Even for the 64-bit Win OS use the 32-bit Qt framework a DB. Otherwise there is an incompatibility in DB access._  
+_2. Windows 8 Home edition does not support PostgreSQL._  
+
 ## A. Qt Framework
 1. Use the installation package http://www.qt.io/download-open-source/# (qt-opensource-windows-x86-1.6.0-6-online.exe)  
 2. QT setup options check only(for 64-bit system) (visible in Qt\MaintenanceTool.exe):  
