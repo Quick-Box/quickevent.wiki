@@ -1,0 +1,1 @@
+There is an error when creating DB schema. There must be defined the name of the event lowercase. Upper case name cause and allplication error and fail.
