@@ -52,7 +52,4 @@ b.	into _D:\GIT\build-quickbox-Desktop_Qt_Qt_Version_MinGW_32bit-Release\bin\div
 ## G.	Add windows system PATH (example):  
 1.	_D:\Qt\5.4\mingw491_32\bin;_  
 2.	_D:\Qt\Tools\mingw491_32\bin;_  
-3.	_C:\Program Files (x86)\PostgreSQL\9.3\bin_  
- 
-## H.	Create branch in GIT – SSH key 
-**Description Fanda**  
+3.	_C:\Program Files (x86)\PostgreSQL\9.3\bin_    
