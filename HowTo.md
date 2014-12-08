@@ -1,5 +1,4 @@
-# Step by step QuickBox environment setup
- 
+# QuickBox environment setup step by step  
 ## A. Qt Framework
 1. Use the installation package http://www.qt.io/download-open-source/# (qt-opensource-windows-x86-1.6.0-6-online.exe)  
 2. QT setup options check only(for 64-bit system) (visible in Qt\MaintenanceTool.exe):  
