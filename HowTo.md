@@ -37,3 +37,18 @@ b.	All other – default setting
 a.	Source https://github.com/fvacek/quickbox  
 b.	Destination ex.: _D:\GIT\quickbox_  
 
+## F.	After 1. compilation copy plugins, css into compiled directory (examples):  
+1.	**Plugins:**  
+a.	From _D:\GIT\quickbox\quickevent\plugins\qml_  
+b.	into _ D:\GIT\build-quickbox-Desktop_Qt_Qt_Version_MinGW_32bit-Release\bin\divers\quickevent\plugins_  
+2.	**Css:**
+a.	From _D:\GIT\quickbox\quickevent\style_  
+b.	into _D:\GIT\build-quickbox-Desktop_Qt_Qt_Version_MinGW_32bit-Release\bin\divers\quickevent\style_  
+ 
+## G.	Add windows system PATH (example):  
+1.	_D:\Qt\5.4\mingw491_32\bin;_  
+2.	_D:\Qt\Tools\mingw491_32\bin;_  
+3.	_C:\Program Files (x86)\PostgreSQL\9.3\bin_  
+ 
+## H.	Create branch in GIT – SSH key 
+**Description Fanda**  
