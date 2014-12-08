@@ -30,4 +30,10 @@ d.	Stack Builder – skip = Uncheck
 a.	Check - Check Additional Icons  
 b.	All other – default setting  
 
+## E.	Quickbox project download:  
+1.	Start GIT GUI  
+2.	Create new repository – local repository path  
+3.	Clone repository  
+a.	Source https://github.com/fvacek/quickbox  
+b.	Destination ex.: _D:\GIT\quickbox_  
 
