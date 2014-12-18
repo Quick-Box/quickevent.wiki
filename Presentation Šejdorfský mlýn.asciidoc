@@ -3,6 +3,11 @@
 
 https://github.com/fvacek/quickbox[https://github.com/fvacek/quickbox]
 
+== Videos from presentation
+* https://www.youtube.com/watch?v=tw4KIFVgQmg
+* https://www.youtube.com/watch?v=JBDqoryxkn4
+* https://www.youtube.com/watch?v=zWCylBhJFb4 
+
 == Mission
 * Application is just about tables, dialogs, reports. Nothing special.
 * Create components, handle them in Qml plug-ins
