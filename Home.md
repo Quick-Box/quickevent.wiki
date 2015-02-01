@@ -7,3 +7,5 @@ It is still in a very early stage, first beta release (mile-stone M1) is planed 
 [WishList](WishList)
 
 [Release Plan](ReleasePlan)
+
+[Other Open Source Implementations]
