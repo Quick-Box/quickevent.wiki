@@ -1,1 +1,3 @@
-[HowTo](HowTo)
+[[HowTo]]
+
+[[Developers guide]]
