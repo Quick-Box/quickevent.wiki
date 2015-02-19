@@ -12,3 +12,12 @@ S touto verzí by mělo být možno uspořádat závod jednotlivců na normáln�
 7. Tisk mezičasů  
 8. Generování a tisk výsledků  
 9. Export pro ORIS  
+
+# Červenec 2015 - M2 - Vícedenní
+Uspořádání vícedenních závodů - vícedenní, víkendové
+
+# Září/říjen 2015 - M3 - Štafety
+Možnost pořádat štafety
+
+# zima 2015/2016 - M4 - další typy závodu
+Možnost použití jiného typu závodu, jako např. motýlek, freeorder, scorelauf ...
