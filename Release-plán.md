@@ -14,10 +14,19 @@ S touto verzí by mělo být možno uspořádat závod jednotlivců na normáln�
 9. Export pro ORIS  
 
 # Červenec 2015 - M2 - Vícedenní
-Uspořádání vícedenních závodů - vícedenní, víkendové (včetně návaznosti nedělního závodu na sobotní)
+Možnost uspořádání vícedenních závodů - vícedenní, víkendové (včetně návaznosti nedělního závodu na sobotní)
+### Co bude obsahovat
+1. Návaznost nedělní startovky na sobotních výsledcích
+2. Handicapový start na poslední etapě
+3. Vylepšené generování startovky - spravedlivé rozložení startovky pro vícedenní závody
 
-# Září/říjen 2015 - M3 - Štafety
-Možnost pořádat štafety
+# Září/říjen 2015 - M3 - Štafety, komentátor
+Možnost pořádat štafety a použití komentátora
+### Co bude obsahovat
+1. Správa běžců ve štafetě
+2. Import tratí pro štafety
+2. Možnost komentovat závod z vybraného počítače
 
 # zima 2015/2016 - M4 - další typy závodu
 Možnost použití jiného typu závodu, jako např. motýlek, freeorder, scorelauf ...
+
