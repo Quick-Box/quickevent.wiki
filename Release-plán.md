@@ -14,7 +14,7 @@ S touto verzí by mělo být možno uspořádat závod jednotlivců na normáln�
 9. Export pro ORIS  
 
 # Červenec 2015 - M2 - Vícedenní
-Uspořádání vícedenních závodů - vícedenní, víkendové
+Uspořádání vícedenních závodů - vícedenní, víkendové (včetně návaznosti nedělního závodu na sobotní)
 
 # Září/říjen 2015 - M3 - Štafety
 Možnost pořádat štafety
