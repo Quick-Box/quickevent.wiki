@@ -14,7 +14,7 @@ Band is used to repeatedly print its Detail for all the data records
 Properties
 ### property bool createFromData  
 If it is set to true, all the necessary children are created from data supplied by model. Convenient for tables prototyping. 
-```
+```qml
 Band {
 	modelData: "card"
 	createFromData: true
