@@ -1,4 +1,4 @@
 # Developers guide
 
-* [QML Reports](QmlReportsDeveloperGuide)
+* [QML Reports](Qml Reports Developer Guide)
 * [Quick Event](QuickEventDeveloperGuide)
