@@ -1,3 +1,2 @@
 [[HowTo]]
 
-[[Developers guide]]
