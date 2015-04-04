@@ -1,3 +1,3 @@
 # Developers guide
 
-* [[Application profiles]]
+* [Quick Event](QuickEventDeveloperGuide)
