@@ -1,2 +1,2 @@
-[[HowTo]]
+[[Drawing Tool]]
 
