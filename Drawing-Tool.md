@@ -1,1 +1,1 @@
-.
+![Drawing Tool](https://cloud.githubusercontent.com/assets/4949019/7281248/a1eb6d80-e928-11e4-85aa-9f912b8b6edc.png)
