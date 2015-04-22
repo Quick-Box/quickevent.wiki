@@ -1,1 +1,3 @@
 # Users Guide
+
+[[Quick Event]]
