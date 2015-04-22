@@ -8,8 +8,6 @@ It is still in a very early stage, first beta release (mile-stone M1) is planed 
 
 [Release Plan](ReleasePlan)
 
-[[Quick Event]]
-
 [Other Open Source Implementations](OtherOpenSourceImplementations)
 
 [[Developers Guide]]
