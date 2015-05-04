@@ -15,6 +15,9 @@ S touto verzí by mělo být možno uspořádat závod jednotlivců na normáln�
 
 # Červenec 2015 - M2 - Vícedenní
 Možnost uspořádání vícedenních závodů - vícedenní, víkendové (včetně návaznosti nedělního závodu na sobotní)
+
+**HSH Vysočina Cup 2015 se bude pořádat na tomto SW.**
+
 ### Co bude obsahovat
 1. Návaznost nedělní startovky na sobotních výsledcích
 2. Handicapový start na poslední etapě
