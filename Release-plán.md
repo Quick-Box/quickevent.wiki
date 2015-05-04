@@ -4,7 +4,7 @@ S touto verzí by mělo být možno uspořádat závod jednotlivců na normáln�
 1. Import závodu z ORISu  - **HOTOVO** 
   1. Import kategorií a tratí  - **HOTOVO**  
   1. Import přihlášených závodníků  - **HOTOVO**  
-1. Správa závodu - úprava kategorií a tratí, úprava dat o závodě  
+1. Správa závodu - úprava kategorií a tratí, úprava dat o závodě - **80%**
 1. Správa závodníků - jejich úprava (jméno, čip, kategorie ...)  - **HOTOVO**  
 1. Nalosování závodníků v kategorii a kontrola losování   - **90%** 
 1. Tisk startovek  
