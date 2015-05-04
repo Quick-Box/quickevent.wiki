@@ -4,14 +4,14 @@ S touto verzí by mělo být možno uspořádat závod jednotlivců na normáln�
 1. Import závodu z ORISu  - **HOTOVO** 
   1. Import kategorií a tratí  - **HOTOVO**  
   1. Import přihlášených závodníků  - **HOTOVO**  
-2. Správa závodu - úprava kategorií a tratí, úprava dat o závodě  
-3. Správa závodníků - jejich úprava (jméno, čip, kategorie ...)  - **HOTOVO**  
-4. Nalosování závodníků v kategorii a kontrola losování  
-5. Tisk startovek  
-6. Vyčítání čipů   - **HOTOVO** 
-7. Tisk mezičasů   - **HOTOVO** 
-8. Generování a tisk výsledků  
-9. Export pro ORIS  
+1. Správa závodu - úprava kategorií a tratí, úprava dat o závodě  
+1. Správa závodníků - jejich úprava (jméno, čip, kategorie ...)  - **HOTOVO**  
+1. Nalosování závodníků v kategorii a kontrola losování  
+1. Tisk startovek  
+1. Vyčítání čipů   - **HOTOVO** 
+1. Tisk mezičasů   - **HOTOVO** 
+1. Generování a tisk výsledků  
+1. Export pro ORIS  
 
 # Červenec 2015 - M2 - Vícedenní
 Možnost uspořádání vícedenních závodů - vícedenní, víkendové (včetně návaznosti nedělního závodu na sobotní)
