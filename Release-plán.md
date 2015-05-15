@@ -7,7 +7,7 @@ S touto verzí by mělo být možno uspořádat závod jednotlivců na normáln�
 1. Správa závodu - úprava kategorií a tratí, úprava dat o závodě - **80%**
 1. Správa závodníků - jejich úprava (jméno, čip, kategorie ...)  - **HOTOVO**  
 1. Nalosování závodníků v kategorii a kontrola losování   - **90%** 
-1. Tisk startovek  - **jenom podle oddilu** 
+1. Tisk startovek  - **jenom podle kategorii** 
 1. Vyčítání čipů   - **HOTOVO** 
 1. Tisk mezičasů   - **HOTOVO** 
 1. Generování a tisk výsledků  
