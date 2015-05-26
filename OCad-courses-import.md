@@ -1,0 +1,1 @@
+Only V8 format is supported currently. Other formats doesn't contain courses information.
