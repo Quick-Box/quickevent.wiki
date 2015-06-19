@@ -2,16 +2,16 @@
 S touto verzí by mělo být možno uspořádat závod jednotlivců na normální trati (ne motýlky, volné pořadí ..).  
 ### Co bude obsahovat  
 1. Import závodu z ORISu  - **HOTOVO** 
-  1. Import kategorií a tratí  - **HOTOVO**  
+  1. Import kategorií a tratí  - zatím jen formát OCad V8 **HOTOVO**  
   1. Import přihlášených závodníků  - **HOTOVO**  
 1. Správa závodu - úprava kategorií a tratí, úprava dat o závodě - **80%**
 1. Správa závodníků - jejich úprava (jméno, čip, kategorie ...)  - **HOTOVO**  
 1. Nalosování závodníků v kategorii a kontrola losování   - **HOTOVO** 
-1. Tisk startovek  - **jenom podle kategorii** 
+1. Tisk startovek  - **HOTOVO** 
 1. Vyčítání čipů   - **HOTOVO** 
 1. Tisk mezičasů   - **HOTOVO** 
-1. Generování a tisk výsledků  
-1. Export pro ORIS  
+1. Generování a tisk výsledků - (zatim jen jednodenní závody) **HOTOVO** 
+1. Export pro ORIS - IOF XML v2.3 **HOTOVO** 
 
 # Červenec 2015 - M2 - Vícedenní
 Možnost uspořádání vícedenních závodů - vícedenní, víkendové (včetně návaznosti nedělního závodu na sobotní)
