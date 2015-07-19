@@ -23,6 +23,8 @@ Možnost uspořádání vícedenních závodů - vícedenní, víkendové (včet
 2. Handicapový start na poslední etapě
 3. Vylepšené generování startovky - spravedlivé rozložení startovky pro vícedenní závody
 
+**Data z HSH 2015 - pg_dump** [hsh2015.sql](https://gist.github.com/fvacek/be711d6ff4f3a1a40c45)
+
 # Září/říjen 2015 - M3 - Štafety, komentátor
 Možnost pořádat štafety a použití komentátora
 ### Co bude obsahovat
