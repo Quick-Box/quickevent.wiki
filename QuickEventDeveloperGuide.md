@@ -1,3 +1,4 @@
 # Quick Event Developer Guide
 
-[[Application profiles]]
+* [[Application profiles]]
+* [[Debugging QuickEvent]]
