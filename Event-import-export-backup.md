@@ -1,0 +1,13 @@
+# Event import/export/backup
+
+* Single file events (.qbe extension) are SQLite files. They can be used for backup purposes.
+* SQL events can be exported to *.qbe file.
+* qbe file can be imported as SQL event
+
+## Event backup
+* single file - copy qbe file
+* SQL server - __File/Event/Export event__, export event to qbe file
+
+## Event restore
+* single file - open qbe file
+* SQL server - __File/Event/Import event__, import qbe file when connected to SQL server. Currently open event is not rewritten by imported data, the new event is create and open after successful import.
