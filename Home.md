@@ -1,6 +1,6 @@
 # Welcome to the quickbox wiki!
 
-QuickBox is a set of aplications to organize the Orienteering Events.
+**QuickBox is a set of aplications to organize the Orienteering Events.**
 
 We have reached beta milestone. Single and multi days events can be organized currently. Tester feedback is very appreciated, so feel free to organize your trainings or bigger events on our QuickEvent application.
 
