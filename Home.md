@@ -2,7 +2,7 @@
 
 **QuickBox is a set of aplications to organize the Orienteering Events.**
 
-We have reached the beta milestone. Single and multi days events can be organized currently. Tester feedback is very appreciated, so feel free to organize your trainings or events on our QuickEvent application. File releases are available on [Releases page](https://github.com/fvacek/quickbox/releases)
+We have reached the beta milestone. Single and multi days events can be organized currently. Tester feedback is very appreciated, so feel free to organize your trainings or events on our QuickEvent application. File releases are available on the [Releases page](https://github.com/fvacek/quickbox/releases)
 
 There are two modes:
 
