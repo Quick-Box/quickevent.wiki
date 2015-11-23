@@ -1,4 +1,4 @@
-# Welcome to the quickbox wiki!
+# Welcome to the QuickBox wiki!
 
 **QuickBox is a set of aplications to organize the Orienteering Events.**
 
