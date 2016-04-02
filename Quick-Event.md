@@ -1,5 +1,6 @@
 * [[Drawing Tool]]
 * [[OCad courses import]]
+* [[SportIdent reading]]
 * [[Receipts|user-guide-receipts]]
 * [[Event import export backup]]
 * [[FAQ]]
