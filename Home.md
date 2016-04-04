@@ -7,7 +7,7 @@ We have reached the beta milestone. Single and multi days events can be organize
 There are two modes:
 
 * Single user with SQLite backup.
-* Multiuser with Postgre SQL backup. You have to install & configure Postgre SQL on your own in this case.
+* Multiuser with Postgre SQL backup. You have to [install & configure Postgre SQL](HowTo---QuickBox-setup) on your own in this case.
 * You can migrate your event from SQLite to Postgres and vice versa whenever you need.
 
 Happy testing!
