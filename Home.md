@@ -14,7 +14,7 @@ Happy testing!
 
 [WishList](WishList)
 
-[Release Plan](ReleasePlan)
+[Release Plan](Release-Plan)
 
 [Other Open Source Implementations](OtherOpenSourceImplementations)
 
