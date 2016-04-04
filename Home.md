@@ -13,7 +13,7 @@ There are two modes:
 Happy testing!
 
 Useful links:
-* [[Users Guide]]
+* [QuickEvent Users Guide](Quick-Event)
 * [[Developers Guide]]
 * [WishList](WishList)
 * [Release Plan](Release-Plan)
