@@ -3,7 +3,7 @@
 * [[SportIdent reading]]
 * [[Receipts|user-guide-receipts]]
 * [[Event import export backup]]
-* [[FAQ]]
+* [FAQ](Users-Guide-QuickEvent-FAQ)
 
 ## Installation
 ### Linux
