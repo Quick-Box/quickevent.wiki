@@ -12,12 +12,12 @@ There are two modes:
 
 Happy testing!
 
+[[Users Guide]]
+
+[[Developers Guide]]
+
 [WishList](WishList)
 
 [Release Plan](Release-Plan)
 
 [Other Open Source Implementations](OtherOpenSourceImplementations)
-
-[[Developers Guide]]
-
-[[Users Guide]]
