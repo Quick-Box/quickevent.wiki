@@ -12,6 +12,8 @@ There are two modes:
 
 Happy testing!
 
+Useful links:
+
 * [[Users Guide]]
 * [[Developers Guide]]
 * [WishList](WishList)
