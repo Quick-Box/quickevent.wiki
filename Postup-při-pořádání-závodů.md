@@ -1,0 +1,81 @@
+Založit závod v ORISu
+=====================
+
+- Ředitel závodu sepíše rozpis, založí závod
+- Zpracovatel (dle rozpisu) vyplní kategorie, termíny, ostatní údaje, přiloží rozpis
+
+Dále vše v QuickEvent, není-li uvedeno jinak
+============================
+
+Zadání závodu
+-------------
+
+- import závodu z ORISu: Soubor / Import / ORIS / vybrat závod
+- import tratí (Courses), nejlépe přímo z OCADu (určitě funguje OCAD IOF-XML verze 2).
+ - pokud nesouhlasí kategorie (např. T6 místo T), nejlépe opravit v ORISu a založit závod znovu
+- nastavit datum a čas startu: kliknout na Aktuální etapa E1, pak na ozubená kolečka
+
+Příprava startovek
+------------------
+
+- kategoriím s volným startem (T, P, HDR) nastavit Interval 0 a zamknout DL (Draw Lock - zámek losování)
+- ostatním nastavit interval 3 nebo podle požadavků závodů
+- přidat do všech kategorií s losovaným startem dostatečný počet vakantů (every 5)
+- zkontrolovat v Úseky/Etapy Nastavení losování / Drawing / Classes Layout pořadí kategorií (např. pro NOB mladší dříve)
+- kategoriím, po kterých na stejné trati ještě někdo startuje, dát na konec 2 vakanty
+- nastavit offsety pro sloty tak, aby stejné 1. kontroly měly různý offset (0, 1, 2), jinak jsou označené červeně (porušení pravidel)
+- posunout některé sloty, aby se rovnoměrněji využil startovací čas
+- (případně) podle poznámek vyhovět požadavkům na start. přehazovat závodníky v rámci kategorie, přiom pozor, aby nestartovali ze stejného klubu za sebou
+- zadat počty map pro kategorie
+- Pokud se něco v losování pokazí a chceme losovat znovu, odškrtnout v "Kategorie" losovaným kategoriím DL
+- zveřejnit startovky
+ - pro ORIS zatím nejvhodnější formát tisk do PDF bez stránkování
+ - pro web udělat export do HTML, otevřít v prohlížeči a zkopírovat do WYSIVYG editoru (WebNode apod).
+  - odmazat hlavičku vč. linků na oddíly/kategorie (nefungují)
+
+
+Příprava kontrol před závodem
+-----------------------------
+
+Zkontrolovat kontroly, nastavit čas (SportIdent.Config+)
+
+- zrušit u vyčítací krabičky Legacy protocol 
+- dříve se muselo ještě vyčítací krabičku nastavit do Auto Send (jinak nastávaly chyby `DriverInfo: <ERR> RX data timeout`), ale to už je snad opraveno
+
+Prezentace
+----------
+- V režimu Závodníci vkládat pomocí Vlož řádek
+ - při vkládání do losovaných kategorií přidělit i čas kliknutím na "Startovní časy". Vakanty se poznají podle toho, že za nimi je další řádek zelený.
+- kdo má půjčený čip, zaškrtnout mu PČ
+- po skončení prezentace vytisknout aktualizované startovky (po kategoriích a pro startéry) a poslat na start
+
+Vlastní závod
+-------------
+- ověřit, jestli funguje vyčítání a tisk
+ - vzít libovolný čip, skoro určitě bude v sobě mít nějaká data z minulého závodu
+ - ověřit přes SportIdent komunikaci s vyčítací krabičkou, zkontrolovat, zda je Auto Send
+ - ve Vyčítání čipů nastavit číslo portu
+ - zapnout ve Vyčítání čipů Automatické obnovování
+ - zapnout v Mezičasy Automatický tisk
+ - zasunout čip, měl by se vyčíst (s chybou, jako neznámý závodník) a vytisknout lísteček
+
+- ... a pak si dát nohy na stůl a kochat se, jak všechno krásně funguje
+
+- když se ozve chyba, řešit (chybně zadané číslo čipu, nezadaný závodník)
+ - po zadání vyčíst čip znovu, nebo zadat z "Úseky/Etapy" "Nahrát časy z čipu ve vybraných řádcích"
+- když se ozve tramvaj, připomenout vrácení čipu
+ - po vrácení zaškrtnout ČV
+
+Tisk výsledků během závodů
+--------------------------
+Používat okno "Event statistics"
+- vybrat kategorie, které chceme vytisknout, řídit se hlavně dle "New results"
+- exportovat z pořádacícho počítače QBE soubor domů, aby byl dostupný dříve, než se počítač zase nainstaluje
+- zatím (verze 1.0.1) je nutno si pro kategorie ručně spočítat NS (nestartoval), jakmile je Not finished = NS, kategorie je uzavřená
+
+Zveřejnění výsledků
+-------------
+- Úseky/Etapy / Export / Results / IOF XML 2.3
+ - nahrát do ORISu přes Akce / Nahrát výsledky
+
+
