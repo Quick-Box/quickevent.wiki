@@ -18,7 +18,7 @@ sudo aptitude install libpq-dev
 ## Create Postgres database
 ```sql
 CREATE USER quickevent_admin_user_name PASSWORD 'good_password';
-CREATE DATABASE quickevent OWNER quickevent_admin_user_name
+CREATE DATABASE quickevent OWNER quickevent_admin_user_name;
 ```
 
 
