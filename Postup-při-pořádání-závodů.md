@@ -45,7 +45,7 @@ Zkontrolovat kontroly, nastavit čas (SportIdent.Config+)
 Prezentace
 ----------
 - V režimu Závodníci vkládat pomocí Vlož řádek
- - při vkládání do losovaných kategorií přidělit i čas kliknutím na "Startovní časy". Vakanty se poznají podle toho, že za nimi je další řádek zelený.
+ - při vkládání do losovaných kategorií přidělit i čas kliknutím na "Startovní časy". Pokud seřadíme řádky podle startovního času, tak se vakanty se poznají podle toho, že závodník za nimi je zelený - vakant samotný v tomto přehledu vidět není.
 - kdo má půjčený čip, zaškrtnout mu PČ
 - po skončení prezentace vytisknout aktualizované startovky (po kategoriích a pro startéry) a poslat na start
 
