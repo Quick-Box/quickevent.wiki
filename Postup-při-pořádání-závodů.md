@@ -71,7 +71,7 @@ Tisk výsledků během závodů
 Používat okno "Event statistics"
 - vybrat kategorie, které chceme vytisknout, řídit se hlavně dle "New results"
 - až se vrátí od startérů zápis, kdo odstrartoval, nastavit těm, kdo na start nepřišli, příznak Off race, aby se nepočítali jako Not finished a bylo vidět, jaké kategorie už je možné uzavřít. K tomu je nutno nejprve nad tabulkou v části Úseky/Etapy povolit Show off-race
-- když je vše hotovo, než počítač odpojíme a uklidíme, exportovat z pořádacícho počítače QBE soubor na flashku, aby se nemuselo se zveřejněním výsledků čekat na zapojení toho počítače, ale dalo se to udělat z jiného (a je to i dobrá záloha, aby se výsledky neztratily, kdyby se třeba s počítačem během stěhování něco stalo)
+- když je vše hotovo, než počítač odpojíme a uklidíme, exportovat z pořádacího počítače QBE soubor na flashku, aby se nemuselo se zveřejněním výsledků čekat na zapojení toho počítače, ale dalo se to udělat z jiného (a je to i dobrá záloha, aby se výsledky neztratily, kdyby se třeba s počítačem během stěhování něco stalo)
 
 Zveřejnění výsledků
 -------------
