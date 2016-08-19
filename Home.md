@@ -14,6 +14,7 @@ Happy testing!
 
 Useful links:
 * [[QuickEvent Users Guide]]
+* [[QuickEvent successful stories]]
 * [[Developers Guide]]
 * [WishList](WishList)
 * [Release Plan](Release-Plan)
