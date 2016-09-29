@@ -21,4 +21,7 @@ CREATE USER quickevent_admin_user_name PASSWORD 'good_password';
 CREATE DATABASE quickevent OWNER quickevent_admin_user_name;
 ```
 
+## Allow connection to postgres from remote hosts
+
+
 
