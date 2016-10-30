@@ -6,11 +6,9 @@ We have reached the beta milestone. Single and multi days events can be organize
 
 There are two modes:
 
-* Single user with SQLite backup.
-* Multiuser with Postgre SQL backup. You have to [install & configure Postgre SQL](HowTo---QuickBox-setup) on your own in this case.
+* Single user with SQLite sql storage.
+* Multiuser with Postgre SQL storage and SQLite backup. You have to [install & configure Postgre SQL](HowTo---QuickBox-setup) on your own in this case.
 * You can migrate your event from SQLite to Postgres and vice versa whenever you need.
-
-Happy testing!
 
 Useful links:
 * [[QuickEvent Users Guide]]
@@ -18,3 +16,4 @@ Useful links:
 * [WishList](WishList)
 * [Release Plan](Release-Plan)
 * [Other Open Source Implementations](OtherOpenSourceImplementations)
+* [[List of events organized using the QuickEvent]]
