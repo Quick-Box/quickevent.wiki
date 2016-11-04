@@ -2,6 +2,7 @@
 
 ## [QuickEvent ver 1.0.11](https://github.com/fvacek/quickbox/releases/tag/QE-1.0.11)
 * Oblastní žebříček Choceň [Oris](http://oris.orientacnisporty.cz/Zavod?id=3405), [qbe](https://github.com/fvacek/quickbox/releases/download/QE-1.0.11/chc2016.qbe)
+* Oblastní žebříčky, 22. a 23. 10. 2016, Hájetínská louka a Ládví [Oris](http://oris.orientacnisporty.cz/Zavod?id=3416) (nepotvrzeno, zapsal lpechacek)
 
 
 ## [QuickEvent ver 1.0.9](https://github.com/fvacek/quickbox/releases/tag/QE-1.0.9)
