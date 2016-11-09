@@ -35,3 +35,6 @@ každý krok zvlášť 1. tvorba uživatele 2. tvorba databáze;
 **3. Upravit konfigurační soubory PostgreSQL**;
 nutné upravit oba soubory;
 ![úprava konfiguračních souborů](https://lh3.googleusercontent.com/ONRanALK-CL76bE4EwfnD56shmOFV-8vdAkRZC_eEz2-HQ7duNOXM7tOw0xMXI7r9dmxccINxLZ2AAk=w1366-h634-rw)
+
+Odkaz na screenshoty v plném rozlišení:
+https://drive.google.com/drive/folders/0B56YqpPW0Qu1VEZIajdmRmNYajg?usp=sharing
