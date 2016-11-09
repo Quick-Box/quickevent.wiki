@@ -23,7 +23,8 @@ CREATE DATABASE quickevent OWNER quickevent_admin_user_name;
 
 ## Allow connection to postgres from remote hosts
 
-**Windows (nutno instalovat PG admin)**;
+Nastavení pro síťové zapojení QuickEventu
+**Windows (nutno instalovat PG admin)**
 **1. Povolit odchozí pravidlo pro port PostgreSQL**;
 
 ![firewall setting](https://lh3.googleusercontent.com/c2P3twseiM9QordYe1agA37RW731HjWmKwnCRpmQbdweD9PM-KDM5JgJa_a6P_1r3p_sx8Y4sblar6A=w1366-h634-rw);
