@@ -1,4 +1,6 @@
 # List of events organized using the QuickEvent
+## [QuickEvent ver 1.0.12](https://github.com/fvacek/quickbox/releases/tag/QE-1.0.12)
+* Oblastní žebříček LV OSN [Oris](http://oris.orientacnisporty.cz/Zavod?id=3414), [qbe](https://github.com/fvacek/quickbox/issues/230)
 
 ## [QuickEvent ver 1.0.11](https://github.com/fvacek/quickbox/releases/tag/QE-1.0.11)
 * Oblastní žebříček Choceň [Oris](http://oris.orientacnisporty.cz/Zavod?id=3405), [qbe](https://github.com/fvacek/quickbox/releases/download/QE-1.0.11/chc2016.qbe)
