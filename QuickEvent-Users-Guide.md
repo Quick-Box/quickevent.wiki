@@ -1,3 +1,4 @@
+[[https://github.com/fvacek/quickbox/blob/master/quickevent/app/src/images/quickevent64.png|alt=QE64]]
 * [[Drawing Tool]]
 * [[OCad courses import]]
 * [[SportIdent reading]]
@@ -27,8 +28,6 @@ Nastavení pro síťové zapojení QuickEventu
 **Windows (nutno instalovat PG admin)**
 **1. Povolit odchozí pravidlo pro port PostgreSQL**;
 
-[[https://github.com/fvacek/quickbox/blob/master/quickevent/app/src/images/quickevent64.png|alt=QE64]]
-[[https://github.com/fvacek/quickbox.wiki/images/qe/QUE_FIREWALL.png|alt=firewall settings]]
 ![firewall settings](images/qe/QUE_FIREWALL.png)
 
 **2. Vytvořit Databázi QuickEvent pomocí SQL dotazu**;
