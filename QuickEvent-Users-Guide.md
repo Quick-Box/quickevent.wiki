@@ -28,7 +28,7 @@ Nastavení pro síťové zapojení QuickEventu
 **1. Povolit odchozí pravidlo pro port PostgreSQL**;
 
 [[https://github.com/fvacek/quickbox/blob/master/quickevent/app/src/images/quickevent64.png|alt=QE64]]
-[[https://github.com/fvacek/quickbox.wiki/blob/master/images/qe/QUE_FIREWALL.png|alt=firewall settings]]
+[[https://github.com/fvacek/quickbox.wiki/images/qe/QUE_FIREWALL.png|alt=firewall settings]]
 ![firewall settings](https://github.com/fvacek/quickbox.wiki/images/qe/QUE_FIREWALL.png)
 
 **2. Vytvořit Databázi QuickEvent pomocí SQL dotazu**;
