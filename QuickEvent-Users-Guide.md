@@ -27,6 +27,7 @@ Nastavení pro síťové zapojení QuickEventu
 **Windows (nutno instalovat PG admin)**
 **1. Povolit odchozí pravidlo pro port PostgreSQL**;
 
+![Firewall settings](https://drive.google.com/file/d/0B56YqpPW0Qu1UVpTME1RV1BsSUE/view?usp=sharing)
 [firewall setting](https://drive.google.com/file/d/0B56YqpPW0Qu1UVpTME1RV1BsSUE/view?usp=sharing);
 
 **2. Vytvořit Databázi QuickEvent pomocí SQL dotazu**;
