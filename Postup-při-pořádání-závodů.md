@@ -41,6 +41,7 @@ Zkontrolovat kontroly, nastavit čas (SportIdent.Config+)
 
 - zrušit u vyčítací krabičky Legacy protocol 
 - dříve se muselo ještě vyčítací krabičku nastavit do Auto Send (jinak nastávaly chyby `DriverInfo: <ERR> RX data timeout`), ale to už je snad opraveno
+- zrušit volbu SI-cards 6 with 192 punches, u všech kontrol i u vyčítací krabičky, jinak způsobuje chybu vyčítání. Projevuje se to tak, ze čip je načten, ale nejsou tam mezičasy. Průběh kontrolami a výsledný čas je vyhodnocen správně.
 
 Prezentace
 ----------
