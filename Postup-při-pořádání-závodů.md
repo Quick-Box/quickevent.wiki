@@ -25,13 +25,16 @@ Příprava startovek
 - kategoriím, po kterých na stejné trati ještě někdo startuje, dát na konec 2 vakanty
 - nastavit offsety pro sloty tak, aby stejné 1. kontroly měly různý offset (0, 1, 2), jinak jsou označené červeně (porušení pravidel)
 - posunout některé sloty, aby se rovnoměrněji využil startovací čas
-- (případně) podle poznámek vyhovět požadavkům na start. přehazovat závodníky v rámci kategorie, přiom pozor, aby nestartovali ze stejného klubu za sebou
+- (případně) podle poznámek vyhovět požadavkům na start. přehazovat závodníky v rámci kategorie, přitom pozor, aby nestartovali ze stejného klubu za sebou
+- časy závodníků jdou přesouvat pomocí metody drag'n'drop v rámci kategorie
 - zadat počty map pro kategorie
 - Pokud se něco v losování pokazí a chceme losovat znovu, odškrtnout v "Kategorie" losovaným kategoriím DL
 - zveřejnit startovky
  - pro ORIS zatím nejvhodnější formát tisk do PDF bez stránkování
  - pro web udělat export do HTML, otevřít v prohlížeči a zkopírovat do WYSIVYG editoru (WebNode apod).
   - odmazat hlavičku vč. linků na oddíly/kategorie (nefungují)
+ - nyní již má Oris vlastní modul startovek (nahrávání, zobrazování) - ve formátu IOF 3.0
+  - nahrát do ORISu přes Akce / Nahrát startovku
 
 
 Příprava kontrol před závodem
@@ -49,6 +52,7 @@ Prezentace
  - při vkládání do losovaných kategorií přidělit i čas kliknutím na "Startovní časy". Pokud seřadíme řádky podle startovního času, tak se vakanty se poznají podle toho, že závodník za nimi je zelený - vakant samotný v tomto přehledu vidět není.
 - kdo má půjčený čip, zaškrtnout mu PČ
 - po skončení prezentace vytisknout aktualizované startovky (po kategoriích a pro startéry) a poslat na start
+- v QE má přednost čas startu ze startovací krabičky před startem ve startovce, to lze vhodně využít na malých závodech při výjimečných situacích
 
 Vlastní závod
 -------------
@@ -72,7 +76,9 @@ Tisk výsledků během závodů
 Používat okno "Event statistics"
 - vybrat kategorie, které chceme vytisknout, řídit se hlavně dle "New results"
 - až se vrátí od startérů zápis, kdo odstartoval, nastavit těm, kdo na start nepřišli, příznak Off race, aby se nepočítali jako Not finished a bylo vidět, jaké kategorie už je možné uzavřít. K tomu je nutno nejprve nad tabulkou v části Úseky/Etapy povolit Show off-race
+- pro přípravu vyhlášení lze využít ukazatel time to close (ukazuje dobu, po kterou někdo ještě může ovlivnit výsledky na prvních třech místech)
 - když je vše hotovo, než počítač odpojíme a uklidíme, exportovat z pořádacího počítače QBE soubor na flashku, aby se nemuselo se zveřejněním výsledků čekat na zapojení toho počítače, ale dalo se to udělat z jiného (a je to i dobrá záloha, aby se výsledky neztratily, kdyby se třeba s počítačem během stěhování něco stalo)
+
 
 Zveřejnění výsledků
 -------------
