@@ -12,6 +12,7 @@ There are two modes:
 
 Useful links:
 * [[QuickEvent Users Guide]]
+* [[QuickShow Users Guide]]
 * [[Developers Guide]]
 * [WishList](WishList)
 * [Release Plan](Release-Plan)
