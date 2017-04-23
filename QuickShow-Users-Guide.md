@@ -68,3 +68,28 @@ not set, the current stage number is loaded from database.
                  domain: any substring of source module, for example 'mymod' prints debug info from every source file with name containing 'mymod', mymodule.cpp, tomymod.cpp, ...
                  LEVEL: any of DEB, INFO, WARN, ERR, [D,I,W,E] can be used as well, default level is INFO
 ```
+options can be stored in configuration file `quickshow.conf`
+```
+// copy file to directory where quickshow is installed
+// for possible config values see: quickshow --help
+{
+    "profile": "results",
+    "event": {
+        "stage": 1,
+        "name": "usti2017"
+    },
+    "connection": {
+        //"driver": "QSQLITE",
+        //"host": "10.23.40.177",
+    "host": "NB-LENOVO2",
+        //"port": 5432,
+        //"database": "/home/fanda/ob/quick-events/budislav2015_test.qbe", // put file path here for QSQLITE connection
+        "user": "quickevent",
+        "password": "quickevent"
+    },
+    "application": {
+        "refreshTime": 750,
+        "fontScale": 150
+    }
+}
+```
