@@ -1,5 +1,6 @@
 # QuickShow Users Guide
 
+## Invocation
 ```
 [~/proj/_build/quickbox/bin]$ ./quickshow --help                                                                                                                                          
 quickshow [OPTIONS]
@@ -92,3 +93,5 @@ options can be stored in configuration file `quickshow.conf`
     }
 }
 ```
+### Examples
+`./quickshow -b "/home/fanda/t/ob/usti2017_test.qbe" --sql-driver QSQLITE --profile startlist --font-scale 150`
