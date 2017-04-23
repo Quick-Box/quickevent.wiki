@@ -79,11 +79,10 @@ options can be stored in configuration file `quickshow.conf`
         "name": "usti2017"
     },
     "connection": {
-        //"driver": "QSQLITE",
+        "driver": "QSQLITE",
         //"host": "10.23.40.177",
-    "host": "NB-LENOVO2",
         //"port": 5432,
-        //"database": "/home/fanda/ob/quick-events/budislav2015_test.qbe", // put file path here for QSQLITE connection
+        "database": "/home/fanda/ob/quick-events/budislav2015_test.qbe", // put file path here for QSQLITE connection
         "user": "quickevent",
         "password": "quickevent"
     },
