@@ -12,12 +12,14 @@ Zadání závodu
 
 - import závodu z ORISu: Soubor / Import / ORIS / vybrat závod
 - import tratí (Courses), nejlépe přímo z OCADu (určitě funguje OCAD IOF-XML verze 2).
- - pokud nesouhlasí kategorie (např. T6 místo T), nejlépe opravit v ORISu a založit závod znovu
+  - pokud nesouhlasí kategorie (např. T6 místo T), nejlépe opravit v ORISu a založit závod znovu
 - nastavit datum a čas startu: kliknout na Aktuální etapa E1, pak na ozubená kolečka
 
 Příprava startovek
 ------------------
-
+- import rankingu (pokud se používá losování s ohledem na ranking)
+  - vyexportovat ranking jako CSV z orisu (k rozhodnému datu, obvykle poslední den předcházejícího měsíce)
+  - z menu Soubor / Import / Text File / Ranking CSV (Oris format)
 - kategoriím s volným startem (T, P, HDR) nastavit Interval 0 a zamknout DL (Draw Lock - zámek losování)
 - ostatním nastavit interval 3 nebo podle požadavků závodů
 - přidat do všech kategorií s losovaným startem dostatečný počet vakantů (every 5)
@@ -25,6 +27,9 @@ Příprava startovek
 - kategoriím, po kterých na stejné trati ještě někdo startuje, dát na konec 2 vakanty
 - nastavit offsety pro sloty tak, aby stejné 1. kontroly měly různý offset (0, 1, 2), jinak jsou označené červeně (porušení pravidel)
 - posunout některé sloty, aby se rovnoměrněji využil startovací čas
+- losovat
+  - pokud se postupně používají různé losovací režimy (např. DH21 Grouped by ranking), postupně volit kategorie, pro ně losovací režim, pak Losuj kategorii
+  - jinak vybrat všechny kategorie a losovat
 - (případně) podle poznámek vyhovět požadavkům na start. přehazovat závodníky v rámci kategorie, přitom pozor, aby nestartovali ze stejného klubu za sebou
 - časy závodníků jdou přesouvat pomocí metody drag'n'drop v rámci kategorie
 - zadat počty map pro kategorie
