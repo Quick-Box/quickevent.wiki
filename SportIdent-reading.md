@@ -1,4 +1,4 @@
-It's necessary to set SportIdent master station property "AutoSend" on to read SportIdent cards successfully.
+It's necessary to set SportIdent Read out station property "AutoSend" on to read SportIdent cards successfully.
 
 With AutoSend disabled, SI reading results in error: DriverInfo: <ERR> RX data timeout.
 
