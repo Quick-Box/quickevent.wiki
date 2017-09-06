@@ -31,7 +31,7 @@ Nastavení pro síťové zapojení QuickEventu
 ![firewall settings](images/qe/QUE_FIREWALL.png)
 
 **2. Vytvořit Databázi QuickEvent pomocí SQL dotazu**;
-každý krok zvlášť 1. tvorba uživatele 2. tvorba databáze;
+každý krok zvlášť 1. tvorba uživatele 2. tvorba databáze (databáze se musí jmenovat quickevent, jak je na obrázku);
 
 ![Postup tvorby databáze](images/qe/QUE_PGADMIN_SQL.png);
 
