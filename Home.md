@@ -18,3 +18,6 @@ Useful links:
 * [Release Plan](Release-Plan)
 * [Other Open Source Implementations](OtherOpenSourceImplementations)
 * [[List of events organized using the QuickEvent]]
+
+České návody:
+* [[Uživatelská příručka|QuickEvent-Users-Guide-CZ]]
