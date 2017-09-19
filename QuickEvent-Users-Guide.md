@@ -1,4 +1,5 @@
 ![QuickEvent](https://github.com/fvacek/quickbox/blob/master/quickevent/app/src/images/quickevent64.png)
+* [[Installation]]
 * [[Drawing Tool]]
 * [[OCad courses import]]
 * [[SportIdent reading]]
