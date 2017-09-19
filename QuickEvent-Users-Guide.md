@@ -7,8 +7,5 @@
 * [[Event import export backup]]
 * [FAQ](Users-Guide-QuickEvent-FAQ)
 
-České návody
-* [[Instalace]]
-* [[Postup při pořádání závodů]]
 
 
