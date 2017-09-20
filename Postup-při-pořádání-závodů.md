@@ -25,6 +25,7 @@ Zadání závodu
 - import závodu z ORISu: Soubor / Import / ORIS / vybrat závod
 - import tratí (Courses), nejlépe přímo z OCADu (určitě funguje OCAD IOF-XML verze 2).
   - pokud nesouhlasí kategorie (např. T6 místo T), nejlépe opravit v ORISu a založit závod znovu
+- import klubů (Soubor / Import / ORIS / Kluby) a import registrací (Soubor / Import / ORIS / Registrace) - aby bylo možno i při provozu offline efektivně na závodě dohlašovat registrované závodníky
 - nastavit datum a čas startu: kliknout na Aktuální etapa E1, pak na ozubená kolečka
 
 Příprava startovek
@@ -34,7 +35,7 @@ Příprava startovek
   - z menu Soubor / Import / Text File / Ranking CSV (Oris format)
 - kategoriím s volným startem (T, P, HDR) nastavit Interval 0 a zamknout DL (Draw Lock - zámek losování)
 - ostatním nastavit interval 3 nebo podle požadavků závodů
-- přidat do všech kategorií s losovaným startem dostatečný počet vakantů (every 5)
+- přidat do všech kategorií s losovaným startem dostatečný počet vakantů (every 5). POZOR, zatímco "vakanti před" a "vakanti po" se zadávají prostým uvedením počtu, číslo zadávané do "vakantů během závodu" znamená "kolikátý je opakovaně vakant" (např. 8 znamená, že se nalosuje 7 závodníků, pak vakant, pak 7 závodníků, zase vakant atd.) !!!
 - zkontrolovat v Úseky/Etapy Nastavení losování / Drawing / Classes Layout pořadí kategorií (např. pro NOB mladší dříve)
 - kategoriím, po kterých na stejné trati ještě někdo startuje, dát na konec 2 vakanty
 - nastavit offsety pro sloty tak, aby stejné 1. kontroly měly různý offset (0, 1, 2), jinak jsou označené červeně (porušení pravidel)
@@ -45,13 +46,10 @@ Příprava startovek
 - (případně) podle poznámek vyhovět požadavkům na start. přehazovat závodníky v rámci kategorie, přitom pozor, aby nestartovali ze stejného klubu za sebou
 - časy závodníků jdou přesouvat pomocí metody drag'n'drop v rámci kategorie
 - zadat počty map pro kategorie
-- Pokud se něco v losování pokazí a chceme losovat znovu, odškrtnout v "Kategorie" losovaným kategoriím DL
+- pokud se něco v losování pokazí a chceme losovat znovu, odškrtnout v "Kategorie" losovaným kategoriím DL
 - zveřejnit startovky
- - pro ORIS zatím nejvhodnější formát tisk do PDF bez stránkování
- - pro web udělat export do HTML, otevřít v prohlížeči a zkopírovat do WYSIVYG editoru (WebNode apod).
-  - odmazat hlavičku vč. linků na oddíly/kategorie (nefungují)
- - nyní již má Oris vlastní modul startovek (nahrávání, zobrazování) - ve formátu IOF 3.0
-  - nahrát do ORISu přes Akce / Nahrát startovku
+ - nyní již má ORIS vlastní modul startovek (nahrávání, zobrazování) - ve formátu IOF 3.0, nahrát do ORISu přes Akce / Nahrát startovku
+ - pro web udělat export do HTML, otevřít v prohlížeči a zkopírovat do WYSIVYG editoru (WebNode apod), odmazat hlavičku vč. linků na oddíly/kategorie (nefungují)
 
 
 Příprava kontrol před závodem
@@ -65,8 +63,8 @@ Zkontrolovat kontroly, nastavit čas (SportIdent.Config+)
 
 Prezentace
 ----------
-- V režimu Závodníci vkládat pomocí Vlož řádek
- - při vkládání do losovaných kategorií přidělit i čas kliknutím na "Startovní časy". Pokud seřadíme řádky podle startovního času, tak se vakanty se poznají podle toho, že závodník za nimi je zelený - vakant samotný v tomto přehledu vidět není.
+- v režimu Závodníci vkládat pomocí Vlož řádek
+- při vkládání do losovaných kategorií přidělit i čas kliknutím na "Startovní časy". Pokud seřadíme řádky podle startovního času, tak se vakanty se poznají podle toho, že závodník za nimi je zelený - vakant samotný v tomto přehledu vidět není. (Na "Startovní časy" kliknout i u závodníků z kategorií, kde se časy nepřidělují (P, HDR), a pak okno jen zavřít - snáze se pak zatrhává informace o půjčení čipu - viz další bod.)
 - kdo má půjčený čip, zaškrtnout mu PČ
 - po skončení prezentace vytisknout aktualizované startovky (po kategoriích a pro startéry) a poslat na start
 - v QE má přednost čas startu ze startovací krabičky před startem ve startovce, to lze vhodně využít na malých závodech při výjimečných situacích
@@ -74,19 +72,19 @@ Prezentace
 Vlastní závod
 -------------
 - ověřit, jestli funguje vyčítání a tisk
- - vzít libovolný čip, skoro určitě bude v sobě mít nějaká data z minulého závodu
- - ověřit přes SportIdent komunikaci s vyčítací krabičkou, zkontrolovat, zda je Auto Send
- - ve Vyčítání čipů nastavit číslo portu
- - zapnout ve Vyčítání čipů Automatické obnovování
- - zapnout v Mezičasy Automatický tisk
- - zasunout čip, měl by se vyčíst (s chybou, jako neznámý závodník) a vytisknout lísteček
+  - vzít libovolný čip, skoro určitě bude v sobě mít nějaká data z minulého závodu
+  - ověřit přes SportIdent komunikaci s vyčítací krabičkou, zkontrolovat, zda je Auto Send
+  - ve Vyčítání čipů nastavit číslo portu
+  - zapnout ve Vyčítání čipů Automatické obnovování
+  - zapnout v Mezičasy Automatický tisk
+  - zasunout čip, měl by se vyčíst (s chybou, jako neznámý závodník) a vytisknout lísteček
 
 - ... a pak si dát nohy na stůl a kochat se, jak všechno krásně funguje
 
 - když se ozve chyba, řešit (chybně zadané číslo čipu, nezadaný závodník)
- - po zadání vyčíst čip znovu, nebo zadat z "Úseky/Etapy" "Nahrát časy z čipu ve vybraných řádcích"
+  - po zadání vyčíst čip znovu, nebo zadat z "Úseky/Etapy" "Nahrát časy z čipu ve vybraných řádcích"
 - když se ozve tramvaj, připomenout vrácení čipu
- - po vrácení zaškrtnout ČV
+  - po vrácení zaškrtnout ČV
 
 Tisk výsledků během závodů
 --------------------------
@@ -99,6 +97,5 @@ Používat okno "Event statistics"
 
 Zveřejnění výsledků
 -------------
-- Úseky/Etapy / Export / Results / IOF XML 2.3
- - nahrát do ORISu přes Akce / Nahrát výsledky
+- Úseky/Etapy / Export / Results / IOF XML 2.3, nahrát do ORISu přes Akce / Nahrát výsledky
 
