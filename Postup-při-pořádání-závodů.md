@@ -7,6 +7,18 @@ Založit závod v ORISu
 Dále vše v QuickEvent, není-li uvedeno jinak
 ============================
 
+Konfigurace a instalace PC
+------------
+Instalace je popsána jinde ([https://github.com/fvacek/quickbox/wiki/Instalace](https://github.com/fvacek/quickbox/wiki/Instalace)) , zde jen hlavní principy a záludnosti:
+- Při použití databáze SQlite (lze jen při konfiguraci s jedním strojem nebo pro uložení zálohy při vícestrojové konfiguraci přes Soubor / Závod / Exportovat závod) je každý závod představován samostatným souborem s příponou qbe.
+- Při použití databáze PostgreSQL se musí nejprve ručně vytvořit databáze, která se jmenuje přesně quickevent (na rozdíl od uživatelského jména a hesla, která lze zvolit), jednotlivé závody jsou v ní pak představovány samostatnými schematy - jméno (ID) závodu nesmí začínat číslicí.
+  - Pokud (na platformě Windows) QuickEvent při pokusu o přístup k PostgreSQL dává chybu (nemůže načíst driver), je potřeba z internetu zdarma stáhnout a na příslušný stroj doinstalovat Visual C++ Redistributable Packages for Visual Studio 2013 ve verzi 32bit.
+  - Konfiguraci závodu v PostreSQL lze obnovit z dříve uložené zálohy zálohy SQlite pomocí Soubor / Závod / Importovat závod.
+- Dále je vhodné (na minimálně jeden stroj) instalovat:
+  - ovladač pro vyčítačku čipů (si_usb_driver lze stáhnout ze stránek SPORTident)
+  - malou tiskárničku pro tisk "lístečku" po vyčtení čipu (Nenechávat tuto tiskárnu ve Windows jako výchozí - omylem poslaný tisk na tuto tiskárničku dokáže během závodu způsobit hotové peklo v podobě nezastavitelné tiskárničky chrlící metry a metry termopapíru před prodlužující se frontou závodníků čekajících na vyčtení !!!)
+  - tiskárnu na formát minimálně A4 pro tisk startovek, průběžných a konečných výsledků
+
 Zadání závodu
 -------------
 
