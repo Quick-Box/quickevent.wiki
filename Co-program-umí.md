@@ -28,7 +28,7 @@ Pomocí programu lze provádět zejména následující:
   * automatické tisky průběžných výsledků kategorií podle zvolené strategie
 * Vyčítání čipů v cíli
   * kontrola správného průchodu kontrolami
-  * automatický tisk mezičasů a průběžného pořadí (výčetky) pro závodníka na termotiskárně
+  * automatický tisk mezičasů a průběžného pořadí (výčetky) pro závodníka na termotiskárně (s možností u toho pracovat v jiné části programu)
   * možnost zobrazení a/nebo tisku i surových dat na vyčteném čipu
 * Podpora pro komentátora v cíli
 * Okno s průběžnými statistikami závodu
