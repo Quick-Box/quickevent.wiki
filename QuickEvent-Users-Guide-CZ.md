@@ -1,5 +1,6 @@
 # Uživatelská příručka
 
 * [[Co program umí]]
+* [[Čipy, mezičasy a trocha základní filozofie programu]]
 * [[Instalace]]
 * [[Postup při pořádání závodů]]
