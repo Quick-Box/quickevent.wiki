@@ -2,7 +2,6 @@
 
 ## Invocation
 ```
-[~/proj/_build/quickbox/bin]$ ./quickshow --help                                                                                                                                          
 quickshow [OPTIONS]
 
 OPTIONS:
@@ -24,6 +23,10 @@ OPTIONS:
 -p, --password 'string'
 --port number [default(5432)]
 -u, --user 'string' [default(quickevent)]
+--classes-like 'string'
+        SQL LIKE expression to filter classes to show, for ex. --classes-like "H%"
+--classes-not-like 'string'
+        SQL LIKE expression to filter classes not to show, for ex. --not-classes-like "HDR"
 -e, --event 'string'
 -n, --stage number
         If not set, the current stage number is loaded from database.
@@ -31,19 +34,20 @@ OPTIONS:
         Print help
 --profile 'string' [default(results)]
         Profile name [startlist | results]
--d,--debug [domain[:LEVEL][,domain[:LEVEL]]]
-         set debug domain and level
-                 domain: any substring of source module, for example 'mymod' prints debug info from every source file with name containing 'mymod', mymodule.cpp, tomymod.cpp, ...
-                 LEVEL: any of DEB, INFO, WARN, ERR, [D,I,W,E] can be used as well, default level is INFO
-not set, the current stage number is loaded from database.
--h, --help
-        Print help
---profile 'string' [default(results)]
-        Profile name [startlist | results]
--d,--debug [domain[:LEVEL][,domain[:LEVEL]]]
-         set debug domain and level
-                 domain: any substring of source module, for example 'mymod' prints debug info from every source file with name containing 'mymod', mymodule.cpp, tomymod.cpp, ...
-                 LEVEL: any of DEB, INFO, WARN, ERR, [D,I,W,E] can be used as well, default level is INFO
+-lfn, --log-long-file-names
+         log long file names
+-d,--debug [PATTERN[:TRESHOLD][,PATTERN[:TRESHOLD]]]
+         set file log pattern and treshold
+                 PATTERN: any substring of source module, for example 'mymod' prints debug info from every source file with name containing 'mymod', mymodule.cpp, tomymod.cpp, ...
+                 TRESHOLD: any of DEB, INFO, WARN, ERR, [D,I,W,E] can be used as well, default level is INFO
+         when pattern is not set, set treshold for all files
+         when treshold is not set, set treshold D (Debug) for all files containing pattern
+         when nothing is not set, set treshold D (Debug) for all files
+         Examples:
+                -d              set treshold D (Debug) for all files
+                -d :W           set treshold W (Warning) for all files
+                -d foo          set treshold D for all files containing 'foo'
+                -d bar:W        set treshold W (Warning) for all files containing 'bar'
 ```
 options can be stored in configuration file `quickshow.conf`
 ```
