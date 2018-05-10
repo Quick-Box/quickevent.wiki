@@ -25,7 +25,7 @@
 * Z Ocadu se importuje seznam trati pro jednotlive stafety a useky
 * Lze z nej vycist i prirazeni startovnich cisel kategoriim
 * Dale z nej lze poznat kolik po porovnani s prihlaskami mame volnych stafet pro dohlasky
-* do OB2000 se importuje typ exportu "v8"
+* do OB2000 se importuje typ exportu "v8" - [priklad exportu v8](https://drive.google.com/open?id=1S47MQ828izpTz3nGQ4H7Mg9e5285IB87)
 
 ### Rucni upravy
 * Pokud mozno rucni upravy se snazime delat do ORISu a nasledne importovat z prihlasek, hlavne kvuli psani a importu soupisek
