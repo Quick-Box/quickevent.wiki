@@ -12,7 +12,7 @@
 
 ### Import Oris
 * Zatim jedina moznost importu stafet (a hlavne soupisek) z ORISu je pres Exporty -> ČSOS Přihlášky
-* Priklad souboru [z ORISu](https://oris.orientacnisporty.cz/ExportPrihlasek?id=3542)
+* Priklad souboru [z ORISu](https://oris.orientacnisporty.cz/ExportPrihlasek?id=3542) nebo [offline](oris-soupisky-stafet-export) (cp1250)
 * Import se provadi az po terminu prihlasek, kategorie se daji zjistit parsovanim tohoto souboru
 * Dalsi importy tohoto souboru se provadi za ucelem doplneni soupisek
 * Soubor ma prihlasky v poradi jakem probehly, takze lze rozdily mezi soubory zjistit dohlasky / odhlasky
