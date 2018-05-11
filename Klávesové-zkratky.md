@@ -1,0 +1,1 @@
+* CTRL + INSERT -- přidání závodníka
