@@ -37,7 +37,7 @@
   * dle abecedy
 * Take je potreba priradit kazde kategorii start 00 (vlna) a nastavit start vsem 1. usekum
 ```
-kategorie **M18**          - soupisky štafet 
+kategorie M18          - soupisky štafet 
 02.07.2017   EYOC 2017 - Relay                                                      tištěno 01.07.2017   20:51
 --------------------------------------------------------------------------------------------------------------------------------
 st.č oddíl 1. úsek                   2. úsek                   3. úsek                    
