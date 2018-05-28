@@ -1,1 +1,2 @@
-* CTRL + INSERT -- přidání závodníka
+* `Ctrl + Insert` -- přidání závodníka
+* `Ctrl + Delete` -- vymazání závodníka
