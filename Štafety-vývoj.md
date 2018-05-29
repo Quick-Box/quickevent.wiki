@@ -89,5 +89,5 @@ st.č oddíl 1. úsek                   2. úsek                   3. úsek
 * obsahuje celkovy cas stafety po useku
 
 ## Vysledky
-* prubezne vysledky po n.tem useku po kategoriich na vyveseni
+* prubezne vysledky po n.tem useku po kategoriich na vyveseni http://zbm.eob.cz/zavody/mcr2017/files/stafety/vysledky.htm
 * celkove vysledky (pozor v celkovych se musi zohlednit pokud se lisi pocet useku kategorii - jak z duvodu, ze jsou zaroven napr. 3clenne a 4clenne, tak i to, ze ne vsechny stafety dobehnou)
