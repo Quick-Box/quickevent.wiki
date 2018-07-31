@@ -1,4 +1,6 @@
 # Users guides
+* [[QuickEvent Users Guide]]
+* [[QuickShow Users Guide]]
 
 # České návody:
 * [[Uživatelská příručka|QuickEvent-Users-Guide-CZ]]
