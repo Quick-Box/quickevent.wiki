@@ -13,6 +13,7 @@ There are two modes:
 Useful links:
 * [[QuickEvent Users Guide]]
 * [[QuickShow Users Guide]]
+* [[quickhttpd Users Guide]]
 * [[Developers Guide]]
 * [WishList](WishList)
 * [Release Plan](Release-Plan)
