@@ -28,7 +28,7 @@ OPTIONS:
         Print help
 --http-port number [default(8888)]
 -b, --sql-database 'string' [default(quickevent)]
---sql-sql-driver 'string' [default(QPSQL)]
+--sql-driver 'string' [default(QPSQL)]
 -s, --sql-host 'string' [default(localhost)]
 -p, --sql-password 'string'
 --sql-port number [default(5432)]
@@ -48,12 +48,11 @@ OPTIONS:
                 -d foo          set treshold D for all files containing 'foo'
                 -d bar:W        set treshold W (Warning) for all files containing 'bar'
 ```
-options can be stored in configuration file `quickshow.conf`
+options can be stored in configuration file `quickhttpd.conf`
 ```
 // copy file to directory where quickshow is installed
 // for possible config values see: quickshow --help
 {
-    "profile": "results",
     "event": {
         "stage": 1,
         "name": "usti2017"
@@ -68,9 +67,9 @@ options can be stored in configuration file `quickshow.conf`
     },
     "application": {
         "refreshTime": 750,
-        "fontScale": 150
+        "htmlDir": "/home/fanda/t/html"
     }
 }
 ```
 ### Examples
-`./quickshow -b "/home/fanda/t/ob/usti2017_test.qbe" --sql-driver QSQLITE --profile startlist --font-scale 150`
+`./quickhttpd -b /home/fanda/t/ob/dob2018final.qbe --sql-driver QSQLITE `
