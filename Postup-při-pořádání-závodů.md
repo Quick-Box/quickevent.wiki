@@ -12,7 +12,7 @@ Konfigurace a instalace PC
 Instalace je popsána jinde ([https://github.com/fvacek/quickbox/wiki/Instalace](https://github.com/fvacek/quickbox/wiki/Instalace)) , zde jen hlavní principy a záludnosti:
 - Při použití databáze SQlite (lze jen při konfiguraci s jedním strojem nebo pro uložení zálohy při vícestrojové konfiguraci přes Soubor / Závod / Exportovat závod) je každý závod představován samostatným souborem s příponou qbe.
 - Při použití databáze PostgreSQL se musí nejprve ručně vytvořit databáze, která se jmenuje přesně quickevent (na rozdíl od uživatelského jména a hesla, která lze zvolit), jednotlivé závody jsou v ní pak představovány samostatnými schematy - jméno (ID) závodu nesmí začínat číslicí.
-  - Pokud (na platformě Windows) QuickEvent při pokusu o přístup k PostgreSQL dává chybu (nemůže načíst driver), je potřeba z internetu zdarma stáhnout a na příslušný stroj doinstalovat Visual C++ Redistributable Packages for Visual Studio 2013 ve verzi 32bit.
+  - Pokud (na platformě Windows) QuickEvent při pokusu o přístup k PostgreSQL dává chybu (nemůže načíst driver), je potřeba z internetu zdarma stáhnout a na příslušný stroj doinstalovat Visual C++ Redistributable Packages for Visual Studio 2013 ve verzi 32bit. Pokud to nepomůže a program stále hlásí stejnou chybu, zkopírujte soubor libiconv-2.dll z instalačního adresáře PostreSQL (v adresáři bin) do adresáře, kde je nainstalován QuickEvent. 
   - Konfiguraci závodu v PostreSQL lze obnovit z dříve uložené zálohy zálohy SQlite pomocí Soubor / Závod / Importovat závod.
 - Dále je vhodné (na minimálně jeden stroj) instalovat:
   - ovladač pro vyčítačku čipů (si_usb_driver lze stáhnout ze stránek SPORTident)
