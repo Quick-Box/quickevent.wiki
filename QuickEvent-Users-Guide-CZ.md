@@ -4,3 +4,4 @@
 * [[Čipy, mezičasy a trocha základní filozofie programu]]
 * [[Instalace]]
 * [[Postup při pořádání závodů]]
+* [[Instalace a nastavení tisku mezičasů]]
