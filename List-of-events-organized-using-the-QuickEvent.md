@@ -1,6 +1,6 @@
 # List of events organized using the QuickEvent
 
-## [List of events organized using the QuickEvent](https://github.com/fvacek/quickbox/milestone/8)
+## [List of events organized using the QuickEvent](https://github.com/fvacek/quickbox/milestone/8?closed=1)
 
 ## Previous records
 ### [QuickEvent ver 1.0.12](https://github.com/fvacek/quickbox/releases/tag/QE-1.0.12)
