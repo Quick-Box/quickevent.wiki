@@ -1,5 +1,0 @@
-# Receipts
-
-## Printers
-### PDF
-#### Linux
