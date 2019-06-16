@@ -5,3 +5,4 @@
 * [[Instalace]]
 * [[Postup při pořádání závodů]]
 * [[Instalace a nastavení tisku mezičasů]]
+* [[Tipy a triky]]
