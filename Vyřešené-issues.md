@@ -1,6 +1,7 @@
 **Tyto issues jsou IMO už vyřešené:**<br>
 [#35](https://github.com/fvacek/quickbox/issues/35) – nastavení je v lokálním menu, po připojení se zobrazuje zpráva "Connected to %1 in direct mode."<br>
 [#300](https://github.com/fvacek/quickbox/issues/300) – mělo by to být opraveno viz [#305](https://github.com/fvacek/quickbox/issues/305); nikdo si od té doby nestěžoval :-)<br>
+[#404](https://github.com/fvacek/quickbox/issues/404) – language consistency plugin dělá přesně to, co jsi udělal ty (plugin se stará o to, aby se nový jazyk přidal automaticky do všech komponent QuickBoxu na weblate)<br>
 [#94](https://github.com/fvacek/quickbox/issues/94), 
 [#102](https://github.com/fvacek/quickbox/issues/102), 
 [#127](https://github.com/fvacek/quickbox/issues/127), 
