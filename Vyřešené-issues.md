@@ -1,5 +1,6 @@
 **Tyto issues jsou IMO už vyřešené:**<br>
 [#35](https://github.com/fvacek/quickbox/issues/35) – nastavení je v lokálním menu, po otevření COMu se zobrazuje zpráva "Connected to %1 in direct mode."<br>
+[#105](https://github.com/fvacek/quickbox/issues/105) – funkci use all maps lze použít pro dopočítání vakantů ve startovním poli<br>
 [#300](https://github.com/fvacek/quickbox/issues/300) – mělo by to být opraveno viz [#305](https://github.com/fvacek/quickbox/issues/305); nikdo si od té doby nestěžoval :-)<br>
 [#404](https://github.com/fvacek/quickbox/issues/404) – language consistency plugin dělá přesně to, co jsi udělal ty (plugin se stará o to, aby se nový jazyk přidal automaticky do všech komponent QuickBoxu na Weblate)<br>
 [#94](https://github.com/fvacek/quickbox/issues/94), 
@@ -11,7 +12,8 @@
 [#274](https://github.com/fvacek/quickbox/issues/274), 
 [#276](https://github.com/fvacek/quickbox/issues/276), 
 [#282](https://github.com/fvacek/quickbox/issues/282), 
-[#315](https://github.com/fvacek/quickbox/issues/315)
+[#315](https://github.com/fvacek/quickbox/issues/315), 
+[#401](https://github.com/fvacek/quickbox/issues/401)
 
 **Možná také vyřešeno:**<br>
 [#117](https://github.com/fvacek/quickbox/issues/117) – export opraven; jak se by se poznalo, že závodník neodpovídá věkem do kategorie?<br>
