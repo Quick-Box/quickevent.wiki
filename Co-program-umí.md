@@ -1,5 +1,5 @@
 # Co program umí
-QuickEvent je program, prostřednictvím kterého je možné zvládnout většinu agendy nutné při pořádání závodů (i víceetapových) v orientačním běhu. Vzhledem k provázání s portálem ORIS ([http://oris.orientacnisporty.cz/](http://oris.orientacnisporty.cz/)) prostřednictvím importů a exportů jeho síla vynikne zejména při pořádání závodu v ČR. Program rovněž podporuje importy tratí (sledů kontrol) pro jednotlivé kategorie z programu OCAD ([https://www.ocad.com/en/](https://www.ocad.com/en/)).
+QuickEvent je program, prostřednictvím kterého je možné zvládnout většinu agendy nutné při pořádání závodů (i víceetapových) v orientačním běhu. Vzhledem k provázání s portálem ORIS ([https://oris.orientacnisporty.cz/](https://oris.orientacnisporty.cz/)) prostřednictvím importů a exportů jeho síla vynikne zejména při pořádání závodu v ČR. Program rovněž podporuje importy tratí (sledů kontrol) pro jednotlivé kategorie z programu OCAD ([https://www.ocad.com/en/](https://www.ocad.com/en/)).
 Program lze provozovat buď na samostatném PC nebo na více PC propojených počítačovou sítí, tj. nad stejnými daty může pracovat více organizátorů zároveň. Program lze provozovat na více platformách (OS Windows, Linux, ...).
 
 Pomocí programu lze provádět zejména následující:
@@ -36,4 +36,4 @@ Pomocí programu lze provádět zejména následující:
   * Sledování časů nejlepších v jednotlivých kategoriích, odhad času za jak dlouho bude možné u jednotlivých kategorií vyhlašovat výsledky
 * Export podrobných výsledků závodů do ORIS
 
-... a řadu dalších věcí !
+... a řadu dalších věcí!
