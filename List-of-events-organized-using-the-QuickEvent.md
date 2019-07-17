@@ -1,4 +1,4 @@
-# [List of events organized using the QuickEvent](https://github.com/fvacek/quickbox/issues?q=is%3Aissue+label%3A%22QE+organized+event+data%22+is%3Aclosed)
+# [Link to list of events organized using the QuickEvent](https://github.com/fvacek/quickbox/issues?q=is%3Aissue+label%3A%22QE+organized+event+data%22+is%3Aclosed)
 
 # Previous records
 ## [QuickEvent ver 1.0.12](https://github.com/fvacek/quickbox/releases/tag/QE-1.0.12)
