@@ -1,5 +1,3 @@
-# QuickShow Users Guide
-
 ## Invocation
 ```
 quickshow [OPTIONS]
