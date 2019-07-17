@@ -1,5 +1,5 @@
 ![QuickEvent](https://github.com/fvacek/quickbox/blob/master/quickevent/app/quickevent/images/quickevent64.png)
-* [Installation](https://github.com/fvacek/quickbox/wiki/Instalace) (in Czech)
+* [Installation](https://github.com/fvacek/quickbox/wiki/Installation)
 * [Drawing Tool](https://github.com/fvacek/quickbox/wiki/Drawing-Tool,-Vacants)
 * [OCAD courses import](https://github.com/fvacek/quickbox/wiki/OCAD-courses-import)
 * [Event import export backup](https://github.com/fvacek/quickbox/wiki/Event-import,-export-(backup))
