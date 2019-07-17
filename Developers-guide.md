@@ -1,4 +1,3 @@
-# Developers guide
-
-* [QML Reports](Qml-Reports-Developer-Guide)
-* [Quick Event](QuickEventDeveloperGuide)
+# Quick Event Developer Guide
+* [[Application profiles]]
+* [[Debugging QuickEvent]]
