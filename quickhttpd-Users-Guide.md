@@ -1,5 +1,3 @@
-# quickhttpd Users Guide
-
 ## Invocation
 ```
 [~/proj/_build/quickbox/bin]$ ./quickhttpd -h                                                                                                                                                              
