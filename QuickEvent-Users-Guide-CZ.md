@@ -2,7 +2,7 @@
 
 * [[Co program umí]]
 * [[Čipy, mezičasy a trocha základní filozofie programu]]
-* [[Instalace]]
+* [[Instalace|Installation]]
 * [[Postup při pořádání závodů]]
 * [[Instalace a nastavení tisku mezičasů]]
 * [[Tipy a triky]]
