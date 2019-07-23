@@ -1,3 +1,12 @@
+**Issues označené jako duplicitní:**<br>
+[#31](https://github.com/fvacek/quickbox/issues/31), 
+[#210](https://github.com/fvacek/quickbox/issues/210), 
+[#229](https://github.com/fvacek/quickbox/issues/229), 
+[#89](https://github.com/fvacek/quickbox/issues/89), 
+[#92](https://github.com/fvacek/quickbox/issues/92), 
+[#179](https://github.com/fvacek/quickbox/issues/179), 
+[#135](https://github.com/fvacek/quickbox/issues/135)
+
 **Tyto issues jsou IMO už vyřešené:**<br>
 [#35](https://github.com/fvacek/quickbox/issues/35) – nastavení je v lokálním menu, po otevření COMu se zobrazuje zpráva "Connected to %1 in direct mode."<br>
 [#105](https://github.com/fvacek/quickbox/issues/105) – funkci use all maps lze použít pro dopočítání vakantů ve startovním poli<br>
@@ -19,6 +28,8 @@
 **Možná také vyřešeno:**<br>
 [#117](https://github.com/fvacek/quickbox/issues/117) – export opraven; jak se by se poznalo, že závodník neodpovídá věkem do kategorie?<br>
 [#294](https://github.com/fvacek/quickbox/issues/294) – pokud se to tedy nebude měnit
+
+----------------------------------------------------------------------------
 
 **Nalezené duplicitní issues:**<br>
 Negativní (mínusový) startovní čas – 
