@@ -13,3 +13,6 @@ Vacants are not stored in database as competitors (in contrast to other software
 * vacants before (number of vacants is inserted at the beginning of the class),
 * vacants every (one vacant is inserted every X intervals),
 * vacants after (number of vacants is inserted at the end of the class)
+
+## Moving start times after drawing
+If you move with drawn category you need to update runners start time. This should be done in Runs, where you select proper category and in contextual menu (mouse right button) select Shift start times in selected rows.
