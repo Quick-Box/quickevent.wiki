@@ -8,22 +8,30 @@
 * Klient : https://github.com/petlof/liveresults/releases
 
 ## Postup 
-  * Založit závod na stránce liveresultat
+  * Založit závod na stránce https://liveresultat.orientering.se/adm/admincompetitions.php[Liveresultat (vkládání závodů)]
   * Nastavit pravidelný export z QE
-  * Spustit EmmaClient a nastacit čtení dat z QE a pro zápis ID vytvořeného závodu
+  * Spustit LiveResults.Client a vybrat Live Broadcast typ: IOF XML - Nastavit čtení dat z QE 
+
+   (vybrat adresář, nastavit *.txt a CompetitionID = ID vytvořeného závodu a spustit službu Start upload)
+
+  * Spustit EmmaClient a nastavit čtení dat z QE a pro zápis ID vytvořeného závodu
 
 ## Export z QE
-Exporty obstarává služba "EmmaClient", kde se daji udělat jednorázové exporty a zapnout pravidelné exportování.
 
 . Typ XML
-  * Umí exportovat XML3.0 výsledky, _dle mých znalostí v nich chybí startovní časy a nevím jak jsou na tom mezičasy_
-  * _zatím nemám vyzkoušeno_
+  * Exporty obstarává služba "ResultsExporter", kde se dají udělat jednorázové exporty a zapnout pravidelné exportování
+  * Umí exportovat XML3.0 výsledky
+  * Neumí zobrazit oddíl
+  * Vyzkoušeno Rumcajsovy míle https://liveresultat.orientering.se/followfull.php?lang=cz&comp=16042[E1], https://liveresultat.orientering.se/followfull.php?lang=cz&comp=16043[E2] a https://liveresultat.orientering.se/followfull.php?lang=cz&comp=16044[E3]
+
+
 . Typ RaCom
+  * Exporty obstarává služba "EmmaClient", kde se dají udělat jednorázové exporty a zapnout pravidelné exportování
   * Aktuálně umí : normální závody, víceetapové závody
   * QE generuje startovku - po vyčtení se případně aktualizují čipy a startovní časy
   * QE generuje cílové časy po vyčtení
   * QE generuje sledy radiokontrol (pro zahrnutí kontroly musí mít ve sledech nastaveno že je radio)
-  * V EmmaClientu pak lze napojit vystup z racom serveru jako mezičasy( soubor rawsplits)
+  * V EmmaClientu pak lze napojit vystup z racom serveru jako mezičasy (soubor rawsplits)
   * *nefunguje zatím : export startovek pro štafety / export sledů radio kontrol pro štafety*
 
 
