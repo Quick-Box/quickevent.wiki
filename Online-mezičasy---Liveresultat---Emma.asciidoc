@@ -10,20 +10,20 @@
 ## Postup 
   * Založit závod na stránce https://liveresultat.orientering.se/adm/admincompetitions.php[Liveresultat (vkládání závodů)]
   * Nastavit pravidelný export z QE
-  * Spustit LiveResults.Client a vybrat Live Broadcast typ: IOF XML - Nastavit čtení dat z QE 
+  * Spustit LiveResults.Client (EmmaClient) a nastavit čtení dat z QE
 
-   (vybrat adresář, nastavit *.txt a CompetitionID = ID vytvořeného závodu a spustit službu Start upload)
-
-  * Spustit EmmaClient a nastavit čtení dat z QE a pro zápis ID vytvořeného závodu
-
-## Export z QE
-
-. Typ XML
-  * Exporty obstarává služba "ResultsExporter", kde se dají udělat jednorázové exporty a zapnout pravidelné exportování
-  * Umí exportovat XML3.0 výsledky
-  * Neumí zobrazit oddíl
-  * Vyzkoušeno Rumcajsovy míle https://liveresultat.orientering.se/followfull.php?lang=cz&comp=16042[E1], https://liveresultat.orientering.se/followfull.php?lang=cz&comp=16043[E2] a https://liveresultat.orientering.se/followfull.php?lang=cz&comp=16044[E3]
-
+## Nastavení Exportu z QE a LiveResults.Client
+. Typ XML - *neumí zobrazit oddíl !!!*
+ - Exporty obstarává služba "ResultsExporter", kde se dají udělat jednorázové exporty a zapnout pravidelné exportování
+  * vybrat adresář 
+  * nastavit interval
+  * vybrat výstupní formát IOF-XML 3.0
+ - Čtení dat v LiveResults.Client
+  * vybrat adresář
+  * nastavit *.txt 
+  * zadat CompetitionID = ID vytvořeného závodu 
+  * spustit službu "Start upload"
+  - Vyzkoušeno Rumcajsovy míle https://liveresultat.orientering.se/followfull.php?lang=cz&comp=16042[E1], https://liveresultat.orientering.se/followfull.php?lang=cz&comp=16043[E2] a https://liveresultat.orientering.se/followfull.php?lang=cz&comp=16044[E3]
 
 . Typ RaCom
   * Exporty obstarává služba "EmmaClient", kde se dají udělat jednorázové exporty a zapnout pravidelné exportování
