@@ -22,33 +22,34 @@ Instalace je popsána jinde ([https://github.com/fvacek/quickbox/wiki/Installati
 Zadání závodu
 -------------
 
-- import závodu z ORISu: Soubor / Import / ORIS / vybrat závod
-- import tratí (Courses), nejlépe přímo z OCADu (určitě funguje OCAD IOF-XML verze 2).
+- import závodu z ORISu: Soubor / Importovat / ORIS / Závod / vybrat závod
+- import tratí: Kategorie / Importovat, pouze při importu pomocí IOF XML 3.0 se bude počítat průměrná rychlost mezi jednotlivými kontrolami (přidáno ve verzi 2.2.6)
   - pokud nesouhlasí kategorie (např. T6 místo T), nejlépe opravit v ORISu a založit závod znovu
-- import klubů (Soubor / Import / ORIS / Kluby) a import registrací (Soubor / Import / ORIS / Registrace) - aby bylo možno i při provozu offline efektivně na závodě dohlašovat registrované závodníky
+- import klubů (Soubor / Importovat / ORIS / Kluby) a import registrací (Soubor / Importovat / ORIS / Registrace) – aby bylo možno i při provozu offline efektivně na závodě dohlašovat registrované závodníky
 - nastavit datum a čas startu: kliknout na Aktuální etapa E1, pak na ozubená kolečka
 
 Příprava startovek
 ------------------
 - import rankingu (pokud se používá losování s ohledem na ranking)
-  - vyexportovat ranking jako CSV z orisu (k rozhodnému datu, obvykle poslední den předcházejícího měsíce)
-  - z menu Soubor / Import / Text File / Ranking CSV (Oris format)
-- kategoriím s volným startem (T, P, HDR) nastavit Interval 0 a zamknout DL (Draw Lock - zámek losování)
+  - vyexportovat ranking jako CSV z ORISu (k rozhodnému datu, obvykle poslední den předcházejícího měsíce)
+  - z menu Soubor / Importovat / Textový soubor / Rankingová data v CSV (formát ORISu)
+- zadat počty map pro kategorie
+- kategoriím s volným startem (T, P, HDR) nastavit Interval 0 a zamknout LU – Losování uzamčeno (Draw Lock)
 - ostatním nastavit interval 3 nebo podle požadavků závodů
 - přidat do všech kategorií s losovaným startem dostatečný počet vakantů (every 5). POZOR, zatímco "vakanti před" a "vakanti po" se zadávají prostým uvedením počtu, číslo zadávané do "vakantů během závodu" znamená "kolikátý je opakovaně vakant" (např. 8 znamená, že se nalosuje 7 závodníků, pak vakant, pak 7 závodníků, zase vakant atd.) !!!
-- zkontrolovat v Úseky/Etapy Nastavení losování / Drawing / Classes Layout pořadí kategorií (např. pro NOB mladší dříve)
+  - pomocí funkce "Použít všechny mapy" se dá vyhnout zadávání vakantů během – ti se spočítají jako = Počet map - Vakanti před - Vakanti po
+- zkontrolovat v Kategorie / Upravit / Rozvržení startu kategorií pořadí kategorií (např. pro NOB mladší dříve)
 - kategoriím, po kterých na stejné trati ještě někdo startuje, dát na konec 2 vakanty
-- nastavit offsety pro sloty tak, aby stejné 1. kontroly měly různý offset (0, 1, 2), jinak jsou označené červeně (porušení pravidel)
+- nastavit offsety pro sloty tak, aby stejné 1. kontroly měly různý offset (0, 1, 2), jinak jsou označené červeně (podle pravidel to sice není zakázané, ale neměly by na stejnou první kontrolu spolu startovat třeba H20 a H21..)
 - posunout některé sloty, aby se rovnoměrněji využil startovací čas
 - losovat
-  - pokud se postupně používají různé losovací režimy (např. DH21 Grouped by ranking), postupně volit kategorie, pro ně losovací režim, pak Losuj kategorii
+  - pokud se postupně používají různé losovací režimy (např. Po skupinách podle rankingu DH21), postupně volit kategorie, pro ně losovací režim, pak Losovat kategorii
   - jinak vybrat všechny kategorie a losovat
 - (případně) podle poznámek vyhovět požadavkům na start. přehazovat závodníky v rámci kategorie, přitom pozor, aby nestartovali ze stejného klubu za sebou
-- časy závodníků jdou přesouvat pomocí metody drag'n'drop v rámci kategorie
-- zadat počty map pro kategorie
-- pokud se něco v losování pokazí a chceme losovat znovu, odškrtnout v "Kategorie" losovaným kategoriím DL
+- časy závodníků lze přesouvat pomocí metody drag'n'drop v rámci kategorie
+- pokud se něco v losování pokazí a chceme losovat znovu, odškrtnout v "Kategorie" losovaným kategoriím LU
 - zveřejnit startovky
- - nyní již má ORIS vlastní modul startovek (nahrávání, zobrazování) - ve formátu IOF 3.0, nahrát do ORISu přes Akce / Nahrát startovku
+ - startovky se z QE vyexportují v Úseky / Etapy / Exportovat / Startovní listina / XML / IOF XML 3.0 (tento soubor lze poté nahrát do ORISu přes Akce / Nahrát startovku
  - pro web udělat export do HTML, otevřít v prohlížeči a zkopírovat do WYSIVYG editoru (WebNode apod), odmazat hlavičku vč. linků na oddíly/kategorie (nefungují)
 
 
@@ -58,7 +59,7 @@ Příprava kontrol před závodem
 Zkontrolovat kontroly, nastavit čas (SportIdent.Config+)
 
 - zrušit u vyčítací krabičky Legacy protocol 
-- dříve se muselo ještě vyčítací krabičku nastavit do Auto Send (jinak nastávaly chyby `DriverInfo: <ERR> RX data timeout`), ale to už je snad opraveno
+- dříve musela mít vyčítací krabička nastaveno Auto Send (jinak nastávaly chyby `DriverInfo: <ERR> RX data timeout`), ale dnes je doporučeno mít tuto možnost vypnutou
 - zrušit volbu SI-cards 6 with 192 punches, u všech kontrol i u vyčítací krabičky, jinak způsobuje chybu vyčítání. Projevuje se to tak, ze čip je načten, ale nejsou tam mezičasy. Průběh kontrolami a výsledný čas je vyhodnocen správně.
 
 Prezentace
