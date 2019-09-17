@@ -1,6 +1,7 @@
 # Users guides
 * [[QuickEvent Users Guide]]
 * [[QuickShow Users Guide]]
+* [[QuickHttpd Users Guide|quickhttpd-Users-Guide]]
 
 # České návody:
 * [[Uživatelská příručka|QuickEvent-Users-Guide-CZ]]
