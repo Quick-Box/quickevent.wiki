@@ -27,11 +27,12 @@
 
 . Typ RaCom
   * Exporty obstarává služba "EmmaClient", kde se dají udělat jednorázové exporty a zapnout pravidelné exportování
-  * Aktuálně umí : normální závody, víceetapové závody
+  * Aktuálně umí : normální závody, víceetapové závody, štafety (bez sledů radio kontrol)
   * QE generuje startovku - po vyčtení se případně aktualizují čipy a startovní časy
   * QE generuje cílové časy po vyčtení
   * QE generuje sledy radiokontrol (pro zahrnutí kontroly musí mít ve sledech nastaveno že je radio)
   * V EmmaClientu pak lze napojit vystup z racom serveru jako mezičasy (soubor rawsplits)
-  * *nefunguje zatím : export startovek pro štafety / export sledů radio kontrol pro štafety*
+  * *nefunguje zatím : export sledů radio kontrol pro štafety*
+
 
 
