@@ -5,4 +5,4 @@
 ## Export dat z tabulek do tabulkových procesorů a textových editorů
 ## Tisk dat z tabulek
 ## Nefunkční import z Orisu (SSL error)
-* chyba 99 – TLS initialization failed – [#456]https://github.com/fvacek/quickbox/issues/456, [#405]https://github.com/fvacek/quickbox/issues/405
+* chyba 99 – TLS initialization failed – [#456](https://github.com/fvacek/quickbox/issues/456), [#405](https://github.com/fvacek/quickbox/issues/405)
