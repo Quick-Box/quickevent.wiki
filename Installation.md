@@ -1,12 +1,19 @@
-## Installation
-### Linux
-Linux version is portable. Just untar downloaded archive in desired directory.
+# Installation
+## Linux
+Download the universal AppImage, add execute permission `chmod +x` and run the app. 
 
-Do not forget install PostgreSQL client package to your system. Debian users can use
-```sh
-sudo aptitude install libpq-dev
-```
+#### Install PostgresSQL client package
+Debian  
+```sudo aptitude install libpq-dev```  
+  
+Fedora  
+```sudo yum install libpq```  
+#### Add user to security groups
+To successfully connect the **reader station**, the user must be in the linux `dialout` group.  
+```sudo usermod -aG dialout $USER```
 
+To successfully connect to the character receipts **printer**, the user must be in the linux `lp` group.  
+```sudo usermod -aG lp $USER```
 ## Create Postgres database
 ```sql
 CREATE USER quickevent_admin_user_name PASSWORD 'good_password';
