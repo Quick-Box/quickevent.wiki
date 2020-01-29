@@ -6,8 +6,8 @@
 
 ## Event backup
 * single file - copy qbe file
-* SQL server - __File/Event/Export event__, export event to qbe file
+* SQL server - __File/Export/Event (*.qbe)__, export event to qbe file
 
 ## Event restore
 * single file - open qbe file
-* SQL server - __File/Event/Import event__, import qbe file when connected to SQL server. Currently open event is not rewritten by imported data, the new event is create and open after successful import.
+* SQL server - __File/Import/Event (*.qbe)__, import qbe file when connected to SQL server. Currently open event is not rewritten by imported data, the new event is create and open after successful import.
