@@ -4,11 +4,11 @@ Many thanks to Michal Cihar and https://weblate.org/ for free localization hosti
 
 **QuickBox is a set of aplications to organize the Orienteering Events.**
 
-We have reached the beta milestone. Single and multi days events can be organized currently. Tester feedback is very appreciated, so feel free to organize your trainings or events on our QuickEvent application. File releases are available on the [Releases page](https://github.com/fvacek/quickbox/releases/)
+Single, multi-day events, relays and teams can be organized currently. Tester feedback is very appreciated, so feel free to organize your trainings or events on our QuickEvent application. Releases are available on the [Releases page](https://github.com/fvacek/quickbox/releases/).
 
 There are two modes:
 
-* Single user with SQLite sql storage.
+* Single user with SQLite SQL storage.
 * Multiuser with Postgre SQL storage and SQLite backup. You have to [install & configure Postgre SQL](Installation) on your own in this case.
 * You can migrate your event from SQLite to Postgres and vice versa whenever you need.
 
