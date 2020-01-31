@@ -4,8 +4,8 @@
 
 # Online mezičasy
 
-* Server : https://liveresultat.orientering.se/
-* Klient : https://github.com/petlof/liveresults/releases
+* Server: https://liveresultat.orientering.se/
+* Klient: https://github.com/petlof/liveresults/releases
 
 ## Postup 
   * Založit závod na stránce https://liveresultat.orientering.se/adm/admincompetitions.php[Liveresultat (vkládání závodů)]
@@ -25,14 +25,13 @@
   * spustit službu "Start upload"
   - Vyzkoušeno Rumcajsovy míle https://liveresultat.orientering.se/followfull.php?lang=cz&comp=16042[E1], https://liveresultat.orientering.se/followfull.php?lang=cz&comp=16043[E2] a https://liveresultat.orientering.se/followfull.php?lang=cz&comp=16044[E3]
 
-. Typ RaCom
-  * Exporty obstarává služba "EmmaClient", kde se dají udělat jednorázové exporty a zapnout pravidelné exportování
-  * Aktuálně umí : normální závody, víceetapové závody, štafety (bez sledů radio kontrol)
-  * QE generuje startovku - po vyčtení se případně aktualizují čipy a startovní časy
-  * QE generuje cílové časy po vyčtení
-  * QE generuje sledy radiokontrol (pro zahrnutí kontroly musí mít ve sledech nastaveno že je radio)
-  * V EmmaClientu pak lze napojit vystup z racom serveru jako mezičasy (soubor rawsplits)
+. Typ RACOM
+  * Aktuálně umí: normální závody, víceetapové závody, štafety (bez sledů radio kontrol)
+  * Exporty obstarává v QuickEventu služba "EmmaClient" (Zobrazit/Služby/EmmaClient), kde se dají udělat jak jednorázové exporty, tak zapnout pravidelné exportování
+  - nastavit adresář, kam se mají soubory exportovat, a interval exportu (společné nastavení pro IOF XML 3.0 i RACOM)
+  - nastavit prefix pro jména souborů _(např. při nastavení "emmaClient" budou do zvoleného adresáře vyexportovány soubory "emmaClient.start.txt" a "emmaClient.finish.txt")_
+  * QE generuje startovku, po vyčtení se případně aktualizují čipy a startovní časy _(nutno mít zašktnuto políčko "Exportovat startovní listinu")_
+  * QE generuje cílové časy po vyčtení _(nutno mít zašktnuto políčko "Exportovat výsledky")_
+  * QE generuje sledy radiokontrol _(pro zahrnutí musí mít kontrola v QE kontrola nastaveno, že je radio – Kategorie/Upravit/Kontroly)_
+  * V EmmaClientu pak lze napojit výstup z RACOM serveru jako mezičasy (soubor raw splits)
   * *nefunguje zatím : export sledů radio kontrol pro štafety*
-
-
-
