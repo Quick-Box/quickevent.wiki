@@ -11,14 +11,14 @@
 ## Nastavení Exportu z QE a LiveResults.Client
 . Typ XML – *neumí zobrazit oddíl!!!*
   * exporty obstarává v QuickEventu služba "EmmaClient" _(Zobrazit/Služby/EmmaClient)_, kde se dají udělat jak jednorázové exporty, tak zapnout pravidelné exportování
-  - nastavit adresář, kam se mají soubory exportovat, a interval exportu _(společné nastavení pro IOF XML 3.0 i RACOM)_
+  - nastavit adresář, kam se má soubor exportovat, a interval exportu _(společné nastavení pro IOF XML 3.0 i RACOM)_
   - zaškrtnout políčko pro povolení exportu IOF XML 3.0 _(zrušit případné exportování RACOM souborů)_
   * zapnout LiveResults.Client (EmmaClient) a vybrat typ "IOF XML"
   - vybrat adresář
   - zkontrolovat přednastavenou příponu *.xml
   - zadat CompetitionID = ID vytvořeného závodu 
   - spustit službu "Start upload"
-  - vyzkoušeno Rumcajsovy míle https://liveresultat.orientering.se/followfull.php?lang=cz&comp=16042[E1], https://liveresultat.orientering.se/followfull.php?lang=cz&comp=16043[E2] a https://liveresultat.orientering.se/followfull.php?lang=cz&comp=16044[E3]
+  - vyzkoušeno Rumcajsovy míle https://liveresultat.orientering.se/followfull.php?lang=cz&comp=16042[E1], https://liveresultat.orientering.se/followfull.php?lang=cz&comp=16043[E2] a https://liveresultat.orientering.se/followfull.php?lang=cz&comp=16044[E3] _(původní popis upraven na současnou verzi QE)_
 
 . Typ RACOM
   * aktuálně umí: normální závody, víceetapové závody, štafety (bez sledů radio kontrol)
