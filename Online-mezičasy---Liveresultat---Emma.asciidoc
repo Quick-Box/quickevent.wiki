@@ -25,7 +25,8 @@
   * exporty obstarává v QuickEventu služba "EmmaClient" _(Zobrazit/Služby/EmmaClient)_, kde se dají udělat jak jednorázové exporty, tak zapnout pravidelné exportování
   - nastavit adresář, kam se mají soubory exportovat, a interval exportu _(společné nastavení pro IOF XML 3.0 i RACOM)_
   - nastavit prefix pro jména souborů _(např. při nastavení "emmaClient" budou do zvoleného adresáře exportovány soubory "emmaClient.start.txt" a "emmaClient.finish.txt")_
-  - QE generuje startovku, po vyčtení se případně aktualizují čipy a startovní časy _(nutno mít zašktnuto políčko "Exportovat startovní listinu")_, a po vyčtení i cílové časy _(nutno mít zašktnuto políčko "Exportovat výsledky")_
+  - QE generuje startovku, po vyčtení se případně aktualizují čipy a startovní časy _(nutno mít zašktnuto políčko "Exportovat startovní listinu")_
+  - po vyčtení čipu QE generuje cílové časy _(nutno mít zašktnuto políčko "Exportovat výsledky")_
   - QE generuje sledy radiokontrol _(pro zahrnutí musí mít kontrola v QE kontrola nastaveno, že je radio – Kategorie/Upravit/Kontroly)_
   * zapnout LiveResults.Client (EmmaClient) a vybrat typ "RaCom Files"
   - nastavit cestu ke startovní listině a výsledkům, které nám generuje QE
