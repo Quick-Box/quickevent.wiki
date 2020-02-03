@@ -3,7 +3,7 @@
 - ředitel závodu sepíše rozpis, případně založí závod
 - zpracovatel (dle rozpisu) vyplní kategorie, termíny, ostatní údaje, přiloží rozpis a další soubory
 
-Dále všechna práce probíhá v QE, není-li uvedeno jinak
+Dále všechno v QE, není-li uvedeno jinak
 ============================
 
 Instalace aplikací a jejich konfigurace
