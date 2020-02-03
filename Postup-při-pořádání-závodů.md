@@ -1,30 +1,32 @@
-Založit závod v ORISu
+(Založit) a vyplnit informace o závodu v ORISu
 =====================
-- ředitel závodu sepíše rozpis, založí závod
-- zpracovatel (dle rozpisu) vyplní kategorie, termíny, ostatní údaje, přiloží rozpis
+- ředitel závodu sepíše rozpis, případně založí závod
+- zpracovatel (dle rozpisu) vyplní kategorie, termíny, ostatní údaje, přiloží rozpis a další soubory
 
-Dále vše v QuickEvent, není-li uvedeno jinak
+Dále všechna práce probíhá v QE, není-li uvedeno jinak
 ============================
 
-Konfigurace a instalace PC
+Instalace aplikací a jejich konfigurace
 ------------
 Instalace je popsána jinde ([https://github.com/fvacek/quickbox/wiki/Installation](https://github.com/fvacek/quickbox/wiki/Installation)), zde jen hlavní principy a záludnosti:
-- při použití databáze SQlite (lze jen při konfiguraci s jedním strojem nebo pro uložení zálohy při vícestrojové konfiguraci přes "Soubor -> Závod -> Exportovat závod") je každý závod představován samostatným souborem s příponou qbe
-- při použití databáze PostgreSQL se musí nejprve ručně vytvořit databáze, která se jmenuje přesně quickevent (na rozdíl od uživatelského jména a hesla, která lze zvolit), jednotlivé závody jsou v ní pak představovány samostatnými schématy - jméno (ID) závodu nesmí začínat číslicí
-  - pokud (na platformě Windows) QuickEvent při pokusu o přístup k PostgreSQL dává chybu (nemůže načíst driver), je potřeba z internetu zdarma stáhnout a na příslušný stroj doinstalovat Visual C++ Redistributable Packages for Visual Studio 2013 ve verzi 32bit. Pokud to nepomůže a program stále hlásí stejnou chybu, zkopírujte soubor libiconv-2.dll z instalačního adresáře PostreSQL (v adresáři bin) do adresáře, kde je nainstalován QuickEvent
-  - konfiguraci závodu v PostreSQL lze obnovit z dříve uložené zálohy zálohy SQlite pomocí "Soubor -> Závod -> Importovat závod"
+- při použití databáze SQLite (lze jen při konfiguraci s jedním strojem nebo pro uložení zálohy při vícestrojové konfiguraci přes "Soubor -> Exportovat -> Závod") je každý závod představován samostatným souborem s příponou .qbe
+- při použití databáze PostgreSQL se musí nejprve ručně vytvořit databáze, která se jmenuje přesně quickevent (na rozdíl od uživatelského jména a hesla, která lze zvolit), jednotlivé závody jsou v ní pak představovány samostatnými schématy – jméno (ID) závodu nesmí začínat číslicí
+  - pokud (na platformě Windows) QuickEvent při pokusu o přístup k PostgreSQL dává chybu (nemůže načíst driver), je potřeba z internetu zdarma stáhnout a na příslušný stroj doinstalovat Visual C++ Redistributable Packages for Visual Studio 2013 ve verzi 32bit. Pokud to nepomůže a program stále hlásí stejnou chybu, zkopírujte soubor libiconv-2.dll z instalačního adresáře PostgreSQL (v adresáři bin) do adresáře, kde je nainstalován QuickEvent
+  - závod uložený jako .qbe soubor lze do PostgreSQL načíst pomocí "Soubor -> Importovat -> Závod"
 - dále je vhodné (na minimálně jeden stroj) instalovat:
-  - ovladač pro vyčítačku čipů (si_usb_driver lze stáhnout ze stránek SPORTident)
-  - malou tiskárničku pro tisk "lístečku" po vyčtení čipu (nenechávat tuto tiskárnu ve Windows jako výchozí - omylem poslaný tisk na tuto tiskárničku dokáže během závodu způsobit hotové peklo v podobě nezastavitelné tiskárničky chrlící metry a metry termopapíru před prodlužující se frontou závodníků čekajících na vyčtení!!!)
-  - tiskárnu na formát minimálně A4 pro tisk startovek, průběžných a konečných výsledků
+  - ovladač pro vyčítací krabičku (USB Driver lze stáhnout ze stránek [SPORTident](https://www.sportident.com/products.html#software))
+  - driver pro malou tiskárničku na tisk "lístečku" po vyčtení čipu (nenechávat tuto tiskárnu ve Windows jako výchozí!)
+    - _omylem poslaný tisk na tuto tiskárničku dokáže během závodu způsobit hotové peklo v podobě nezastavitelné tiskárničky chrlící metry a metry termopapíru před prodlužující se frontou závodníků čekajících na vyčtení!!!_
+  - ovladač pro tiskárnu na formát minimálně A4 pro tisk startovek, průběžných a konečných výsledků
 
-Zadání závodu
+Vytvoření závodu
 -------------
 - import závodu z ORISu "Soubor -> Importovat -> ORIS -> Závod" -> vybrat závod
-- import tratí "Kategorie -> Importovat", pouze při importu pomocí IOF XML 3.0 se bude počítat průměrná rychlost mezi jednotlivými kontrolami (přidáno ve verzi QE 2.2.6)
-  - pokud nesouhlasí kategorie (např. T6 místo T), nejlépe opravit v ORISu a v QE založit závod znovu
-- import klubů "Soubor -> Importovat -> ORIS -> Kluby" a import registrací "Soubor -> Importovat -> ORIS -> Registrace" – aby bylo možno i při provozu offline efektivně na závodě dohlašovat registrované závodníky
-- nastavit datum a čas startu: kliknout na Aktuální etapa E1, pak na ozubená kolečka
+- import tratí "Kategorie -> Importovat", pouze při importu IOF XML 3.0 souboru se bude počítat průměrná rychlost mezi jednotlivými kontrolami (přidáno ve verzi QE 2.2.6)
+  - zkontrolovat v sekci kategorie, že má každá kategorie přiřazenou nějakou trať
+    - _pokud nemá, tak pravděpodobně nesouhlasí kategorie v OCADu a ORISu (např. T6 místo T), nejlépe opravit v ORISu a do QE importovat závod znovu_
+- import klubů a registrací z ORISu (pro efektivní dohlašování registrovaných závodníků) se provádí automaticky spolu s importem závodu, pokud se jedná o závod, který není v ORISu, lze spustit import i ručně "Soubor -> Importovat -> ORIS -> Kluby a registrace"
+- nastavit datum a čas startu závodu: kliknout na "Aktuální etapa E1", pak na ozubená kolečka
 
 Příprava startovek
 ------------------
