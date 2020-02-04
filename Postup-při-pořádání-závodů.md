@@ -9,7 +9,8 @@
 * [Během závodu](#během-závodu)
   * [Prezentace](#prezentace)
   * [Vyčítání](#vyčítání)
-  * [Tisk výsledků během závodů](#tisk-výsledků-během-závodů)
+  * [Tisk výsledků](#tisk-výsledků)
+  * [Zálohování dat](#zálohování-dat)
 * [Po závodě](#po-závodě)
   * [Zveřejnění výsledků](#zveřejnění-výsledků)
 
@@ -101,35 +102,40 @@ Instalace je popsána jinde ([https://github.com/fvacek/quickbox/wiki/Installati
 - v QE má přednost čas startu ze startovací krabičky před startem ve startovce, to lze vhodně využít na malých závodech při výjimečných situacích _(tzn. čas závodníka, který orazil startovací krabičku je vypočítán jako čas cílové krabičky - čas startovní krabičky bez ohledu na to, jaký měl čas ve startovní listině)_
 - až se vrátí startovní listiny od startérů:
   - opravit případně startovní časy závodníkům, kteří z nějakého důvodu startovali jindy, než měli
-  - odznačit příznak "Startuje" závodníkům, kteří nakonec nepřijeli, v "Úseky / Etapy" -> "Zobrazit nestartující závodníky" -> odkliknout příznak "Startuje" daným závodníkům _(díky tomuto kroku nebudou daní závodníci počítáni ve statistikách závodu)_
+  - odznačit příznak "Startuje" závodníkům, kteří nakonec nepřijeli, v "Úseky / Etapy" -> zaškrtnout "Zobrazit nestartující závodníky" -> odkliknout příznak "Startuje" daným závodníkům _(díky tomuto kroku nebudou daní závodníci počítáni ve statistikách závodu)_
 
 ## Vyčítání
 
-- ověřit, jestli funguje vyčítání a tisk lístečku
-  - vzít libovolný čip, skoro určitě bude v sobě mít nějaká data z minulého závodu
-  - ověřit přes SPORTIdent správné nastavení vyčítací krabičky
-  - ve "Vyčítání SI čipů -> Nástroje -> Nystavení vyčítání čipů" nastavit zařízení (číslo portu)
-  - otevřít COM ("Vyčítání SI čipů -> Vyčítací jednotka -> Otevřít COM" nebo kliknout na ikonku vedle "Typ kontroly ražení")
-  - zapnout v "Mezičasy" Automatický tisk
-  - zasunout čip, měl by se vyčíst (s chybou, jako neznámý závodník) a vytiskne se lísteček
-- ... a pak si dát nohy na stůl a kochat se, jak všechno krásně funguje
-
-- když se ozve chyba, řešit (např. závodník běží s jiným čipem, než je nahlášeno..)
+- ve "Vyčítání SI čipů -> Vyčítací jednotka -> Nystavení vyčítací jednotky" nastavit zařízení (zobrazují se pouze aktuálně dostupná zařízení), ostatní věci nechat výchozí _(výchozí hodnoty jsou vždy ty první z výběru)_
+- zkontrolovat, že je mód vyčítací jednotky nastaven na "Závod"
+- přepnout se do okna "Mezičasy", zde nastavit tiskárnu (buď grafickou nebo textovou, návod na nastavení [ZDE](https://github.com/fvacek/quickbox/wiki/Instalace-a-nastaven%C3%AD-tisku-mezi%C4%8Das%C5%AF))
+- povolit automatický tisk _(po vyčtení čipu se vytiskne sám lísteček)_, zaškrtnout pouze tato tiskárna _(čipy, které budou vyčteny v jednotce, která je nastavená v této aplikaci, se budou tisknout pouze na této tiskárně – jinak se mohou vytisknout na jakékoliv tiskárně, která je nastavená na ostatních počítačích)_
+- ve "Vyčítání SI čipů" otevřít spojení s vyčítací jednotkou (otevřít COM) = kliknout na ikonku kabelu vedle "Typ kontroly ražení"
+- před příchodem prvního závodníka ověřit, zda funguje vyčítání a tisk lístečku
+  - vzít libovolný čip, skoro určitě bude mít v sobě nějaká data z minulého závodu, zasunout čip do vyčítací jednotky, měl by se vyčíst (pravděpodobně s chybou, jako neznámý závodník) a vytiskne se lísteček
+  - _v "Mezičasy" lze nastavit, aby se v případě vyčtení "neznámého" čipu vytiskl pouze lísteček s textem "CHYBA" místo lístečku s oraženými kontrolami beze jména_
+- zapnout zvuk na počítači (program upozorňuje na vyčtení půjčeného čipu nebo na vyčtení "neznámého" čipu)
+- když se ozve při vyčítání chyba -> řešit _(většinou závodník běží s jiným čipem, než je nahlášeno..)_
   - pravým tlačítkem kliknout na červený řádek -> "Přiřadit čip závodníkovi" -> vybrat závodníka -> opět pravým na daný řádek a "Vytisknout mezičasy"
-- když se ozve tramvaj, připomenout vrácení čipu
-  - po vrácení zaškrtnout políčko ČV (Čip vrácen)
+- když se ozve "tramvaj", připomenout vrácení čipu
+  - po vrácení čipu zaškrtnout políčko ČV (Čip vrácen)
 
-## Tisk výsledků během závodů
+## Tisk výsledků
 
-Používat okno "Statistiky závodu"
-- vybrat kategorie, které chceme vytisknout, řídit se hlavně dle sloupečku "Nové výsledky"
-- až se vrátí od startérů zápis, kdo odstartoval, odnastavit těm, kdo na start nepřišli, příznak "Startuje", aby se nepočítali do "Nedoběhlo" a bylo vidět, jaké kategorie už je možné uzavřít. K tomu je nutno nejprve nad tabulkou v části "Úseky / Etapy" povolit "Zobrazit nestartující závodníky"
-- pro přípravu vyhlášení lze využít ukazatel "Čas do uzavření" (ukazuje dobu, po kterou někdo ještě může ovlivnit výsledky na prvních třech místech)
-  - pokud je "Čas do uzavření" 0.00, ale vyčítání je dále od cíle, tak se může teoreticky stát, že by někdo pořadí na prvních třech místech ještě mohl ovlivnit
-- před odpojením a uklizením počítače je dobré, exportovat z počítače QBE soubor na flashku, aby se nemuselo se zveřejněním výsledků čekat na zapojení tohoto počítače, ale dalo se to udělat i z jiného (navíc je to dobrá záloha, aby se výsledky neztratily, kdyby se třeba s počítačem během stěhování něco stalo)
+- využívat okno "Statistiky závodu" _("Zobrazit -> Statistiky závodu")_
+- je možné vytisknout výsledky všech kategorií s novými závodníky nebo vybrat ručně jednotlivé kategorie, které chceme vytisknout (většinou se řídit dle sloupečku "Nové výsledky")
+- aby bylo vidět, které kategorie již lze uzavřít, je nutné provést krok "až se vrátí startovní listiny od startérů", který je popsaný jako poslední v [Prezentace](#prezentace)
+  - o kategorii lze říci, že je uzavřená, pokud počet doběhlých závodníků je stejný jako počet startujících (sloupce "Doběhlo" a "Závodníků")
+  - pro přípravu vyhlášení lze také využít ukazatel "Čas do uzavření" (ukazuje dobu, po kterou někdo ještě může ovlivnit výsledky na prvních třech místech)
+  - POZOR: pokud je "Čas do uzavření" 0.00, ale vyčítání je dále od cíle, tak se může stát, že by někdo pořadí na prvních třech místech ještě mohl ovlivnit!!
+
+## Zálohování dat
+
+- během závodu čas od času raději provést zálohu všech dat _(alespoň po každé fázi závodu, včetně přípravných – po vytvoření startovek, prezentaci, několik během vyčítání a po skončení závodu finální)_
+  - postup zálohování je stejný pro SQLite (konfigurace s jedním strojem) i pro PostgreSQL (více počítačů)
+  - stačí provést "Soubor -> Exportovat -> Závod" a uložit soubor nejlépe na externí pevný disk
 
 # Po závodě
 ## Zveřejnění výsledků
 
-- vyexportovat výsledky z QE "Úseky / Etapy -> Exportovat / Výsledky / IOF XML 3.0" a nahrát do ORISu přes "Akce -> Nahrát výsledky"
-
+- vyexportovat výsledky z QE "Úseky / Etapy -> Exportovat -> Výsledky -> IOF XML 3.0" a nahrát do ORISu přes "Akce -> Nahrát výsledky"
