@@ -106,7 +106,7 @@ Instalace je popsána jinde ([https://github.com/fvacek/quickbox/wiki/Installati
 
 ## Vyčítání
 
-- ve "Vyčítání SI čipů -> Vyčítací jednotka -> Nystavení vyčítací jednotky" nastavit zařízení (zobrazují se pouze aktuálně dostupná zařízení), ostatní věci nechat výchozí _(výchozí hodnoty jsou vždy ty první z výběru)_
+- ve "Vyčítání SI čipů -> Vyčítací jednotka -> Nastavení vyčítací jednotky" nastavit zařízení _(zobrazují se pouze aktuálně dostupná zařízení)_, ostatní věci nechat výchozí _(výchozí hodnoty jsou vždy ty první z výběru)_
 - zkontrolovat, že je mód vyčítací jednotky nastaven na "Závod"
 - přepnout se do okna "Mezičasy", zde nastavit tiskárnu (buď grafickou nebo textovou, návod na nastavení [ZDE](https://github.com/fvacek/quickbox/wiki/Instalace-a-nastaven%C3%AD-tisku-mezi%C4%8Das%C5%AF))
 - povolit automatický tisk _(po vyčtení čipu se vytiskne sám lísteček)_, zaškrtnout pouze tato tiskárna _(čipy, které budou vyčteny v jednotce, která je nastavená v této aplikaci, se budou tisknout pouze na této tiskárně – jinak se mohou vytisknout na jakékoliv tiskárně, která je nastavená na ostatních počítačích)_
@@ -123,7 +123,7 @@ Instalace je popsána jinde ([https://github.com/fvacek/quickbox/wiki/Installati
 ## Tisk výsledků
 
 - využívat okno "Statistiky závodu" _("Zobrazit -> Statistiky závodu")_
-- je možné vytisknout výsledky všech kategorií s novými závodníky nebo vybrat ručně jednotlivé kategorie, které chceme vytisknout (většinou se řídit dle sloupečku "Nové výsledky")
+- je možné vytisknout výsledky všech kategorií s novými závodníky (ikonka tiskárny s hvězdičkou) nebo vybrat ručně jednotlivé kategorie, které chceme vytisknout (většinou se řídit dle sloupečku "Nové výsledky") a kliknout na "obyčejnou" tiskárnu
 - aby bylo vidět, které kategorie již lze uzavřít, je nutné provést krok "až se vrátí startovní listiny od startérů", který je popsaný jako poslední v [Prezentace](#prezentace)
   - o kategorii lze říci, že je uzavřená, pokud počet doběhlých závodníků je stejný jako počet startujících (sloupce "Doběhlo" a "Závodníků")
   - pro přípravu vyhlášení lze také využít ukazatel "Čas do uzavření" (ukazuje dobu, po kterou někdo ještě může ovlivnit výsledky na prvních třech místech)
@@ -131,9 +131,9 @@ Instalace je popsána jinde ([https://github.com/fvacek/quickbox/wiki/Installati
 
 ## Zálohování dat
 
-- během závodu čas od času raději provést zálohu všech dat _(alespoň po každé fázi závodu, včetně přípravných – po vytvoření startovek, prezentaci, několik během vyčítání a po skončení závodu finální)_
+- během závodu provést čas od času raději zálohu všech dat _(alespoň po každé fázi závodu, včetně přípravných – po vytvoření startovek, prezentaci, několik během vyčítání a po skončení závodu)_
   - postup zálohování je stejný pro SQLite (konfigurace s jedním strojem) i pro PostgreSQL (více počítačů)
-  - stačí provést "Soubor -> Exportovat -> Závod" a uložit soubor nejlépe na externí pevný disk
+  - záloha se vytvoří pomocí "Soubor -> Exportovat -> Závod" a nejlépe by se měla uložit na externí pevný disk
 
 # Po závodě
 ## Zveřejnění výsledků
