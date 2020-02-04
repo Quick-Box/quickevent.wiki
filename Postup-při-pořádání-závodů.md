@@ -1,4 +1,5 @@
 # Obsah
+_Tento návod je aktualizován pro verzi QuickEventu 2.3.4_
 * [Před závodem](#před-závodem)
   * [(Založit) a vyplnit informace o závodu v ORISu](#založit-a-vyplnit-informace-o-závodu-v-orisu)
   * [Instalace aplikací a jejich konfigurace](#instalace-aplikací-a-jejich-konfigurace)
