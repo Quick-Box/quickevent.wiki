@@ -1,13 +1,25 @@
-(Založit) a vyplnit informace o závodu v ORISu
-=====================
+# Obsah
+* [Před závodem](#před-závodem)
+  * [(Založit) a vyplnit informace o závodu v ORISu](#založit-a-vyplnit-informace-o-závodu-v-orisu)
+  * [Instalace aplikací a jejich konfigurace](#instalace-aplikací-a-jejich-konfigurace)
+  * [Vytvoření závodu](#vytvoření-závodu)
+  * [Příprava startovek](#příprava-startovek)
+  * [Příprava kontrol před závodem](#příprava-kontrol-před-závodem)
+* [Během závodu](#během-závodu)
+  * [Prezentace](#prezentace)
+  * [Vlastní závod](#vlastní-závod)
+  * [Tisk výsledků během závodů](#tisk-výsledků-během-závodů)
+* [Po závodě](#po-závodě)
+  * [Zveřejnění výsledků](#zveřejnění-výsledků)
+
+# Před závodem
+## (Založit) a vyplnit informace o závodu v ORISu
+
 - ředitel závodu sepíše rozpis, případně založí závod
 - zpracovatel (dle rozpisu) vyplní kategorie, termíny, ostatní údaje, přiloží rozpis a další soubory
 
-Dále všechno v QE, není-li uvedeno jinak
-============================
+## Instalace aplikací a jejich konfigurace
 
-Instalace aplikací a jejich konfigurace
-------------
 Instalace je popsána jinde ([https://github.com/fvacek/quickbox/wiki/Installation](https://github.com/fvacek/quickbox/wiki/Installation)), zde jen hlavní principy a záludnosti:
 - při použití databáze SQLite (lze jen při konfiguraci s jedním strojem nebo pro uložení zálohy při vícestrojové konfiguraci přes "Soubor -> Exportovat -> Závod") je každý závod představován samostatným souborem s příponou .qbe
 - při použití databáze PostgreSQL se musí nejprve ručně vytvořit databáze, která se jmenuje přesně quickevent (na rozdíl od uživatelského jména a hesla, která lze zvolit), jednotlivé závody jsou v ní pak představovány samostatnými schématy – jméno (ID) závodu nesmí začínat číslicí
@@ -19,8 +31,8 @@ Instalace je popsána jinde ([https://github.com/fvacek/quickbox/wiki/Installati
     - _omylem poslaný tisk na tuto tiskárničku dokáže během závodu způsobit hotové peklo v podobě nezastavitelné tiskárničky chrlící metry a metry termopapíru před prodlužující se frontou závodníků čekajících na vyčtení!!!_
   - ovladač pro tiskárnu na formát minimálně A4 pro tisk startovek, průběžných a konečných výsledků
 
-Vytvoření závodu
--------------
+## Vytvoření závodu
+
 - import závodu z ORISu "Soubor -> Importovat -> ORIS -> Závod" -> vybrat závod
 - import tratí "Kategorie -> Importovat", pouze při importu IOF XML 3.0 souboru se bude počítat průměrná rychlost mezi jednotlivými kontrolami (přidáno ve verzi QE 2.2.6)
   - zkontrolovat v sekci kategorie, že má každá kategorie přiřazenou nějakou trať
@@ -28,8 +40,8 @@ Vytvoření závodu
 - import klubů a registrací z ORISu (pro efektivní dohlašování registrovaných závodníků) se provádí automaticky spolu s importem závodu, pokud se jedná o závod, který není v ORISu, lze spustit import i ručně "Soubor -> Importovat -> ORIS -> Kluby a registrace"
 - nastavit datum a čas startu závodu: kliknout na "Aktuální etapa E1", pak na ozubená kolečka
 
-Příprava startovek
-------------------
+## Příprava startovek
+
 - import rankingu (pokud se používá losování s ohledem na ranking)
   - vyexportovat ranking jako CSV z ORISu (k rozhodnému datu, obvykle poslední den předcházejícího měsíce)
   - provést import rankingu "Soubor -> Importovat -> Textový soubor -> Rankingová data v CSV (formát ORISu)"
@@ -57,16 +69,16 @@ Příprava startovek
   - startovky se z QE vyexportují v "Úseky / Etapy -> Exportovat -> Startovní listina -> XML -> IOF XML 3.0" (tento soubor lze poté nahrát do ORISu přes "Akce -> Nahrát startovku")
   - pro web lze provést export startovek do HTML v "Úseky / Etapy -> Exportovat -> Startovní listina -> HTML -> Kategorie/Kluby"
 
-Příprava kontrol před závodem
------------------------------
+## Příprava kontrol před závodem
 
 Zkontrolovat kontroly, nastavit čas (SPORTident Config+)
 - zrušit u vyčítací krabičky Legacy protocol 
 - dříve musela mít vyčítací krabička nastaveno Auto Send (jinak nastávaly chyby `DriverInfo: <ERR> RX data timeout`), ale dnes je doporučeno mít tuto možnost vypnutou
 - zrušit volbu SI-cards 6 with 192 punches, u všech kontrol i u vyčítací krabičky, jinak způsobuje chybu vyčítání. Projevuje se to tak, ze čip je načten, ale nejsou tam mezičasy. Průběh kontrolami a výsledný čas je vyhodnocen správně.
 
-Prezentace
-----------
+# Během závodu
+## Prezentace
+
 - před začátkem prezentace vyplnit v "Závodníci -> Čipy -> Čipy k zapůjčení" všechny čipy, které se budou půjčovat
 - pro dohlášení závodníka se v "Závodníci" klikne na ikonku vložení řádku (pod filtrem kategorií)
   - vyplnit minimálně kategorii, jméno, příjmení a číslo čipu
@@ -76,8 +88,8 @@ Prezentace
 - po skončení prezentace vytisknout aktualizované startovky (po kategoriích a pro startéry) a poslat na start
 - v QE má přednost čas startu ze startovací krabičky před startem ve startovce, to lze vhodně využít na malých závodech při výjimečných situacích
 
-Vlastní závod
--------------
+## Vlastní závod
+
 - ověřit, jestli funguje vyčítání a tisk lístečku
   - vzít libovolný čip, skoro určitě bude v sobě mít nějaká data z minulého závodu
   - ověřit přes SPORTIdent správné nastavení vyčítací krabičky
@@ -92,8 +104,8 @@ Vlastní závod
 - když se ozve tramvaj, připomenout vrácení čipu
   - po vrácení zaškrtnout políčko ČV (Čip vrácen)
 
-Tisk výsledků během závodů
---------------------------
+## Tisk výsledků během závodů
+
 Používat okno "Statistiky závodu"
 - vybrat kategorie, které chceme vytisknout, řídit se hlavně dle sloupečku "Nové výsledky"
 - až se vrátí od startérů zápis, kdo odstartoval, odnastavit těm, kdo na start nepřišli, příznak "Startuje", aby se nepočítali do "Nedoběhlo" a bylo vidět, jaké kategorie už je možné uzavřít. K tomu je nutno nejprve nad tabulkou v části "Úseky / Etapy" povolit "Zobrazit nestartující závodníky"
@@ -101,8 +113,8 @@ Používat okno "Statistiky závodu"
   - pokud je "Čas do uzavření" 0.00, ale vyčítání je dále od cíle, tak se může teoreticky stát, že by někdo pořadí na prvních třech místech ještě mohl ovlivnit
 - před odpojením a uklizením počítače je dobré, exportovat z počítače QBE soubor na flashku, aby se nemuselo se zveřejněním výsledků čekat na zapojení tohoto počítače, ale dalo se to udělat i z jiného (navíc je to dobrá záloha, aby se výsledky neztratily, kdyby se třeba s počítačem během stěhování něco stalo)
 
+# Po závodě
+## Zveřejnění výsledků
 
-Zveřejnění výsledků
--------------
 - vyexportovat výsledky z QE "Úseky / Etapy -> Exportovat / Výsledky / IOF XML 3.0" a nahrát do ORISu přes "Akce -> Nahrát výsledky"
 
