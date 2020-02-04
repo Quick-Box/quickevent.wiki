@@ -4,10 +4,11 @@
   * [Instalace aplikací a jejich konfigurace](#instalace-aplikací-a-jejich-konfigurace)
   * [Vytvoření závodu](#vytvoření-závodu)
   * [Příprava startovek](#příprava-startovek)
-  * [Příprava kontrol před závodem](#příprava-kontrol-před-závodem)
+  * [Nastavení kontrol](#nastavení-kontrol)
+  * [Půjčování čipů](#půjčování-čipů)
 * [Během závodu](#během-závodu)
   * [Prezentace](#prezentace)
-  * [Vlastní závod](#vlastní-závod)
+  * [Vyčítání](#vyčítání)
   * [Tisk výsledků během závodů](#tisk-výsledků-během-závodů)
 * [Po závodě](#po-závodě)
   * [Zveřejnění výsledků](#zveřejnění-výsledků)
@@ -69,26 +70,40 @@ Instalace je popsána jinde ([https://github.com/fvacek/quickbox/wiki/Installati
   - startovky se z QE vyexportují v "Úseky / Etapy -> Exportovat -> Startovní listina -> XML -> IOF XML 3.0" (tento soubor lze poté nahrát do ORISu přes "Akce -> Nahrát startovku")
   - pro web lze provést export startovek do HTML v "Úseky / Etapy -> Exportovat -> Startovní listina -> HTML -> Kategorie/Kluby"
 
-## Příprava kontrol před závodem
+## Nastavení kontrol
 
-Zkontrolovat kontroly, nastavit čas (SPORTident Config+)
-- zrušit u vyčítací krabičky Legacy protocol 
-- dříve musela mít vyčítací krabička nastaveno Auto Send (jinak nastávaly chyby `DriverInfo: <ERR> RX data timeout`), ale dnes je doporučeno mít tuto možnost vypnutou
-- zrušit volbu SI-cards 6 with 192 punches, u všech kontrol i u vyčítací krabičky, jinak způsobuje chybu vyčítání. Projevuje se to tak, ze čip je načten, ale nejsou tam mezičasy. Průběh kontrolami a výsledný čas je vyhodnocen správně.
+- zkontrolovat čísla kontrol a nastavit jim správný čas ([SPORTident Config+](https://www.sportident.com/products.html#software))
+- zrušit u vyčítací krabičky Legacy protocol a Auto send
+- zrušit volbu SI-card6 with 192 punches u všech kontrol i u vyčítací krabičky, jinak způsobuje chybu při vyčítání
+  - _ta se projevuje tak, ze čip je načten, ale nejsou načteny mezičasy (průběh kontrolami a výsledný čas je vyhodnocen správně)_
+
+## Půjčování čipů
+- do QE je vhodné předem vyplnit všechna čísla čipů, které se budou nabízet na půjčení (potom se tím nemusí zdržovat obsluha při prezentaci)
+- zadávání probíhá v "Závodníci -> Čipy -> Čipy k zapůjčení"
+  - _pokud půjčované čipy tvoří souvislou řadu čísel, lze jejich vyplnění zrychlit následujícím trikem: nejdříve přidáte tolik řádků, kolik máte čipů, následně označíte všechny buňky ve sloupci SI -> pravé tlačíko myši -> Vygenerovat posloupnost ve výběru -> zadat první číslo čipu -> OK_
 
 # Během závodu
 ## Prezentace
 
-- před začátkem prezentace vyplnit v "Závodníci -> Čipy -> Čipy k zapůjčení" všechny čipy, které se budou půjčovat
 - pro dohlášení závodníka se v "Závodníci" klikne na ikonku vložení řádku (pod filtrem kategorií)
-  - vyplnit minimálně kategorii, jméno, příjmení a číslo čipu
-  - potom kliknout na E1 (nebo číslo dané etapy) a přidělit startovní čas. Pokud seřadíme řádky podle startovního času, tak se vakanti poznají podle zelené čáry - vakant samotný v tomto přehledu vidět není. 
-  - na E1 (nebo číslo dané etapy) se kliká vždy – i u závodníků z kategorií, kde se časy nepřidělují (P, HDR) – potom okno bez dalších akcí jen zavřete (vytvoří se záznam pro daného závodníka v dané etapě)
-- půjčení čipu se nikde nezatrhává – program automaticky půjčený čip pozná podle čísel, které jsme zadali do tabulky s čipy k zapůjčení (viz první bod v této sekci) 
+  - pokud je závodník registrován v ČSOS, stačí napsat jeho registraci/číslo čipu/příjmení do první kolonky v dialogu a zbytek údajů (jméno, příjmení, číslo SI čipu, registrace a licence) by se měl načíst z registrací
+  - poté zkontrolovat a případně minimálně dovyplnit jméno, příjmení, číslo čipu a vybrat správnou kategorii
+  - následně kliknout na E1 (nebo číslo dané etapy) a přidělit startovní čas
+    - pokud seřadíme řádky podle startovního času vzestupně, tak se vakanti poznají podle zelené čáry – vakant samotný v tomto přehledu vidět není (více o vakantech [ZDE](https://github.com/fvacek/quickbox/issues/477#issuecomment-554870273))
+  - na E1 (nebo číslo dané etapy) se kliká vždy – i u závodníků z kategorií, kde se časy nepřidělují (P, HDR), potom okno bez dalších akcí jen zavřete _(tímto krokem se vytváří záznam o tom, že daný závodník startuje v dané etapě)_
+- alternativně lze dohlašovat závodníky následujícím způsobem:
+  - v sekci "Vyčítání SI čipů" přepnout mód vyčítací jednotky na "Přihlášky", v sekci "Závodníci" zatrhnout volbu "Upravit po oražení"
+  - ve chvíli, kdy někdo vloží čip do vyčítací jednotky, tak se objeví dialog pro přidání nebo úpravení závodníka (záleží na tom, jestli je daný čip již přiřazený k nějakému závodníkovi)
+  - pokud tento čip žádný závodník zatím nemá, ale číslo čipu je nalezeno v registracích, tak se předvyplní políčka jméno, příjmení, číslo SI čipu, registrace a licence
+  - po skončení prezentace nezapomenout přepnout mód vyčítací jednotky ve "Vyčítání SI čipů" na "Závod"
+- půjčení čipu se nikde nezatrhává – program automaticky půjčený čip pozná podle čísel, které jsme zadali do tabulky s čipy k zapůjčení (viz sekce [Půjčování čipů](#půjčování-čipů)) 
 - po skončení prezentace vytisknout aktualizované startovky (po kategoriích a pro startéry) a poslat na start
-- v QE má přednost čas startu ze startovací krabičky před startem ve startovce, to lze vhodně využít na malých závodech při výjimečných situacích
+- v QE má přednost čas startu ze startovací krabičky před startem ve startovce, to lze vhodně využít na malých závodech při výjimečných situacích _(tzn. čas závodníka, který orazil startovací krabičku je vypočítán jako čas cílové krabičky - čas startovní krabičky bez ohledu na to, jaký měl čas ve startovní listině)_
+- až se vrátí startovní listiny od startérů:
+  - opravit případně startovní časy závodníkům, kteří z nějakého důvodu startovali jindy, než měli
+  - odznačit příznak "Startuje" závodníkům, kteří nakonec nepřijeli, v "Úseky / Etapy" -> "Zobrazit nestartující závodníky" -> odkliknout příznak "Startuje" daným závodníkům _(díky tomuto kroku nebudou daní závodníci počítáni ve statistikách závodu)_
 
-## Vlastní závod
+## Vyčítání
 
 - ověřit, jestli funguje vyčítání a tisk lístečku
   - vzít libovolný čip, skoro určitě bude v sobě mít nějaká data z minulého závodu
