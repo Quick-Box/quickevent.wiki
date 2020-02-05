@@ -1,5 +1,10 @@
 ## Klávesové zkratky
-* seznam klávesových zkratek: [ODKAZ](https://github.com/fvacek/quickbox/wiki/Kl%C3%A1vesov%C3%A9-zkratky)
+Modul závodníci:
+* `Ctrl + Insert` -- přidání závodníka
+* `Ctrl + Delete` -- vymazání závodníka _(daný závodník musí být označen)_
+
+Modul úseky / etapy:
+* `Ctrl + P` -- tisk výsledků aktuální etapy
 ## Přesouvání startovních časů
 ## Kopírování dat z tabulkových procesorů a textových editorů
 ## Export dat z tabulek do tabulkových procesorů a textových editorů
