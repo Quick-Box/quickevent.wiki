@@ -71,6 +71,11 @@ Instalace je popsána jinde ([https://github.com/fvacek/quickbox/wiki/Installati
 - zveřejnit startovky
   - startovky se z QE vyexportují v "Úseky / Etapy -> Exportovat -> Startovní listina -> XML -> IOF XML 3.0" (tento soubor lze poté nahrát do ORISu přes "Akce -> Nahrát startovku")
   - pro web lze provést export startovek do HTML v "Úseky / Etapy -> Exportovat -> Startovní listina -> HTML -> Kategorie/Kluby"
+- v případě potřeby je možné kdykoliv synchronizovat záznamy v QE s ORISem "Soubor -> Importovat -> ORIS -> Synchronizovat záznamy aktuálního závodu"
+  - _osobně se mi osvědčilo dohlašovat závodníky po uzavření přihlášek následujícím způsobem:_
+    - _dohlásit daného závodníka přímo do ORISu – závodník se poté nemusí stavovat na prezentaci a startovné za něj zaplatí jeho klub_
+    - _pokud už proběhl import celého závodu (popsaný ve [Vytvoření závodu](#vytvoření-závodu)), tak provést synchronizaci záznamů s ORISem a případně přidělit danému závodníkovi startovní čas (pokud jsou již vytvořeny startovky)_
+    - _nahrát případně aktualizované startovky na ORIS_
 
 ## Nastavení kontrol
 
