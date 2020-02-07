@@ -30,7 +30,7 @@ _Tento návod je aktualizován pro verzi QuickEventu 2.3.4_
   - pokud (na platformě Windows) QuickEvent při pokusu o přístup k PostgreSQL dává chybu (nemůže načíst driver), je potřeba z internetu zdarma stáhnout a na příslušný stroj doinstalovat Visual C++ Redistributable Packages for Visual Studio 2013 ve verzi 32bit. Pokud to nepomůže a program stále hlásí stejnou chybu, zkopírujte soubor libiconv-2.dll z instalačního adresáře PostgreSQL (v adresáři bin) do adresáře, kde je nainstalován QuickEvent
   - závod uložený jako .qbe soubor lze do PostgreSQL načíst pomocí "Soubor -> Importovat -> Závod"
 - dále je vhodné (na minimálně jeden stroj) instalovat:
-  - ovladač pro vyčítací krabičku (USB Driver lze stáhnout ze stránek [SPORTident](https://www.sportident.com/products.html#software))
+  - ovladač pro vyčítací krabičku na každý stroj, s nímž se počítá na vyčítání SI čipů (nutné pro vyčítací jednotky typu BSM7/8; USB Driver lze stáhnout ze stránek [SPORTident](https://www.sportident.com/products.html#software))
   - driver pro malou tiskárničku na tisk "lístečku" po vyčtení čipu (nenechávat tuto tiskárnu ve Windows jako výchozí!)
     - _omylem poslaný tisk na tuto tiskárničku dokáže během závodu způsobit hotové peklo v podobě nezastavitelné tiskárničky chrlící metry a metry termopapíru před prodlužující se frontou závodníků čekajících na vyčtení!!!_
   - ovladač pro tiskárnu na formát minimálně A4 pro tisk startovek, průběžných a konečných výsledků
@@ -133,7 +133,7 @@ _Tento návod je aktualizován pro verzi QuickEventu 2.3.4_
 - ve "Vyčítání SI čipů -> Vyčítací jednotka -> Nastavení vyčítací jednotky" nastavit zařízení _(zobrazují se pouze aktuálně dostupná zařízení)_, ostatní věci nechat výchozí _(výchozí hodnoty jsou vždy ty první z výběru)_
   - správné číslo COM portu lze případně ověřit v [SPORTident Config+](https://www.sportident.com/products.html#software) nebo ve Windows ve správci zařízení
 - zkontrolovat, že je mód vyčítací jednotky nastaven na "Závod"
-- přepnout se do okna "Mezičasy", zde nastavit tiskárnu (buď grafickou nebo textovou, návod na nastavení [ZDE](https://github.com/fvacek/quickbox/wiki/Instalace-a-nastaven%C3%AD-tisku-mezi%C4%8Das%C5%AF))
+- přepnout se do okna "Mezičasy", zde nastavit tiskárnu (buď grafickou nebo textovou, návod na nastavení [ZDE](https://github.com/fvacek/quickbox/wiki/Instalace-tisk%C3%A1rny-a-nastaven%C3%AD-tisku-mezi%C4%8Das%C5%AF))
 - povolit automatický tisk _(po vyčtení čipu se vytiskne sám lísteček)_, zaškrtnout pouze tato tiskárna _(čipy, které budou vyčteny v jednotce, která je nastavená v této aplikaci, se budou tisknout pouze na této tiskárně – jinak se mohou vytisknout na jakékoliv tiskárně, která je nastavená na ostatních počítačích)_
 - ve "Vyčítání SI čipů" otevřít spojení s vyčítací jednotkou (otevřít COM) = kliknout na ikonku kabelu vedle "Typ kontroly ražení"
 - před příchodem prvního závodníka ověřit, zda funguje vyčítání a tisk lístečku
