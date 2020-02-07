@@ -5,11 +5,11 @@ Popis je zatím jen pro Windows, vyzkoušeno s tiskárnou typu EPSON TM-T20.
 - **grafický tisk** (pomalejší, ale trochu hezčí tisk mezičasů); pro zprovoznění tisku stačí jen
    tiskárnu vybrat ze seznamu v záložce Mezičasy / Tiskárna / Grafická tiskárna
 - **znakový tisk** (velice rychlý, ale "jen" znakový); nastavení je to malinko složitější:
-  * přidejte (ručně) novou tiskárnu do Windows, zvolte, že není v seznamu a chcete ji přidat pomocí ručního nastavení
+  * přidejte (ručně) novou tiskárnu do Windows – zvolte, že není v seznamu a chcete ji přidat pomocí ručního nastavení
   * zvolit port tiskárny: Použít stávající port; vybrat USB001 (Virtuální port tiskárny pro USB)
   * vybrat ovladač tiskárny Generic / Text only _(možná by šlo vybrat i konkrétní ovladač, ale s tímto to jde také)_
   * zadejte název tiskárny _(na tom moc nezáleží, můžete ponechat)_
-  * sdílení tiskárny: toto je důležité, vyberte **Sdílet** a zadejte název sdílení třeba **GenericTextOnly** _(v tomto názvu je vhodné nezadávat mezery, diakritiku apod.)_
+  * sdílení tiskárny: toto je důležité, vyberte **Sdílet** a zadejte název sdílení třeba **GenericTextOnly** _(v tomto názvu je vhodné nezadávat mezery, diakritiku apod.; umístění a komentář není třeba vyplňovat)_
   * potvrďte dialog
   * v QuickEventu v záložce Mezičasy / Tiskárna / Znaková tiskárna zadejte LPT device = "\\\localhost\GenericTextOnly"
     - na začátku jsou opravdu dvě zpětná lomítka
