@@ -2,9 +2,9 @@ Popis je zatím jen pro Windows, vyzkoušeno s tiskárnou typu EPSON TM-T20.
 
 1. Nainstalujte ovladač tiskáry
 2. QE podporuje dva typy tisku:
-- **grafický tisk** (pomalejší, ale trochu hezčí tisk mezičasů) stačí jen
+- **grafický tisk** (pomalejší, ale trochu hezčí tisk mezičasů); pro zprovoznění tisku stačí jen
    tiskárnu vybrat ze seznamu v záložce Mezičasy / Tiskárna / Grafická tiskárna
-- **znakový tisk** (velice rychlý, ale "jen" znakový) je to malinko složitější:
+- **znakový tisk** (velice rychlý, ale "jen" znakový); nastavení je to malinko složitější:
   * přidejte (ručně) novou tiskárnu do Windows, zvolte, že není v seznamu a chcete ji přidat pomocí ručního nastavení
   * zvolit port tiskárny: Použít stávající port; vybrat USB001 (Virtuální port tiskárny pro USB)
   * vybrat ovladač tiskárny Generic / Text only _(možná by šlo vybrat i konkrétní ovladač, ale s tímto to jde také)_
