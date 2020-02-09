@@ -9,7 +9,7 @@ Single, multi-day events, relays and teams can be organized currently. Tester fe
 There are two modes:
 
 * Single user with SQLite SQL storage.
-* Multiuser with Postgre SQL storage and SQLite backup. You have to [install & configure Postgre SQL](Installation) on your own in this case.
+* Multiuser with PostgreSQL storage and SQLite backup. You have to [install & configure Postgre SQL](Instalace) on your own in this case (manual in Czech).
 * You can migrate your event from SQLite to Postgres and vice versa whenever you need.
 
 Useful links:
@@ -24,4 +24,4 @@ Useful links:
 
 České návody:
 * [[Uživatelská příručka|QuickEvent-Users-Guide-CZ]]
-* [Zlínská uživatelská příručka](https://docs.google.com/document/d/1W8cPFhdmi7qP76Qv8TkzROivUucRSOzlqyeKix4pB7U/edit?usp=sharing) Děkujeme uživateli [Tomaqa](https://github.com/Tomaqa)
+* [Zlínská uživatelská příručka](https://docs.google.com/document/d/1W8cPFhdmi7qP76Qv8TkzROivUucRSOzlqyeKix4pB7U/edit?usp=sharing), děkujeme uživateli [Tomaqa](https://github.com/Tomaqa)
