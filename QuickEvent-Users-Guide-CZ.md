@@ -4,7 +4,7 @@
 * [[Co program umí]]
 * [[Čipy, mezičasy a trocha základní filozofie programu]]
 * [[Často kladené otázky, FAQ]]
-* [[Instalace QE a PostgreSQL|Installation]]
+* [[Instalace QE a PostgreSQL|Instalace]]
 * [[Instalace tiskárny a nastavení tisku mezičasů]]
 * [[Online mezičasy / Liveresultat / Emma ]]
 * [[Postup při pořádání závodů]]
