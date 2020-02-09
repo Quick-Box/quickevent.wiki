@@ -39,7 +39,7 @@ Nastavení pro síťové zapojení QuickEventu
 **2. Vytvořit databázi QuickEvent pomocí SQL dotazu**;
 každý krok zvlášť: 1. tvorba uživatele, 2. tvorba databáze (databáze se musí jmenovat quickevent, jak je na obrázku);
 
-![Postup tvorby databáze](images/qe/QUE_PGADMIN_SQL.png);
+![Postup tvorby databáze](images/qe/QUE_PGADMIN_SQL.png)
 
 **3. Upravit konfigurační soubory PostgreSQL**;
 nutné upravit oba soubory;
