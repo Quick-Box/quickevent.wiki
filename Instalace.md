@@ -13,7 +13,10 @@
 
 # Instalace a nastavení PostgreSQL
 ## OS Windows
-* stáhnout instalační balíček z [https://www.postgresql.org/download/](https://www.postgresql.org/download/) a provést instalaci
+* stáhnout instalační balíček z [https://www.enterprisedb.com/downloads/postgres-postgresql-downloads](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads)
+* bezproblémová funkčnost je ověřena s verzí PostreSQL 9.6.x (32 bit)
+* provést instalaci (lze ponechat výchozí hodnoty, jen je potřeba vyplnit heslo pro superusera)
+* po instalaci se vám možná otevře Stack Builder, zde není třeba vybírat pro instalaci žádné další věci
 
 ## Linux
 * Debian  
