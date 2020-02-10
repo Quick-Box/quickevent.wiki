@@ -5,7 +5,7 @@
 
 ## Linux
 * stáhnout univerzální AppImage z [https://github.com/fvacek/quickbox/releases](https://github.com/fvacek/quickbox/releases)
-* přidat právo na spuštění souboru `chmod +x`, poté lze aplikaci spustit
+* přidat souboru právo na spuštění `chmod +x`, poté lze aplikaci spustit
 * pro úspěšné připojení vyčítací jednotky musí být uživatel v linuxové `dialout` skupině  
 ```sudo usermod -aG dialout $USER```
 * pro úspěšné připojení k znakové tiskárně musí být uživatel v linuxové `lp` skupině  
@@ -14,7 +14,7 @@
 # Instalace a nastavení PostgreSQL
 ## OS Windows
 * stáhnout instalační balíček z [https://www.enterprisedb.com/downloads/postgres-postgresql-downloads](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads)
-* bezproblémová funkčnost je ověřena s verzí PostreSQL 9.6.x (32 bit)
+* funkčnost je ověřena s verzí PostreSQL 9.6.x (32 bit)
 * provést instalaci (lze ponechat výchozí hodnoty, jen je potřeba vyplnit heslo pro superusera)
 * po instalaci se vám možná otevře Stack Builder, zde není třeba vybírat pro instalaci žádné další věci
 
