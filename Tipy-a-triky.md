@@ -6,15 +6,15 @@
   * `Ctrl + P` -- tisk výsledků aktuální etapy
 
 ## Přesouvání startovních časů
-* časy závodníků lze přesouvat pomocí metody drag'n'drop v rámci kategorie (kliknu na startovní čas závodníka a přesunu ho na startovní čas jiného závodníka, s kterým ho chci prohodit)
+* časy závodníků lze přesouvat pomocí metody drag'n'drop v rámci kategorie _(kliknout na startovní čas závodníka a přesunout ho na startovní čas jiného závodníka, s kterým ho chci prohodit)_
 
 ## Kopírování dat z tabulkových procesorů a textových editorů do QE
 * pro úspěšné překopírování např. dat z excelu je nutné mít data v excelu ve stejném pořadí jako v QE
-* v excelu označit buňky dané buňky -> CTRL+C, v QE označit první buňku v daném sloupci/řádku -> pravé tlačítko myši -> Vložit
+* v excelu označit dané buňky -> CTRL+C, v QE označit první buňku v daném sloupci/řádku -> pravé tlačítko myši -> Vložit
 
 ## Export dat z tabulek v QE do tabulkových procesorů a textových editorů
-* pro kopírování dat z jednotlivých sloupců můžu občas stačit označit vybrané buňky -> pravé tlačítko myši -> Kopírovat
-* v nějakých situacích někdy může pomocit označit vybrané buňky -> pravé tlačítko myši -> Kopírovat speciálně (lze vybrat oddělovač políček a řádků)
+* pro kopírování dat z jednotlivých sloupců může občas stačit označit vybrané buňky -> pravé tlačítko myši -> Kopírovat
+* v nějakých situacích někdy může pomoci označit vybrané buňky -> pravé tlačítko myši -> Kopírovat speciálně _(lze vybrat oddělovač políček a řádků)_
 * případně je možnost data exportovat ve formátu CSV:
   * pravé tlačítko myši na jakoukoliv buňku tabulky -> Exportovat -> CSV _(zde lze následně nastavit mnoho různých věcí..)_
 
