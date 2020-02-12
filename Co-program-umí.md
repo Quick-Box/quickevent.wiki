@@ -20,7 +20,7 @@ Pomocí programu lze provádět zejména následující:
   * sledování počtu volných map k dispozici
   * možnost exportovat výsledné startovky do ORIS
 * Sledování čipů zapůjčených závodníkům v etapě
-  * možnost zadávat informace o půjčení čipu ručně nebo automaticky (dopředným zadáním seznamu "půjčovacích" čipů)
+  * před závodem se zadají všechny čísla "půjčovacích" čipů do seznamu "půjčovacích" čipů v QE
   * akustická signalizace při vyčítání čipu, který byl zapůjčen
 * Rozsáhlé možnosti zobrazení a/nebo tisku tiskových sestav v různých fázích závodu pro všechny nebo vybrané kategorie
   * startovky, startovky pro startéry, statistiky závodníků, startovky po klubech, výsledky po kategoriích, diplomy, ...
