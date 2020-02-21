@@ -9,7 +9,7 @@ Single, multi-day events, relays and teams can be organized currently. Tester fe
 There are two modes:
 
 * Single user with SQLite SQL storage.
-* Multiuser with PostgreSQL storage and SQLite backup. You have to [install & configure Postgre SQL](Instalace) on your own in this case (manual in Czech).
+* Multiuser with PostgreSQL storage and SQLite backup. You have to [install & configure PostgreSQL](Instalace) on your own in this case (manual in Czech).
 * You can migrate your event from SQLite to Postgres and vice versa whenever you need.
 
 Useful links:
