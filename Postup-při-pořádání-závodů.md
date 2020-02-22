@@ -64,7 +64,7 @@ _Tento návod je aktualizován pro verzi QuickEventu 2.3.4_
 - import rankingu (pokud se používá losování s ohledem na ranking)
   - vyexportovat ranking jako CSV z ORISu (k rozhodnému datu, obvykle poslední den předcházejícího měsíce)
   - provést import rankingu "Soubor -> Importovat -> Textový soubor -> Rankingová data v CSV (formát ORISu)"
-- zadat počty map pro kategorie (pokud máte počty map v excelu nbeo jiném tabulkovém procesoru, je možné je "překopírovat" do QE najednou)
+- zadat počty map pro kategorie (pokud máte počty map v excelu nebo jiném tabulkovém procesoru, je možné je "překopírovat" do QE najednou)
   - pro úspěšné překopírování je nutné mít v excelu kategorie ve stejném pořadí jako v QE
   - v excelu označit buňky s počtem map -> CTRL+C, v QE označit první buňku ve sloupci s počtem map -> pravé tlačítko myši -> Vložit
 - kategoriím s volným startem (T, P, HDR) nastavit "Interval" na 0 a zaškrtnout "LU" = Losování uzamčeno
