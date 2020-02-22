@@ -26,12 +26,12 @@ _Tento návod je aktualizován pro verzi QuickEventu 2.3.4_
 
 - instalace QuickEventu a PostgreSQL je popsána jinde ([[Instalace]]), zde jen hlavní principy a záludnosti:
 - při použití databáze SQLite (lze jen při konfiguraci s jedním strojem nebo pro uložení zálohy při vícestrojové konfiguraci přes "Soubor -> Exportovat -> Závod") je každý závod představován samostatným souborem s příponou .qbe
-- při použití databáze PostgreSQL se musí nejprve ručně vytvořit databáze, která se jmenuje přesně quickevent (na rozdíl od uživatelského jména a hesla, která lze zvolit), jednotlivé závody jsou v ní pak představovány samostatnými schématy – jméno (ID) závodu nesmí začínat číslicí
-  - pokud (na platformě Windows) QuickEvent při pokusu o přístup k PostgreSQL dává chybu (nemůže načíst driver), je potřeba z internetu zdarma stáhnout a na příslušný stroj doinstalovat Visual C++ Redistributable Packages for Visual Studio 2013 ve verzi 32bit. Pokud to nepomůže a program stále hlásí stejnou chybu, zkopírujte soubor libiconv-2.dll z instalačního adresáře PostgreSQL (v adresáři bin) do adresáře, kde je nainstalován QuickEvent
+- při použití databáze PostgreSQL se musí nejprve ručně vytvořit databáze, která se jmenuje přesně quickevent (na rozdíl od uživatelského jména a hesla, která lze zvolit), jednotlivé závody jsou v ní pak představovány samostatnými schématy – **jméno (ID) závodu nesmí začínat číslicí**
+  - pokud (na OS Windows) QuickEvent při pokusu o přístup k PostgreSQL dává chybu (nemůže načíst driver), je potřeba z internetu zdarma stáhnout a na příslušný stroj doinstalovat Visual C++ Redistributable Packages for Visual Studio 2013 ve verzi 32bit. Pokud to nepomůže a program stále hlásí stejnou chybu, zkopírujte soubor libiconv-2.dll z instalačního adresáře PostgreSQL (v adresáři bin) do adresáře, kde je nainstalován QuickEvent
   - závod uložený jako .qbe soubor lze do PostgreSQL načíst pomocí "Soubor -> Importovat -> Závod"
-- dále je vhodné (na minimálně jeden stroj) instalovat:
-  - ovladač pro vyčítací krabičku na každý stroj, s nímž se počítá na vyčítání SI čipů (nutné pro vyčítací jednotky typu BSM7/8; USB Driver lze stáhnout ze stránek [SPORTident](https://www.sportident.com/products.html#software))
-  - driver pro malou tiskárničku na tisk "lístečku" po vyčtení čipu (nenechávat tuto tiskárnu ve Windows jako výchozí!)
+- dále je vhodné (na minimálně jeden stroj) nainstalovat:
+  - ovladač pro vyčítací krabičku (nutné pro vyčítací jednotky typu BSM7/8; USB Driver lze stáhnout ze stránek [SPORTident](https://www.sportident.com/products.html#software))
+  - ovladač pro malou tiskárničku na tisk "lístečku" po vyčtení čipu (nenechávat tuto tiskárnu ve Windows jako výchozí!)
     - _omylem poslaný tisk na tuto tiskárničku dokáže během závodu způsobit hotové peklo v podobě nezastavitelné tiskárničky chrlící metry a metry termopapíru před prodlužující se frontou závodníků čekajících na vyčtení!!!_
   - ovladač pro tiskárnu na formát minimálně A4 pro tisk startovek, průběžných a konečných výsledků
 
@@ -39,14 +39,14 @@ _Tento návod je aktualizován pro verzi QuickEventu 2.3.4_
 
 - při každém spuštění QE se objeví dialog na nastavení úložiště dat, jsou dvě možnosti:
   - "Samostatný soubor" – možná konfigurace pouze s jedním počítačem; stačí vybrat pracovní adresář a kliknout na OK
-  - "SQL server" – konfigurace s více počítači, je nutné mít nainstalovaný PostgreSQL ([[popis instalace ZDE|Installation]]); vyplnit potřebné údaje a kliknout na OK
+  - "SQL server" – konfigurace s více počítači, je nutné mít nainstalovaný PostgreSQL ([[popis instalace ZDE|Instalace]]); vyplnit potřebné údaje a kliknout na OK
   - pokud jsme v předchozím dialogu nevyplnili ID závodu, tak se nám otevře nabídka s dostupnými závody
-  - _v příštím spuštění QE bude ID závodu vyplněno názvem posledního otevřeného závodu_
+  - _v příštím spuštění QE bude ID závodu vyplněno názvem posledního otevřeného závodu (pokud ho nevymažeme, tak se nám tedy otevře naposledy otevřený závod)_
 
 ## Vytvoření závodu
 
 - pokud je závod zadaný v ORISu: "Soubor -> Importovat -> ORIS -> Závod" -> vybrat závod
-  - ve formuláři, který se poté zobrazí je nutné vyplnit ID závodu (musí být unikátní; bude se tak jmenovat qbe soubor) a případně upravit (opravit) zbývající údaje
+  - ve formuláři, který se poté zobrazí je nutné vyplnit ID závodu (musí být unikátní; bude se tak jmenovat qbe soubor/schéma v PostgreSQL) a případně upravit (opravit) zbývající údaje
   - jako poslední položka ve formuláři je "Kontrola čipu před startem", zadaná hodnota je maximální čas mezi kontrolou nulovaní čipu (oražením kontroly CHECK) a plánovaným startem – pokud je rozdíl mezi těmito časy větší, je závodník automaticky diskvalifikován
   - následně se objeví tabulka s přehledem přihlášených závodníků, kteří ještě nejsou načteni v QE
     - všechny změny lze potvrdit kliknutím na tlačítko "Save" (všechny přihlášené závodníky v ORISu si QE "natáhne" do databáze a přihlásí je na danou etapu)
@@ -64,20 +64,20 @@ _Tento návod je aktualizován pro verzi QuickEventu 2.3.4_
 - import rankingu (pokud se používá losování s ohledem na ranking)
   - vyexportovat ranking jako CSV z ORISu (k rozhodnému datu, obvykle poslední den předcházejícího měsíce)
   - provést import rankingu "Soubor -> Importovat -> Textový soubor -> Rankingová data v CSV (formát ORISu)"
-- zadat počty map pro kategorie _(pokud máte počty map v excelu, je možné je "překopírovat" do QE najednou)_
+- zadat počty map pro kategorie (pokud máte počty map v excelu nbeo jiném tabulkovém procesoru, je možné je "překopírovat" do QE najednou)
   - pro úspěšné překopírování je nutné mít v excelu kategorie ve stejném pořadí jako v QE
   - v excelu označit buňky s počtem map -> CTRL+C, v QE označit první buňku ve sloupci s počtem map -> pravé tlačítko myši -> Vložit
-- kategoriím s volným startem (T, P, HDR) nastavit "Interval" na 0 a zaškrtnout LU – Losování uzamčeno
+- kategoriím s volným startem (T, P, HDR) nastavit "Interval" na 0 a zaškrtnout "LU" = Losování uzamčeno
 - ostatním kategoriím nastavit v souladu s pravidly interval podle typu závodu
 - do všech kategorií s losovaným startem přidat počet vakantů
-  - POZOR, zatímco číslo zadané do kolonky "Vakanti před" a "Vakanti po" udává kolik má být vakantů před prvním respektive posledním závodníkem, číslo zadávané do "Vakant každých" znamená "kolikátý je opakovaně vakant" (např. číslo 8 znamená, že se nalosuje 7 závodníků, potom vakant, pak 7 závodníků, zase vakant atd.) !!!
+  - POZOR, zatímco číslo zadané do kolonky "Vakanti před" a "Vakanti po" udává kolik má být vakantů před prvním respektive posledním závodníkem, číslo zadávané do "Vakant každých" znamená "kolikátý je opakovaně vakant" (např. číslo 8 znamená, že se nalosuje 8 závodníků, potom vakant, pak 8 závodníků, zase vakant atd.)!!!
   - pomocí funkce "Použít všechny mapy" se dá vyhnout zadávání počtu vakantů, jejich počet se vypočítá jako = Počet map - počet závodníků v kategorii
     - _např. při zadání počtu do "Vakanti před" a "Vakanti po" se počet "Vakant každých" spočítá jako = Počet map - Počet závodníků - Vakanti před - Vakanti po_
 - zkontrolovat a nastavit v "Kategorie -> Upravit -> Rozvržení startu kategorií" pořadí kategorií _(např. pro NOB mladší dříve)_
   - kategorie, které mají stejnou trať, dá nástroj pro losování do slotu za sebe, je nutné vytvořit nový slot (kliknout do prvního sloupce se zámečky pravým tlačítkem -> Přidat další řádek), přetáhnout danou kategorii do tohoto nového řádku, kliknout do buňky se zámečkem tohoto řádku -> Nastavit start v řádku a zadat takový startovní interval, aby daná kategorie startovala až po kategorii se stejnou tratí a aby měly mezi sebou alespoň mezeru dvou startovních intervalů _(alternativně lze start kategorie v řádku posunout pomocí myši – najet na číslo vedle zámečku a točit kolečkem)_
   - nastavit starty kategorií tak, aby kategorie se stejnou 1. kontrolou měly různé časy startu, jinak jsou označené červeně _(podle pravidel to sice není zakázané, ale neměly by na stejnou první kontrolu spolu startovat třeba kategorie H20 a H21..)_
   - dále posunout starty i dalších kategorií takovým způsobem, aby se rovnoměrně využil startovací čas
-  - **nezapomenout kliknout na ikonku diskety – jinak se časy startu kategorií nepropíší ven z nástroje pro losování (a provedené úpravy budou ztraceny)**
+  - **nezapomenout kliknout na ikonku diskety – jinak se časy startu kategorií nepropíší ven z nástroje pro losování (a provedené úpravy budou ztraceny)!!**
 - samotné losování probíhá v záložce "Úseky / Etapy" -> kliknout na tlačítko "Nastavení losování"
   - pokud se používají různé losovací režimy (např. po skupinách podle rankingu / licencí), postupně volit kategorie, pro ně odpovídající metody, pak kliknout na tlačítko "Losovat kategorii"
   - jinak vybrat všechny kategorie a kliknout na tlačítko "Losovat kategorii"
@@ -131,7 +131,7 @@ _Tento návod je aktualizován pro verzi QuickEventu 2.3.4_
 ## Vyčítání
 
 - ve "Vyčítání SI čipů -> Vyčítací jednotka -> Nastavení vyčítací jednotky" nastavit zařízení _(zobrazují se pouze aktuálně dostupná zařízení)_, ostatní věci nechat výchozí _(výchozí hodnoty jsou vždy ty první z výběru)_
-  - správné číslo COM portu lze případně ověřit v [SPORTident Config+](https://www.sportident.com/products.html#software) nebo ve Windows ve správci zařízení
+  - správné číslo COM portu lze případně ověřit v [SPORTident Config+](https://www.sportident.com/products.html#software) nebo ve Windows ve správci zařízení (Win + X -> Správce zařízení)
 - zkontrolovat, že je mód vyčítací jednotky nastaven na "Závod"
 - přepnout se do okna "Mezičasy", zde nastavit tiskárnu (buď grafickou nebo textovou, návod na nastavení [ZDE](https://github.com/fvacek/quickbox/wiki/Instalace-tisk%C3%A1rny-a-nastaven%C3%AD-tisku-mezi%C4%8Das%C5%AF))
 - povolit automatický tisk _(po vyčtení čipu se vytiskne sám lísteček)_, zaškrtnout pouze tato tiskárna _(čipy, které budou vyčteny v jednotce, která je nastavená v této aplikaci, se budou tisknout pouze na této tiskárně – jinak se mohou vytisknout na jakékoliv tiskárně, která je nastavená na ostatních počítačích)_
@@ -139,9 +139,9 @@ _Tento návod je aktualizován pro verzi QuickEventu 2.3.4_
 - před příchodem prvního závodníka ověřit, zda funguje vyčítání a tisk lístečku
   - vzít libovolný čip, skoro určitě bude mít v sobě nějaká data z minulého závodu, zasunout čip do vyčítací jednotky, měl by se vyčíst (pravděpodobně s chybou, jako neznámý závodník) a vytiskne se lísteček
   - _v "Mezičasy" lze nastavit, aby se v případě vyčtení "neznámého" čipu vytiskl pouze lísteček s textem "CHYBA" místo lístečku s oraženými kontrolami beze jména_
-- zapnout zvuk na počítači (program upozorňuje na vyčtení půjčeného čipu nebo na vyčtení "neznámého" čipu)
+- zapnout zvuk na počítači (program zvukem upozorňuje na vyčtení půjčeného čipu nebo na chybu při vyčítání)
 - když se ozve při vyčítání chyba -> řešit _(většinou závodník běží s jiným čipem, než je nahlášeno..)_
-  - pravým tlačítkem kliknout na červený řádek -> "Přiřadit čip závodníkovi" -> vybrat závodníka -> opět pravým na daný řádek a "Vytisknout mezičasy"
+  - v tom případě stačí kliknout pravým tlačítkem na červený řádek -> "Přiřadit čip závodníkovi" -> vybrat závodníka -> opět pravým na daný řádek a "Vytisknout mezičasy"
 - když se ozve "tramvaj", připomenout vrácení čipu
   - po vrácení čipu zaškrtnout políčko ČV (Čip vrácen)
 - pokud je nějaký závodník DISK a my mu chceme diskvalifikaci zrušit, tak odškrtnout políčko "Chyba" a "DISK" u daného vyčtení ve "Vyčítání SI čipů"
@@ -152,7 +152,7 @@ _Tento návod je aktualizován pro verzi QuickEventu 2.3.4_
 - výsledky aktuální etapy lze tisknout v "Úseky / Etapy -> Tisk -> Výsledky -> Aktuální etapa", ale lepší je využívat okno "Statistiky závodu" _("Zobrazit -> Statistiky závodu")_
 - je možné vytisknout výsledky všech kategorií s novými závodníky (ikonka tiskárny s hvězdičkou) nebo vybrat ručně jednotlivé kategorie, které chceme vytisknout (většinou se řídit dle sloupečku "Nové výsledky" – počet doběhlých závodníků, kteří ještě nejsou ve vytisknutých výsledcích) a kliknout na "obyčejnou" tiskárnu
 - aby bylo vidět, které kategorie již lze uzavřít, je nutné provést krok "až se vrátí startovní listiny od startérů", který je popsaný jako poslední v [Prezentace](#prezentace)
-  - o kategorii lze říci, že je uzavřená, pokud počet doběhlých závodníků je stejný jako počet startujících (sloupce "Doběhlo" a "Závodníků")
+  - o kategorii lze říci, že je uzavřená, pokud počet doběhlých závodníků je stejný jako počet startujících (stejná čísla ve sloupci "Doběhlo" a "Závodníků")
   - pro přípravu vyhlášení lze také využít ukazatel "Čas do uzavření" (ukazuje dobu, po kterou někdo ještě může ovlivnit výsledky na prvních třech místech)
   - POZOR: pokud je "Čas do uzavření" 0.00, ale vyčítání je dále od cíle, tak se může stát, že by někdo pořadí na prvních třech místech ještě mohl ovlivnit!!
 
