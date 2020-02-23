@@ -10,4 +10,4 @@
 
 ## Event restore
 * single file - open qbe file
-* SQL server - __File/Import/Event (*.qbe)__, import qbe file when connected to SQL server. Currently open event is not rewritten by imported data, the new event is create and open after successful import.
+* SQL server - __File/Import/Event (*.qbe)__, import qbe file when connected to SQL server. Currently opened event is not rewritten by imported data, the new event is created and opened after successful import.
