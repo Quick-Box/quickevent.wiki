@@ -11,6 +11,8 @@
 * pro úspěšné připojení k znakové tiskárně musí být uživatel v linuxové `lp` skupině  
 ```sudo usermod -aG lp $USER```
 
+ps: po přidání do skupin je třeba se znovu přihlásit, někdy i restartovat systém
+
 # Instalace a nastavení PostgreSQL
 ## OS Windows
 * stáhnout instalační balíček z [https://www.enterprisedb.com/downloads/postgres-postgresql-downloads](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads)
