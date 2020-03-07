@@ -6,4 +6,4 @@
 1. local variables and function parameters in `snake_case` - small letters with underscores, example `int max_count`
 1. file names in small letters, example: `someclass.cpp`
 1. Use **TABS** for indentation
-1. Rest is the same as Qt Creator code style. 
+1. Rest is the same as Qt code style. 
