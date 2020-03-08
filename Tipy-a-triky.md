@@ -22,3 +22,5 @@
 
 ## Nefunkční import z Orisu (SSL error)
 * chyba 99 – TLS initialization failed – [#456](https://github.com/fvacek/quickbox/issues/456), [#405](https://github.com/fvacek/quickbox/issues/405)
+
+Podle @ikanakova staci nainstalovat OpenSSL nebo nakopirovat do instalace QE knihovny `libssl.dll` a `libcrypto.dll`
