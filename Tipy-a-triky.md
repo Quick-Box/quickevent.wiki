@@ -8,12 +8,12 @@
 ## Přesouvání startovních časů
 * časy závodníků lze přesouvat pomocí metody drag'n'drop v rámci kategorie _(kliknout na startovní čas závodníka a přesunout ho na startovní čas jiného závodníka, s kterým ho chci prohodit)_
 
-## Databáze půjčovaných čipů
-* Půjčované čipy není nutné ručně zaklikávat u každého závodníka. Seznam půjčovaných čipů lze vložit následovně: 
-1. `Competitors` -> `Cards` -> `Cards to rent`
-2. Vložíme jeden prázný řádek
-3. Zkopírujeme si svůj seznam čipů odělený novými řádky
-4. pravý klik na prázný řádek -> vložit/paste -> zakliknout `insert rows` -> Ok
+## Databáze čipů k zapůjčení
+* půjčované čipy není nutné ručně zaklikávat u každého závodníka zvlášť (VP = Vyžádáno půjčení čipu), protože seznam půjčovaných čipů lze vložit i před začátkem prezentace následujícím způsobem: 
+1. "Závodníci -> Čipy -> Čipy k zapůjčení"
+2. Vložíme jeden prázdný řádek
+3. Zkopírujeme si svůj seznam čipů odělený novými řádky (nebo třeba jednotlivé buňky v excelu)
+4. Pravý klik do prázdné buňky SI v nově vloženém řádku -> Vložit -> Zakliknout volbu "Vložit řádky" -> OK
 
 ## Kopírování dat z tabulkových procesorů a textových editorů do QE
 * pro úspěšné překopírování např. dat z excelu je nutné mít data v excelu ve stejném pořadí jako v QE
