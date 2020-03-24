@@ -1,3 +1,5 @@
+test
+
 #### Q: Kam se na Linuxu ukládají soubory, pokud je zvolen tisk do PDF?
 **A:** CUPS pdf výstupní adresář je definován v /etc/cups/cups-pdf.conf. Výchozí je $HOME/PDF.
 
