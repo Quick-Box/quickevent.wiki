@@ -84,7 +84,7 @@ _Tento návod je aktualizován pro verzi QuickEventu 2.3.4_
   - výchozí metoda losování je "Náhodné rozmístění klubů" = náhodné losování, ale přitom nebudou startovat dva závodníci ze stejného klubu za sebou _(to zakazují i pravidla!)_
   - po nalosování kategorie se její losování uzamkne a pokud ji chceme nalosovat znovu, je nutné odškrtnout v "Kategorie" dané kategorii "LU" (Losování uzamčeno)
 - (případně) podle poznámek vyhovět požadavkům na start – přehazovat závodníky v rámci kategorie, přitom pozor, aby nestartovali dva závodníci ze stejného klubu za sebou
-  - časy závodníků lze přesouvat pomocí metody drag'n'drop v rámci kategorie (kliknu na startovní čas závodníka a přesunu ho na startovní čas jiného závodníka, s kterým ho chci prohodit)
+  - časy závodníků lze přesouvat pomocí metody drag'n'drop v rámci kategorie (kliknu na startovní čas závodníka a přesunu ho na startovní čas jiného závodníka, s kterým ho chci prohodit) _(pozor, funguje pouze v případě, že máte závodníky seřazené podle sloupce "Start")_
   - chyby, které mohou nastat při ručním posouvání startovních časů, lze ohlídat pomocí automatické funkce, která se zapne seřazením závodníků vzestupně podle startovního času – při porušení nějakého pravidla se buňky zabarví do červena nebo růžova (zde jsou také vidět vakanti, které znázorňuje zelená čára)
 - zveřejnit startovky
   - startovky se z QE vyexportují v "Úseky / Etapy -> Exportovat -> Startovní listina -> XML -> IOF XML 3.0" (tento soubor lze poté nahrát do ORISu přes "Akce -> Nahrát startovku")
