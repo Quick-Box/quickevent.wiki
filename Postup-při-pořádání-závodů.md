@@ -1,5 +1,5 @@
 # Obsah
-_Tento návod je aktualizován pro verzi QuickEventu 2.3.4_
+_Tento návod je aktualizován pro verzi QuickEventu 2.3.7_
 * [Před závodem](#před-závodem)
   * [(Založit) a vyplnit informace o závodu v ORISu](#založit-a-vyplnit-informace-o-závodu-v-orisu)
   * [Instalace aplikací a jejich konfigurace](#instalace-aplikací-a-jejich-konfigurace)
@@ -52,6 +52,7 @@ _Tento návod je aktualizován pro verzi QuickEventu 2.3.4_
     - všechny změny lze potvrdit kliknutím na tlačítko "Save" (všechny přihlášené závodníky v ORISu si QE "natáhne" do databáze a přihlásí je na danou etapu)
     - dále je zde možnost "Uložit bez smazaných" – pokud by se nějaký závodník na ORISu odhlásil a my ho chtěli z nějakého důvodu nechat přihlášeného v QE
     - _tato tabulka se zobrazí vždy, když se spustí synchronizace záznamů v QE s ORISem ("Soubor -> Importovat -> ORIS -> Synchronizovat záznamy aktuálního závodu"); možné využití synchronizace viz poslední bod [Příprava startovek](#příprava-startovek)_
+    - _pozor, požadavek na MS (mimo soutěž) se z ORIS přenese jen jako poznámka - po importu je vhodné poznámky u všech závodníků projít a případný požadavek na MS zaškrtnout přímo do atributu "MS"_
 - pokud závod v ORISu není, tak je nutné vytvořit závod ručně: "Soubor -> Závod -> Vytvořit závod" a vyplnit všechny údaje
 - import tratí "Kategorie -> Importovat", pouze při importu IOF XML 3.0 souboru se bude počítat průměrná rychlost mezi jednotlivými kontrolami (přidáno ve verzi QE 2.2.6)
   - zkontrolovat v sekci kategorie, že má každá kategorie přiřazenou nějakou trať
@@ -74,7 +75,7 @@ _Tento návod je aktualizován pro verzi QuickEventu 2.3.4_
   - pomocí funkce "Použít všechny mapy" se dá vyhnout zadávání počtu vakantů, jejich počet se vypočítá jako = Počet map - počet závodníků v kategorii
     - _např. při zadání počtu do "Vakanti před" a "Vakanti po" se počet "Vakant každých" spočítá jako = Počet map - Počet závodníků - Vakanti před - Vakanti po_
 - zkontrolovat a nastavit v "Kategorie -> Upravit -> Rozvržení startu kategorií" pořadí kategorií _(např. pro NOB mladší dříve)_
-  - kategorie, které mají stejnou trať, dá nástroj pro losování do slotu za sebe, je nutné vytvořit nový slot (kliknout do prvního sloupce se zámečky pravým tlačítkem -> Přidat další řádek), přetáhnout danou kategorii do tohoto nového řádku, kliknout do buňky se zámečkem tohoto řádku -> Nastavit start v řádku a zadat takový startovní interval, aby daná kategorie startovala až po kategorii se stejnou tratí a aby měly mezi sebou alespoň mezeru dvou startovních intervalů _(alternativně lze start kategorie v řádku posunout pomocí myši – najet na číslo vedle zámečku a točit kolečkem)_
+  - kategorie, které mají stejnou trať _(pozor, nepozná to, pokud mají sice stejný sled kontrol, ale trať se jmenuje jinak)_, dá nástroj pro losování do slotu za sebe, je nutné vytvořit nový slot (kliknout do prvního sloupce se zámečky pravým tlačítkem -> Přidat další řádek), přetáhnout danou kategorii do tohoto nového řádku, kliknout do buňky se zámečkem tohoto řádku -> Nastavit start v řádku a zadat takový startovní interval, aby daná kategorie startovala až po kategorii se stejnou tratí a aby měly mezi sebou alespoň mezeru dvou startovních intervalů _(alternativně lze start kategorie v řádku posunout pomocí myši – najet na číslo vedle zámečku a točit kolečkem)_
   - nastavit starty kategorií tak, aby kategorie se stejnou 1. kontrolou měly různé časy startu, jinak jsou označené červeně _(podle pravidel to sice není zakázané, ale neměly by na stejnou první kontrolu spolu startovat třeba kategorie H20 a H21..)_
   - dále posunout starty i dalších kategorií takovým způsobem, aby se rovnoměrně využil startovací čas
   - **nezapomenout kliknout na ikonku diskety – jinak se časy startu kategorií nepropíší ven z nástroje pro losování (a provedené úpravy budou ztraceny)!!**
@@ -103,6 +104,7 @@ _Tento návod je aktualizován pro verzi QuickEventu 2.3.4_
   - _ta se projevuje tak, ze čip je načten, ale nejsou načteny mezičasy (průběh kontrolami a výsledný čas je vyhodnocen správně)_
 
 ## Půjčování čipů
+- půjčení čipu závodníkovi v příslušné etapě lze označit ručně (atribut "VP"), avšak jde to i jednodušeji - viz dále:
 - do QE je vhodné předem vyplnit všechna čísla čipů, které se budou nabízet na půjčení (potom se tím nemusí zdržovat obsluha při prezentaci)
 - zadávání probíhá v "Závodníci -> Čipy -> Čipy k zapůjčení"
   - _pokud půjčované čipy tvoří souvislou řadu čísel, lze jejich vyplnění zrychlit následujícím trikem: nejdříve přidáte tolik řádků, kolik máte čipů, následně označíte všechny buňky ve sloupci SI -> pravé tlačíko myši -> Vygenerovat posloupnost ve výběru -> zadat první číslo čipu -> OK_
@@ -115,13 +117,12 @@ _Tento návod je aktualizován pro verzi QuickEventu 2.3.4_
   - poté zkontrolovat a případně minimálně dovyplnit jméno, příjmení, číslo čipu a vybrat správnou kategorii
   - následně kliknout na E1 (nebo číslo dané etapy) a přidělit startovní čas
     - pokud seřadíme řádky podle startovního času vzestupně, tak se vakanti poznají podle zelené čáry – vakant samotný v tomto přehledu vidět není (více o vakantech [ZDE](https://github.com/fvacek/quickbox/issues/477#issuecomment-554870273))
-  - na E1 (nebo číslo dané etapy) se kliká vždy – i u závodníků z kategorií, kde se časy nepřidělují (P, HDR), potom okno bez dalších akcí jen zavřete _(tímto krokem se vytváří záznam o tom, že daný závodník startuje v dané etapě)_
+  - na E1 (nebo číslo dané etapy) se kliká vždy – i u závodníků z kategorií, kde se časy nepřidělují (P, HDR), potom okno bez dalších akcí jen zavřete _(tímto krokem se vytváří záznam o tom, že daný závodník startuje v dané etapě; doplnění pro verzi 2.3.7: už to není v jednoetapovém závodě nutné, program si to případně udělá sám po ukončení hlavního okna)_
 - alternativně lze dohlašovat závodníky následujícím způsobem:
   - v sekci "Vyčítání SI čipů" přepnout mód vyčítací jednotky na "Přihlášky", v sekci "Závodníci" zatrhnout volbu "Upravit po oražení"
   - ve chvíli, kdy někdo vloží čip do vyčítací jednotky, tak se objeví dialog pro přidání nebo úpravení závodníka (záleží na tom, jestli je daný čip již přiřazený k nějakému závodníkovi)
   - pokud tento čip žádný závodník zatím nemá, ale číslo čipu je nalezeno v registracích, tak se předvyplní políčka jméno, příjmení, číslo SI čipu, registrace a licence
-  - po skončení prezentace nezapomenout přepnout mód vyčítací jednotky ve "Vyčítání SI čipů" na "Závod"
-- půjčení čipu se nikde nezatrhává – program automaticky půjčený čip pozná podle čísel, které jsme zadali do tabulky s čipy k zapůjčení (viz sekce [Půjčování čipů](#půjčování-čipů)) 
+  - po skončení prezentace nezapomenout přepnout mód vyčítací jednotky ve "Vyčítání SI čipů" na "Závod" 
 - po skončení prezentace vytisknout aktualizované startovky (po kategoriích a pro startéry) a poslat na start
 - v QE má přednost čas startu ze startovací krabičky před startem ve startovce, to lze vhodně využít na malých závodech při výjimečných situacích _(tzn. čas závodníka, který orazil startovací krabičku je vypočítán jako čas cílové krabičky - čas startovní krabičky bez ohledu na to, jaký měl čas ve startovní listině)_
 - až se vrátí startovní listiny od startérů:
