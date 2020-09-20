@@ -30,6 +30,6 @@
   * zapnout LiveResults.Client (EmmaClient) a vybrat typ "RaCom Files"
     * nastavit cestu ke startovní listině a výsledkům, které nám generuje QE
     * lze zde také napojit výstup z RACOM serveru jako další mezičasy (soubor raw splits)
-    * pokud chceme zobrazovat i další mezičasy, nastavit cestu i na Intermediatecontrol file – seznam radio kontrol _(QE potřebné dva soubory vygeneruje po kliknutí na tlačítko "Exportovat čísla radio-kontrol" v nastavení EmmaClientu)_
+    * pokud chceme zobrazovat i další mezičasy, nastavit cestu i na Intermediatecontrol file (race.splitcodes.txt) – seznam radio kontrol _(QE potřebné dva soubory vygeneruje po kliknutí na tlačítko "Exportovat čísla radio-kontrol" v nastavení EmmaClientu)_
     * zadat CompetitionID, nastavit Zerotime, kliknout na OK
     * po kliknutí na tlačítko Start se výsledky začnou nahrávat na server
