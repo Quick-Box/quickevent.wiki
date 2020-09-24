@@ -16,7 +16,7 @@ ps: po přidání do skupin je třeba se znovu přihlásit, někdy i restartovat
 # Instalace a nastavení PostgreSQL
 ## OS Windows
 * stáhnout instalační balíček z [https://www.enterprisedb.com/downloads/postgres-postgresql-downloads](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads)
-* funkčnost je ověřena s verzí PostreSQL 9.6.x (32 bit)
+* funkčnost je ověřena s verzí PostreSQL 12.4
 * provést instalaci (lze ponechat výchozí hodnoty, jen je potřeba vyplnit heslo pro superusera)
 * po instalaci se vám možná otevře Stack Builder, zde není třeba vybírat pro instalaci žádné další věci
 
@@ -27,23 +27,19 @@ ps: po přidání do skupin je třeba se znovu přihlásit, někdy i restartovat
 * Fedora  
 ```sudo yum install libpq```  
 
-## Vytvoření Postgres databáze
-```sql
-CREATE USER quickevent_admin_user_name PASSWORD 'good_password';
-CREATE DATABASE quickevent OWNER quickevent_admin_user_name;
-```
-
-## Povolit připojení k Postgres databázi vzdáleným hostitelům
-
-Nastavení pro síťové zapojení QuickEventu
-**Windows (nutno mít nainstalováno pgAdmin)**  
+## Nastavení pro síťové zapojení QE (_Windows, nutno mít nainstalováno pgAdmin)_  
 **1. Povolit odchozí pravidlo pro port PostgreSQL**;
 
 ![firewall settings](images/qe/QUE_FIREWALL.png)
 
-**[2. Vytvořit databázi QuickEvent pomocí SQL dotazu](#vytvoření-postgres-databáze)**;
+**2. Vytvořit databázi QuickEvent pomocí SQL dotazu**;
 každý krok zvlášť: 1. tvorba uživatele, 2. tvorba databáze (databáze se musí jmenovat quickevent, jak je na obrázku);  
 _(při nové instalaci bude pgAdmin vypadat pravděpodobně jinak – stačí rozbalit menu Servers -> PostgreSQL -> Databases -> postgres -> pravé tlačítko myši -> Query tool -> vytvořit uživatele -> vytvořit databázi)_
+
+```sql
+CREATE USER quickevent_admin_user_name PASSWORD 'good_password';
+CREATE DATABASE quickevent OWNER quickevent_admin_user_name;
+```
 
 ![Postup tvorby databáze](images/qe/QUE_PGADMIN_SQL.png)
 
