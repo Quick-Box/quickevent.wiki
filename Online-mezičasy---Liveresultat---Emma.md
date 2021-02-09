@@ -1,7 +1,9 @@
 # Online mezičasy
 
 * server: https://liveresultat.orientering.se/
-* klient: https://github.com/petlof/liveresults/releases
+* klient:
+   * https://github.com/petlof/liveresults/releases
+   * s aktualizacemi pro RaCom : https://github.com/arnost00/liveresults/releases
 
 ## Postup 
   * založit závod na stránce [Liveresultat (vkládání závodů)](https://liveresultat.orientering.se/adm/admincompetitions.php)
