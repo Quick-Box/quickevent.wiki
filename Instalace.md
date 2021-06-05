@@ -30,7 +30,7 @@ ps: po přidání do skupin je třeba se znovu přihlásit, někdy i restartovat
 ## Nastavení pro síťové zapojení QE (Windows)
 Nutno mít nainstalováno pgAdmin, je součástí instalace PostgreSQL.
 
-**1. Povolit odchozí pravidlo pro port PostgreSQL**;
+**1. Povolit <strike>odchozí</strike> příchozí (POZOR, v obrázku níže je to pro odchozí, správně je to pro PŘÍCHOZÍ) pravidlo pro port PostgreSQL**;
 
 ![firewall settings](images/qe/QUE_FIREWALL.png)
 
