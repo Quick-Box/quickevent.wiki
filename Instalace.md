@@ -1,10 +1,10 @@
 # Instalace QuickEventu
 ## OS Windows
-* stáhnout instalační balíček (*.exe) z [https://github.com/fvacek/quickbox/releases](https://github.com/fvacek/quickbox/releases)
+* stáhnout instalační balíček (*.exe) z [https://github.com/Quick-Event/quickbox/releases](https://github.com/Quick-Event/quickbox/releases)
 * spustit stažený soubor, při instalaci raději neměnit adresář, kam se má QE nainstalovat
 
 ## Linux
-* stáhnout univerzální AppImage z [https://github.com/fvacek/quickbox/releases](https://github.com/fvacek/quickbox/releases)
+* stáhnout univerzální AppImage z [https://github.com/Quick-Event/quickbox/releases](https://github.com/Quick-Event/quickbox/releases)
 * přidat souboru právo na spuštění `chmod +x`, poté lze aplikaci spustit
 * pro úspěšné připojení vyčítací jednotky musí být uživatel v linuxové `dialout` skupině  
 ```sudo usermod -aG dialout $USER```
@@ -16,7 +16,7 @@ ps: po přidání do skupin je třeba se znovu přihlásit, někdy i restartovat
 # Instalace a nastavení PostgreSQL
 ## OS Windows
 * stáhnout instalační balíček z [https://www.enterprisedb.com/downloads/postgres-postgresql-downloads](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads)
-* funkčnost je ověřena s verzí PostreSQL 12.4
+* funkčnost je ověřena s verzí PostreSQL 12.7
 * provést instalaci (lze ponechat výchozí hodnoty, jen je potřeba vyplnit heslo pro superusera)
 * po instalaci se vám možná otevře Stack Builder, zde není třeba vybírat pro instalaci žádné další věci
 
