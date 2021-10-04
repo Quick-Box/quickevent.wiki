@@ -23,12 +23,13 @@
     * spustit službu "Start upload"
     * vyzkoušeno Rumcajsovy míle [E1](https://liveresultat.orientering.se/followfull.php?lang=cz&comp=16042), [E2](https://liveresultat.orientering.se/followfull.php?lang=cz&comp=16043) a [E3](https://liveresultat.orientering.se/followfull.php?lang=cz&comp=16044) _(původní popis upraven na současnou verzi QE)_
 
-2. Typ RACOM (**aktuálně umí: normální závody, víceetapové závody, štafety – bez sledů radio kontrol**)
+2. Typ RACOM (**aktuálně umí: normální závody, víceetapové závody, štafety**)
   * nastavit prefix pro jména souborů _(např. při nastavení "emmaClient" budou do zvoleného adresáře exportovány soubory "emmaClient.start.txt" a "emmaClient.finish.txt")_
   * zaškrtnout políčka pro povolení exportu startovní listiny a výsledků _(zrušit případné exportování IOF XML 3.0 souboru)_
     * při zaškrtnutí "Exportovat startovní listinu" generuje QE startovku, po vyčtení se případně aktualizují čipy a startovní časy
     * při zaškrtnutí "Exportovat výsledky" generuje QE po vyčtení čipu cílové časy
   * QE umí generovat sledy radiokontrol _(pro zahrnutí musí mít kontrola v QE kontrola nastaveno, že je radio – Kategorie/Upravit/Kontroly)_
+  * Pro generování sledů radiokontrol pro štafety je potřeba mít v QE nastaven sloupec Čís.štaf. v Kategoriích.
   * zapnout LiveResults.Client (EmmaClient) a vybrat typ "RaCom Files"
     * nastavit cestu ke startovní listině a výsledkům, které nám generuje QE
     * lze zde také napojit výstup z RACOM serveru jako další mezičasy (soubor raw splits)
