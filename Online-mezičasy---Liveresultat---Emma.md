@@ -21,7 +21,7 @@
     * zadat CompetitionID = ID vytvořeného závodu 
     * spustit službu "Start upload"
     * vyzkoušeno Rumcajsovy míle [E1](https://liveresultat.orientering.se/followfull.php?lang=cz&comp=16042), [E2](https://liveresultat.orientering.se/followfull.php?lang=cz&comp=16043) a [E3](https://liveresultat.orientering.se/followfull.php?lang=cz&comp=16044) _(původní popis upraven na současnou verzi QE)_
-  * V QE Useky/Etapy -> Exportovat -> Startovni listina -> XML -> IOF XML 3.0 - nechat vyexportovat do adresáře vybraného v LiveResults.Client
+  * <del>V QE Useky/Etapy -> Exportovat -> Startovni listina -> XML -> IOF XML 3.0 - nechat vyexportovat do adresáře vybraného v LiveResults.Client</del>
   * V dialogu Sluzby->EmmaClient zaškrtnout políčko pro povolení exportu IOF XML 3.0 _(zrušit případné exportování RACOM souborů)_
   * zapnout pravidelne exportovani z QE
 
