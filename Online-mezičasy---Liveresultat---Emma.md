@@ -14,7 +14,7 @@
   * exporty obstarává v QuickEventu služba "EmmaClient" _(Zobrazit/Služby/EmmaClient)_, kde se dají udělat jak jednorázové exporty, tak zapnout pravidelné exportování
     * nastavit adresář, kam se mají soubory exportovat, a interval exportu _(společné nastavení pro IOF XML 3.0 i RACOM)_
 
-1. Typ XML (**<del>neumí aktualizovat startovku,</del> neumí mezičasy**)
+1. Typ XML (**<del>neumí aktualizovat startovku,</del> neumí mezičasy, neumí štafety**)
   * zapnout LiveResults.Client (EmmaClient) a vybrat typ "IOF XML"
     * vybrat adresář
     * zkontrolovat přednastavenou příponu *.xml
