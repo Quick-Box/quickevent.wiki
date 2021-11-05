@@ -14,15 +14,14 @@
   * exporty obstarává v QuickEventu služba "EmmaClient" _(Zobrazit/Služby/EmmaClient)_, kde se dají udělat jak jednorázové exporty, tak zapnout pravidelné exportování
     * nastavit adresář, kam se mají soubory exportovat, a interval exportu _(společné nastavení pro IOF XML 3.0 i RACOM)_
 
-1. Typ XML (**<del>neumí aktualizovat startovku,</del> neumí mezičasy, neumí štafety**)
+1. Typ XML (**neumí mezičasy, neumí štafety**)
   * zapnout LiveResults.Client (EmmaClient) a vybrat typ "IOF XML"
     * vybrat adresář
     * zkontrolovat přednastavenou příponu *.xml
     * zadat CompetitionID = ID vytvořeného závodu 
     * spustit službu "Start upload"
     * vyzkoušeno Rumcajsovy míle [E1](https://liveresultat.orientering.se/followfull.php?lang=cz&comp=16042), [E2](https://liveresultat.orientering.se/followfull.php?lang=cz&comp=16043) a [E3](https://liveresultat.orientering.se/followfull.php?lang=cz&comp=16044) _(původní popis upraven na současnou verzi QE)_
-  * <del>v QE Úseky/Etapy -> Exportovat -> Startovní listina -> XML -> IOF XML 3.0 - nechat vyexportovat do adresáře vybraného v LiveResults.Client</del>
-  * (PR) v dialogu Služby -> EmmaClient zaškrtnout políčko pro povolení exportu startovky IOF XML 3.0
+  * v dialogu Služby -> EmmaClient zaškrtnout políčko pro povolení exportu startovky IOF XML 3.0
   * v dialogu Služby -> EmmaClient zaškrtnout políčko pro povolení exportu výsledků IOF XML 3.0
   * zrušit případné exportování RACOM souborů
   * zapnout pravidelné exportovaní z QE
