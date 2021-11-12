@@ -1,18 +1,17 @@
 # Online mezičasy
-
 * server: https://liveresultat.orientering.se/
 * klient:
     * https://github.com/petlof/liveresults/releases
     * s aktualizacemi pro RaCom : https://github.com/arnost00/liveresults/releases
 
 ## Postup 
-    * založit závod na stránce [Liveresultat (vkládání závodů)](https://liveresultat.orientering.se/adm/admincompetitions.php)
-    * nastavit pravidelný export z QE
-    * spustit LiveResults.Client (EmmaClient) a nastavit čtení dat z QE
+* založit závod na stránce [Liveresultat (vkládání závodů)](https://liveresultat.orientering.se/adm/admincompetitions.php)
+* nastavit pravidelný export z QE
+* spustit LiveResults.Client (EmmaClient) a nastavit čtení dat z QE
 
 ## Nastavení exportu z QE a LiveResults.Client
-    * exporty obstarává v QuickEventu služba "EmmaClient" _(Zobrazit/Služby/EmmaClient)_, kde se dají udělat jak jednorázové exporty, tak zapnout pravidelné exportování
-    * nastavit adresář, kam se mají soubory exportovat, interval exportu a prefix pro jména exportovaných souborů _(společné nastavení pro IOF XML 3.0 i RACOM; např. při nastavení prefixu "emmaClient" budou do zvoleného adresáře v případě RACOM typu exportovány soubory "emmaClient.start.txt" a "emmaClient.finish.txt")_
+* exporty obstarává v QuickEventu služba "EmmaClient" _(Zobrazit/Služby/EmmaClient)_, kde se dají udělat jak jednorázové exporty, tak zapnout pravidelné exportování
+* nastavit adresář, kam se mají soubory exportovat, interval exportu a prefix pro jména exportovaných souborů _(společné nastavení pro IOF XML 3.0 i RACOM; např. při nastavení prefixu "emmaClient" budou do zvoleného adresáře v případě RACOM typu exportovány soubory "emmaClient.start.txt" a "emmaClient.finish.txt")_
 
 1. Typ XML (**neumí mezičasy, neumí štafety**)
     * zapnout LiveResults.Client (EmmaClient) a vybrat typ "IOF XML"
