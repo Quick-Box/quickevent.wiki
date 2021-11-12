@@ -12,7 +12,7 @@
 
 ## Nastavení exportu z QE a LiveResults.Client
   * exporty obstarává v QuickEventu služba "EmmaClient" _(Zobrazit/Služby/EmmaClient)_, kde se dají udělat jak jednorázové exporty, tak zapnout pravidelné exportování
-    * nastavit adresář, kam se mají soubory exportovat, a interval exportu _(společné nastavení pro IOF XML 3.0 i RACOM)_
+    * nastavit adresář, kam se mají soubory exportovat, interval exportu a prefix pro jméno exportovaného souboru _(společné nastavení pro IOF XML 3.0 i RACOM; např. při nastavení prefixu "emmaClient" budou do zvoleného adresáře exportovány soubory "emmaClient.start.txt" a "emmaClient.finish.txt")_
 
 1. Typ XML (**neumí mezičasy, neumí štafety**)
   * zapnout LiveResults.Client (EmmaClient) a vybrat typ "IOF XML"
@@ -27,10 +27,9 @@
   * zapnout pravidelné exportovaní z QE
 
 2. Typ RACOM (**aktuálně umí: normální závody, víceetapové závody, štafety**)
-  * nastavit prefix pro jména souborů _(např. při nastavení "emmaClient" budou do zvoleného adresáře exportovány soubory "emmaClient.start.txt" a "emmaClient.finish.txt")_
   * zaškrtnout políčka pro povolení exportu startovní listiny a výsledků _(zrušit případné exportování IOF XML 3.0 souborů)_
-    * při zaškrtnutí "Exportovat startovní listinu" generuje QE startovku, po vyčtení se případně aktualizují čipy a startovní časy
-    * při zaškrtnutí "Exportovat výsledky" generuje QE po vyčtení čipu cílové časy
+    * při zaškrtnutí "Povolit export startovní listiny" generuje QE startovku, po vyčtení se případně aktualizují čipy a startovní časy
+    * při zaškrtnutí "Povolit export výsledků" generuje QE po vyčtení čipu cílové časy
   * QE umí generovat sledy radiokontrol _(pro zahrnutí musí mít kontrola v QE kontrola nastaveno, že je radio – Kategorie/Upravit/Kontroly)_
   * pro generování sledů radiokontrol pro štafety je potřeba mít v QE nastaven sloupec Čís.štaf. v Kategoriích
   * zapnout LiveResults.Client (EmmaClient) a vybrat typ "RaCom Files"
