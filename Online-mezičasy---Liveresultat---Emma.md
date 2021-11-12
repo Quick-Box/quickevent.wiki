@@ -12,7 +12,7 @@
 
 ## Nastavení exportu z QE a LiveResults.Client
   * exporty obstarává v QuickEventu služba "EmmaClient" _(Zobrazit/Služby/EmmaClient)_, kde se dají udělat jak jednorázové exporty, tak zapnout pravidelné exportování
-    * nastavit adresář, kam se mají soubory exportovat, interval exportu a prefix pro jméno exportovaného souboru _(společné nastavení pro IOF XML 3.0 i RACOM; např. při nastavení prefixu "emmaClient" budou do zvoleného adresáře exportovány soubory "emmaClient.start.txt" a "emmaClient.finish.txt")_
+  * nastavit adresář, kam se mají soubory exportovat, interval exportu a prefix pro jméno exportovaného souboru _(společné nastavení pro IOF XML 3.0 i RACOM; např. při nastavení prefixu "emmaClient" budou do zvoleného adresáře v případě RACOM typu exportovány soubory "emmaClient.start.txt" a "emmaClient.finish.txt")_
 
 1. Typ XML (**neumí mezičasy, neumí štafety**)
   * zapnout LiveResults.Client (EmmaClient) a vybrat typ "IOF XML"
@@ -24,12 +24,13 @@
   * v dialogu Služby -> EmmaClient zaškrtnout políčko pro povolení exportu startovky IOF XML 3.0
   * v dialogu Služby -> EmmaClient zaškrtnout políčko pro povolení exportu výsledků IOF XML 3.0
   * zrušit případné exportování RACOM souborů
-  * zapnout pravidelné exportovaní z QE
+  * zapnout pravidelné exportovaní z QE (v záložce Služby u položky EmmaClient kliknut na tlačítko ▶️)
 
 2. Typ RACOM (**aktuálně umí: normální závody, víceetapové závody, štafety**)
   * zaškrtnout políčka pro povolení exportu startovní listiny a výsledků _(zrušit případné exportování IOF XML 3.0 souborů)_
     * při zaškrtnutí "Povolit export startovní listiny" generuje QE startovku, po vyčtení se případně aktualizují čipy a startovní časy
     * při zaškrtnutí "Povolit export výsledků" generuje QE po vyčtení čipu cílové časy
+  * zapnout pravidelné exportovaní z QE (v záložce Služby u položky EmmaClient kliknut na tlačítko ▶️)
   * QE umí generovat sledy radiokontrol _(pro zahrnutí musí mít kontrola v QE kontrola nastaveno, že je radio – Kategorie/Upravit/Kontroly)_
   * pro generování sledů radiokontrol pro štafety je potřeba mít v QE nastaven sloupec Čís.štaf. v Kategoriích
   * zapnout LiveResults.Client (EmmaClient) a vybrat typ "RaCom Files"
