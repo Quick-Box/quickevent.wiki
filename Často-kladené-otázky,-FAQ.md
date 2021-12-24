@@ -7,4 +7,4 @@
 #### Q: Jaký je formát pro importování startovních časů z OB 2000?
 **A:** [#95](https://github.com/fvacek/quickbox/issues/95)
 #### Q: Mohu tisknout mezicasy na BlueTooth tiskarne?
-**A:** #687
+**A:** https://github.com/Quick-Event/quickbox/issues/687
