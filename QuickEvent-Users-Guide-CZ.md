@@ -8,5 +8,5 @@
 * [[Instalace tiskárny a nastavení tisku mezičasů]]
 * [[Online mezičasy / Liveresultat / Emma ]]
 * [[Postup při pořádání závodů]]
-* [[Tipy a triky]]
+* [[Tipy, triky a upozornění]]
 * [Vakanti a práce s nimi](https://github.com/fvacek/quickbox/issues/477)
