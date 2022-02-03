@@ -27,6 +27,12 @@
 
 ## Tisk dat z tabulek
 
+## Řazení záznamů při využívání SQLite databáze
+* v případě využívání SQLite databáze jako datováho úložiště (samostatný soubor *.qbe), může dojít ke špatnému seřazení záznamů v některých reportech (typicky budou špatně seřazeny záznamy začínající na š/č/ř/ž nebo na jiný "speciální" znak)
+* tato chyba je způsobena tím, že SQLite sama o sobě podporuje řazení pouze ASCII znaků
+* s touto chybou se však při pořádání závodů možná vůbec nesetkáte, protože většina reportů obsahuje záznamy seřazené podle startovního nebo výsledného času
+* pokud chcete mít jistotu, že se tato chyba neobjeví, je nutné využít jiný typ datového úložiště – PostgreSQL databázi
+
 ## Nefunkční import z Orisu (SSL error)
 * chyba 99 – TLS initialization failed – [#456](https://github.com/fvacek/quickbox/issues/456), [#405](https://github.com/fvacek/quickbox/issues/405)
 
