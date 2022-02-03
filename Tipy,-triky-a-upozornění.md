@@ -25,8 +25,6 @@
 * případně je možnost data exportovat ve formátu CSV:
   * pravé tlačítko myši na jakoukoliv buňku tabulky -> Exportovat -> CSV _(zde lze následně nastavit mnoho různých věcí..)_
 
-## Tisk dat z tabulek
-
 ## Řazení záznamů při využívání SQLite databáze
 * v případě využívání SQLite databáze jako datováho úložiště (samostatný soubor *.qbe), může dojít ke špatnému seřazení záznamů v některých reportech (typicky budou špatně seřazeny záznamy začínající na š/č/ř/ž nebo na jiný "speciální" znak)
 * tato chyba je způsobena tím, že SQLite sama o sobě podporuje řazení pouze ASCII znaků
