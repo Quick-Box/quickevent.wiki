@@ -4,6 +4,8 @@
   * `Ctrl + Delete` -- vymazání závodníka _(daný závodník musí být označen)_
 * modul úseky / etapy:
   * `Ctrl + P` -- tisk výsledků aktuální etapy
+* modul vyčítání SI čipů:
+  * `Ctrl + Enter` -- přiřazení označeného vyčtení čipu závodníkovi
 
 ## Přesouvání startovních časů
 * časy závodníků lze přesouvat pomocí metody drag'n'drop v rámci kategorie _(kliknout na startovní čas závodníka a přesunout ho na startovní čas jiného závodníka, s kterým ho chci prohodit)_
