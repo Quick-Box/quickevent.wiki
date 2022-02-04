@@ -21,6 +21,7 @@ Useful links:
 * [Releases](https://github.com/fvacek/quickbox/releases/)
 * [Other Open Source Implementations](https://github.com/fvacek/quickbox/wiki/Other-open-source-implementations)
 * [[List of events organized using the QuickEvent]]
+* [[Printing of receipts via bluetooth printer]]
 
 České návody:
 * [[Uživatelská příručka|QuickEvent-Users-Guide-CZ]]
