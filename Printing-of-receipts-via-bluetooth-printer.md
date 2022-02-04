@@ -19,10 +19,10 @@ Connected /dev/rfcomm0 to DC:0D:30:8F:3A:B8 on channel 1
 Press CTRL-C for hangup
 ```
   4. In QE set in **Receipts** -> **Printer**:  
-     Character printer,  
-     LPT device: /dev/rfcomm0,  
-     Line length: 32 characters,  
-     Text encoding: ASCII7  
+     `Character printer`,  
+     LPT device: `/dev/rfcomm0`,  
+     Line length: `32 characters`,  
+     Text encoding: `ASCII7`  
 
 ## Windows
 
