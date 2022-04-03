@@ -21,11 +21,42 @@ ps: po přidání do skupin je třeba se znovu přihlásit, někdy i restartovat
 * po instalaci se vám možná otevře Stack Builder, zde není třeba vybírat pro instalaci žádné další věci
 
 ## Linux
-* Debian  
-```sudo aptitude install libpq-dev```  
-  
-* Fedora  
-```sudo yum install libpq```  
+### Debian instalace
+```sh
+sudo apt install postgresql
+```
+### RHEL/CentOS/Fedora instalace
+```sh
+sudo yum install postgresql
+```
+### Vytvoření databáze
+QuickEvent očekává, že jeho databáze se bude jmenovat _quickevent_. Otevřete `psql` shell: `[PostgreSQL home]\bin\psql -U postgres`, přihlašte se administrátorským heslem a napište následující příkazy:
+```sql
+CREATE USER quickevent_admin PASSWORD 'good password';
+CREATE DATABASE quickevent OWNER quickevent_admin;
+```
+
+### Povolení přístupu k SQL serveru z okolních počítačů
+Přístup z okolních počítačů řídí soubor `pg_hba.conf`
+
+Přidejte následující řádek do `[PostgreSQL home]\data\pg_hba.conf`:
+```
+hostnossl    all          all            0.0.0.0/0  md5
+```
+
+Dále je třeba nastavit psql server tak, aby přijímal příchozí spojení z okolní sítě. Změňte v `[PostgreSQL home]\data\postgresql.conf` řádek
+```
+listen_addresses = 'localhost'
+```
+na
+```
+listen_addresses = '*'
+```
+
+Restartujte PostgreSQL service.
+```
+sudo systemctl restart postgresql
+```
 
 ## Nastavení pro síťové zapojení QE (Windows)
 Nutno mít nainstalováno pgAdmin, je součástí instalace PostgreSQL.
