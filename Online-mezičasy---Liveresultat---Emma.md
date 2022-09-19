@@ -3,6 +3,7 @@
 * klient:
     * https://github.com/petlof/liveresults/releases
     * s aktualizacemi pro RaCom : https://github.com/arnost00/liveresults/releases
+    * CLI klient pro Linux a jen pro Racom: https://github.com/otahirs/liveresults/releases
 
 ## Postup 
 * založit závod na stránce [Liveresultat (vkládání závodů)](https://liveresultat.orientering.se/adm/admincompetitions.php)
