@@ -4,7 +4,7 @@
 
 * Musí být zadán počet úseků v modulu Kategorie, při importu z Orisu se vyplní samo - [#664](https://github.com/fvacek/quickbox/issues/664)
 
-* V modulu Štafety je třeba přidělit startovní čísla, v souladu s importovanými tratěmi. Buď v menu Štafety - Přiřadit čísla, nebo Ručním vyplněním v příslušném sloupci.
+* V modulu Štafety je třeba přidělit startovní čísla, v souladu s importovanými tratěmi. Buď v menu Štafety - Přiřadit čísla, nebo Ručním vyplněním v příslušném sloupci, lze vyplňovat i určitou posloupnost pro vybrané buňky.
 
 * Štafety lze ručně přidávat a odebírat v modulu Štafety, včetně přiřazení závodníků na jednotlitvé úseky - pro neregistrované závodníky slouží spodní část - [#665](https://github.com/fvacek/quickbox/issues/665).
 
