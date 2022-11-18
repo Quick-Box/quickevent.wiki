@@ -8,7 +8,7 @@
 
 * Štafety lze ručně přidávat a odebírat v modulu Štafety, včetně přiřazení závodníků na jednotlitvé úseky - pro neregistrované závodníky slouží spodní část - [#665](https://github.com/fvacek/quickbox/issues/665).
 
-* Při smazání celé štafety v modulu Štafety, závodník zůstává v modulu Závodníci s Kategorií a Startovním číslem nastaveným na null, zůstanou jim také čísla SI. Při dalším zpracování to způsobuje problémy s duplicitou a emma klientem, zatím je třeba je ručně vymazat v záložce Závodníci - [#700](https://github.com/fvacek/quickbox/issues/700)
+* Při smazání celé štafety v modulu Štafety, závodníci zůstávají v modulu Závodníci s Kategorií a Startovním číslem nastaveným na null, zůstanou jim také čísla SI. Při dalším zpracování to způsobuje problémy s duplicitou a emma klientem, zatím je třeba je ručně vymazat v záložce Závodníci - [#700](https://github.com/fvacek/quickbox/issues/700)
 
 * Nastavení startu prvních úseků - v modulu kategorie se vyplnění startovní čas prvního úseku (Start), v modulu Úseky se Nastaví losování, Metoda První úsek štafet a Losovat, nebo lze vybrat a nastavovat startovní vlny ručně v sloupci Start - [#354](https://github.com/Quick-Event/quickbox/issues/354)  
 Start 00 se primárně při importu přebírá z Orisu, později lze nastavit pouze v Nastavení etapy (Panel nástrojů Závod).
