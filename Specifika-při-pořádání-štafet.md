@@ -7,7 +7,7 @@ Názvy kategorií v ORISu, v QE a importu tratí se musí shodovat - [#700](http
 
 * V modulu Štafety je třeba přidělit startovní čísla, v souladu s importovanými tratěmi. Buď v menu Štafety - Přiřadit čísla, nebo Ručním vyplněním v příslušném sloupci.
 
-* Štafety lze ručně přidávat a odebírat v modulu Štafety, včetně přiřazení závodníků na jednotlitvé úseky - pro neregistrované závodníky slouží spodní část ve verzi 2.6.5 - [#665](https://github.com/fvacek/quickbox/issues/665).
+* Štafety lze ručně přidávat a odebírat v modulu Štafety, včetně přiřazení závodníků na jednotlitvé úseky - pro neregistrované závodníky slouží spodní část - [#665](https://github.com/fvacek/quickbox/issues/665).
 
 * Při smazání celé štafety v modulu Štafety, závodník zůstává v modulu Závodníci s Kategorií a Startovním číslem nastaveným na null, zůstanou jim také čísla SI. Při dalším zpracování to způsobuje problémy s duplicitou a emma klientem, zatím je třeba je ručně vymazat v záložce Závodníci - [#700](https://github.com/fvacek/quickbox/issues/700)
 
