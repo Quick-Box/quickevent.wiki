@@ -9,5 +9,5 @@
 * [[Online mezičasy / Liveresultat / Emma ]]
 * [[Postup při pořádání závodů]]
 * [[Tipy, triky a upozornění]]
-* [[Specika při pořádání štafet]]
+* [[Specifika při pořádání štafet]]
 * [Vakanti a práce s nimi](https://github.com/fvacek/quickbox/issues/477)
