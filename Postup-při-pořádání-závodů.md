@@ -26,7 +26,7 @@ _Tento návod je aktualizován pro verzi QuickEventu 2.3.7_
 
 - instalace QuickEventu a PostgreSQL je popsána jinde ([[Instalace]]), zde jen hlavní principy a záludnosti:
 - při použití databáze SQLite (lze jen při konfiguraci s jedním strojem nebo pro uložení zálohy při vícestrojové konfiguraci přes "Soubor -> Exportovat -> Závod") je každý závod představován samostatným souborem s příponou .qbe
-- při použití databáze PostgreSQL se musí nejprve ručně vytvořit databáze, která se jmenuje přesně quickevent (na rozdíl od uživatelského jména a hesla, která lze zvolit), jednotlivé závody jsou v ní pak představovány samostatnými schématy – **jméno (ID) závodu nesmí začínat číslicím a nesmí obsahovat VELKÁ písmena**
+- při použití databáze PostgreSQL se musí nejprve ručně vytvořit databáze, která se jmenuje přesně quickevent (na rozdíl od uživatelského jména a hesla, která lze zvolit), jednotlivé závody jsou v ní pak představovány samostatnými schématy – **jméno (ID) závodu nesmí začínat číslicí a nesmí obsahovat VELKÁ písmena**
   - pokud (na OS Windows) QuickEvent při pokusu o přístup k PostgreSQL dává chybu (nemůže načíst driver), je potřeba z internetu zdarma stáhnout a na příslušný stroj doinstalovat Visual C++ Redistributable Packages for Visual Studio 2013 ve verzi 32bit. Pokud to nepomůže a program stále hlásí stejnou chybu, zkopírujte soubor libiconv-2.dll z instalačního adresáře PostgreSQL (v adresáři bin) do adresáře, kde je nainstalován QuickEvent
   - závod uložený jako .qbe soubor lze do PostgreSQL načíst pomocí "Soubor -> Importovat -> Závod"
 - dále je vhodné (na minimálně jeden stroj) nainstalovat:
