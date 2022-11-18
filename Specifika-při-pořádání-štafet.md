@@ -2,7 +2,7 @@
 
 * POZOR - Import soupisek z Orisu nefunguje jako u normálního závodu (žádné okno s přícházejícími změnamy, které se potvrzuje), data se prostě při synchronizaci přepíšou, případné změny v quickeventu nejsou zachovány - [#700](https://github.com/fvacek/quickbox/issues/700)
 
-* Musí být zadáný počet úseků v modulu Kategorie, při importu z Orisu se vylní samo - [#664](https://github.com/fvacek/quickbox/issues/664)
+* Musí být zadán počet úseků v modulu Kategorie, při importu z Orisu se vyplní samo - [#664](https://github.com/fvacek/quickbox/issues/664)
 
 * V modulu Štafety je třeba přidělit startovní čísla, v souladu s importovanými tratěmi. Buď v menu Štafety - Přiřadit čísla, nebo Ručním vyplněním v příslušném sloupci.
 
