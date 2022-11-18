@@ -39,4 +39,4 @@
 Podle @ikanakova stačí nainstalovat OpenSSL nebo nakopírovat do instalace QE knihovny `libssl.dll` a `libcrypto.dll` [OpenSSL 1.1 libs](https://github.com/fvacek/quickbox/files/3708918/QuickEvent.zip)
 
 ## Startovní časy dalších úseků při štafetách se po přepočítání časů z modulu vyčítání nepřepíší
-* Pokud se dodatečně mění časy startu prvních úseků, poté co už mají vypočtený startovní čas následující úseky, je nutné startovní časy techto dalších úseků smazat, jinak se nepřepočítají [#829](https://github.com/fvacek/quickbox/issues/829), souvisí to se zachováním startovního času hanba startu.
+* Pokud se dodatečně mění časy startu prvních úseků, poté co už mají vypočtený startovní čas následující úseky, je nutné startovní časy techto dalších úseků smazat, jinak se nepřepočítají - [#829](https://github.com/fvacek/quickbox/issues/829), souvisí to se zachováním startovního času hanba startu.
