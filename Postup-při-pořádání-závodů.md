@@ -45,19 +45,19 @@ _Tento návod je aktualizován pro verzi QuickEventu 2.6.16_
 
 ## Vytvoření závodu
 
-- pokud je závod zadaný v ORISu: "Soubor -> Importovat -> ORIS -> Závod" -> vybrat závod
+- pokud je závod zadaný v ORISu: "Soubor → Importovat → ORIS → Závod" → vybrat závod
   - ve formuláři, který se poté zobrazí je nutné vyplnit ID závodu (musí být unikátní; bude se tak jmenovat qbe soubor/schéma v PostgreSQL) a případně upravit (opravit) zbývající údaje
   - jako poslední položka ve formuláři je "Kontrola čipu před startem", zadaná hodnota je maximální čas mezi kontrolou nulovaní čipu (oražením kontroly CHECK) a plánovaným startem – pokud je rozdíl mezi těmito časy větší, je závodník automaticky diskvalifikován
   - následně se objeví tabulka s přehledem přihlášených závodníků, kteří ještě nejsou načteni v QE
     - všechny změny lze potvrdit kliknutím na tlačítko "Save" (všechny přihlášené závodníky v ORISu si QE "natáhne" do databáze a přihlásí je na danou etapu)
     - dále je zde možnost "Uložit bez smazaných" – pokud by se nějaký závodník na ORISu odhlásil a my ho chtěli z nějakého důvodu nechat přihlášeného v QE
-    - _tato tabulka se zobrazí vždy, když se spustí synchronizace záznamů v QE s ORISem ("Soubor -> Importovat -> ORIS -> Synchronizovat záznamy aktuálního závodu"); možné využití synchronizace viz poslední bod [Příprava startovek](#příprava-startovek)_
+    - _tato tabulka se zobrazí vždy, když se spustí synchronizace záznamů v QE s ORISem ("Soubor → Importovat → ORIS → Synchronizovat záznamy aktuálního závodu"); možné využití synchronizace viz poslední bod [Příprava startovek](#příprava-startovek)_
     - _POZOR, požadavek na MS (mimo soutěž) se z ORISu přenese jen jako poznámka – po importu je vhodné poznámky u všech závodníků projít a případný požadavek na MS zaškrtnout přímo do atributu "MS"_
-- pokud závod v ORISu není, tak je nutné vytvořit závod ručně: "Soubor -> Závod -> Vytvořit závod" a vyplnit všechny údaje
-- import tratí "Kategorie -> Importovat", pouze při importu IOF XML 3.0 souboru se bude počítat průměrná rychlost mezi jednotlivými kontrolami (přidáno ve verzi QE 2.2.6)
+- pokud závod v ORISu není, tak je nutné vytvořit závod ručně: "Soubor → Závod → Vytvořit závod" a vyplnit všechny údaje
+- import tratí "Kategorie → Importovat", pouze při importu IOF XML 3.0 souboru se bude počítat průměrná rychlost mezi jednotlivými kontrolami (přidáno ve verzi QE 2.2.6)
   - zkontrolovat v sekci kategorie, že má každá kategorie přiřazenou nějakou trať
     - _pokud nemá, tak pravděpodobně nesouhlasí kategorie v OCADu a ORISu (např. T6 místo T), nejlépe opravit v ORISu a do QE importovat závod znovu_
-- import klubů a registrací z ORISu (pro efektivní dohlašování registrovaných závodníků) se provádí automaticky spolu s importem závodu, pokud se jedná o závod, který není v ORISu, lze spustit import i ručně "Soubor -> Importovat -> ORIS -> Kluby a registrace"
+- import klubů a registrací z ORISu (pro efektivní dohlašování registrovaných závodníků) se provádí automaticky spolu s importem závodu, pokud se jedná o závod, který není v ORISu, lze spustit import i ručně "Soubor → Importovat → ORIS → Kluby a registrace"
 - nastavit datum a čas startu závodu: kliknout na "Aktuální etapa E1", pak na ozubená kolečka
 
 ## Příprava startovek
