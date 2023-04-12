@@ -64,23 +64,23 @@ _Tento návod je aktualizován pro verzi QuickEventu 2.6.16_
 
 - import rankingu (pokud se používá losování s ohledem na ranking)
   - vyexportovat ranking jako CSV z ORISu (k rozhodnému datu, obvykle poslední den předcházejícího měsíce)
-  - provést import rankingu "Soubor -> Importovat -> Textový soubor -> Rankingová data v CSV (formát ORISu)"
+  - provést import rankingu "Soubor → Importovat → Textový soubor → Rankingová data v CSV (formát ORISu)"
 - zadat počty map pro kategorie (pokud máte počty map v excelu nebo jiném tabulkovém procesoru, je možné je "překopírovat" do QE najednou)
   - pro úspěšné překopírování je nutné mít v excelu kategorie ve stejném pořadí jako v QE
-  - v excelu označit buňky s počtem map -> CTRL+C, v QE označit první buňku ve sloupci s počtem map -> pravé tlačítko myši -> Vložit
+  - v excelu označit buňky s počtem map → CTRL+C, v QE označit první buňku ve sloupci s počtem map → pravé tlačítko myši → Vložit
 - kategoriím s volným startem (T, P, HDR) nastavit "Interval" na 0 a zaškrtnout "LU" = Losování uzamčeno
 - ostatním kategoriím nastavit v souladu s pravidly interval podle typu závodu
 - do všech kategorií s losovaným startem přidat počet vakantů
   - POZOR, zatímco číslo zadané do kolonky "Vakanti před" a "Vakanti po" udává kolik má být vakantů před prvním respektive posledním závodníkem, číslo zadávané do "Vakant každých" znamená "kolikátý je opakovaně vakant" (např. číslo 8 znamená, že se nalosuje 8 závodníků, potom vakant, pak 8 závodníků, zase vakant atd.)!!!
   - pomocí funkce "Použít všechny mapy" se dá vyhnout zadávání počtu vakantů, jejich počet se vypočítá jako = Počet map - počet závodníků v kategorii
     - _např. při zadání počtu do "Vakanti před" a "Vakanti po" se počet "Vakant každých" spočítá jako = Počet map - Počet závodníků - Vakanti před - Vakanti po_
-- zkontrolovat a nastavit v "Kategorie -> Upravit -> Rozvržení startu kategorií" pořadí kategorií _(např. pro NOB mladší dříve)_
-  - kategorie, které mají stejnou trať _(POZOR, QE tuto skutečnost nerozpozná, pokud tratě mají sice stejný sled kontrol, ale jmenují se jinak)_, dá nástroj pro losování do slotu za sebe, je nutné vytvořit nový slot (kliknout do prvního sloupce se zámečky pravým tlačítkem -> Přidat další řádek), přetáhnout danou kategorii do tohoto nového řádku, kliknout do buňky se zámečkem tohoto řádku -> Nastavit start v řádku a zadat takový startovní interval, aby daná kategorie startovala až po kategorii se stejnou tratí a aby měly mezi sebou alespoň mezeru dvou startovních intervalů _(alternativně lze start kategorie v řádku posunout pomocí myši – najet na číslo vedle zámečku a točit kolečkem)_
+- zkontrolovat a nastavit v "Kategorie → Upravit → Rozvržení startu kategorií" pořadí kategorií _(např. pro NOB mladší dříve)_
+  - kategorie, které mají stejnou trať _(POZOR, QE tuto skutečnost nerozpozná, pokud tratě mají sice stejný sled kontrol, ale jmenují se jinak)_, dá nástroj pro losování do slotu za sebe, je nutné vytvořit nový slot (kliknout do prvního sloupce se zámečky pravým tlačítkem → Přidat další řádek), přetáhnout danou kategorii do tohoto nového řádku, kliknout do buňky se zámečkem tohoto řádku → Nastavit start v řádku a zadat takový startovní interval, aby daná kategorie startovala až po kategorii se stejnou tratí a aby měly mezi sebou alespoň mezeru dvou startovních intervalů _(alternativně lze start kategorie v řádku posunout pomocí myši – najet na číslo vedle zámečku a točit kolečkem)_
   - nastavit starty kategorií tak, aby kategorie se stejnou 1. kontrolou měly různé časy startu, jinak jsou označené červeně _(podle pravidel to sice není zakázané, ale neměly by na stejnou první kontrolu spolu startovat třeba kategorie H20 a H21..)_
   - dále posunout starty i dalších kategorií takovým způsobem, aby se rovnoměrně využil startovací čas
   - pravý klik začátek řádku se zámečkem ukáže nabídku s posunutím časového offsetu či přidáním nového řádku
   - **nezapomenout kliknout na ikonku diskety – jinak se časy startu kategorií nepropíší ven z nástroje pro losování (a provedené úpravy budou ztraceny)!!**
-- samotné losování probíhá v záložce "Úseky / Etapy" -> kliknout na tlačítko "Nastavení losování"
+- samotné losování probíhá v záložce "Úseky / Etapy" → kliknout na tlačítko "Nastavení losování"
   - pokud se používají různé losovací režimy (např. po skupinách podle rankingu / licencí), postupně volit kategorie, pro ně odpovídající metody, pak kliknout na tlačítko "Losovat kategorii"
   - jinak vybrat všechny kategorie a kliknout na tlačítko "Losovat kategorii"
   - výchozí metoda losování je "Náhodné rozmístění klubů" = náhodné losování, ale přitom nebudou startovat dva závodníci ze stejného klubu za sebou _(to zakazují i pravidla!)_
@@ -89,9 +89,9 @@ _Tento návod je aktualizován pro verzi QuickEventu 2.6.16_
   - časy závodníků lze přesouvat pomocí metody drag'n'drop v rámci kategorie (kliknu na startovní čas závodníka a přesunu ho na startovní čas jiného závodníka, s kterým ho chci prohodit) _(pozor, funguje pouze v případě, že máte závodníky seřazené podle sloupce "Start")_
   - chyby, které mohou nastat při ručním posouvání startovních časů, lze ohlídat pomocí automatické funkce, která se zapne seřazením závodníků vzestupně podle startovního času – při porušení nějakého pravidla se buňky zabarví do červena nebo růžova (zde jsou také vidět vakanti, které znázorňuje zelená čára)
 - zveřejnit startovky
-  - startovky se z QE vyexportují v "Úseky / Etapy -> Exportovat -> Startovní listina -> XML -> IOF XML 3.0" (tento soubor lze poté nahrát do ORISu přes "Akce -> Nahrát startovku")
-  - pro web lze provést export startovek do HTML v "Úseky / Etapy -> Exportovat -> Startovní listina -> HTML -> Kategorie/Kluby"
-- v případě potřeby je možné kdykoliv synchronizovat záznamy v QE s ORISem "Soubor -> Importovat -> ORIS -> Synchronizovat záznamy aktuálního závodu"
+  - startovky se z QE vyexportují v "Úseky / Etapy → Exportovat → Startovní listina → XML → IOF XML 3.0" (tento soubor lze poté nahrát do ORISu přes "Akce → Nahrát startovku")
+  - pro web lze provést export startovek do HTML v "Úseky / Etapy → Exportovat → Startovní listina → HTML → Kategorie/Kluby"
+- v případě potřeby je možné kdykoliv synchronizovat záznamy v QE s ORISem "Soubor → Importovat → ORIS → Synchronizovat záznamy aktuálního závodu"
   - _osobně se mi osvědčilo dohlašovat závodníky po uzavření přihlášek následujícím způsobem:_
     - _dohlásit daného závodníka přímo do ORISu – závodník se poté nemusí stavovat na prezentaci a startovné za něj zaplatí jeho klub_
     - _pokud už proběhl import celého závodu (popsaný ve [Vytvoření závodu](#vytvoření-závodu)), tak provést synchronizaci záznamů s ORISem a případně přidělit danému závodníkovi startovní čas (pokud jsou již vytvořeny startovky)_
