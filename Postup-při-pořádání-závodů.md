@@ -1,5 +1,5 @@
 # Obsah
-_Tento návod je aktualizován pro verzi QuickEventu 2.3.7_
+_Tento návod je aktualizován pro verzi QuickEventu 2.6.16_
 * [Před závodem](#před-závodem)
   * [(Založit) a vyplnit informace o závodu v ORISu](#založit-a-vyplnit-informace-o-závodu-v-orisu)
   * [Instalace aplikací a jejich konfigurace](#instalace-aplikací-a-jejich-konfigurace)
@@ -25,10 +25,10 @@ _Tento návod je aktualizován pro verzi QuickEventu 2.3.7_
 ## Instalace aplikací a jejich konfigurace
 
 - instalace QuickEventu a PostgreSQL je popsána jinde ([[Instalace]]), zde jen hlavní principy a záludnosti:
-- při použití databáze SQLite (lze jen při konfiguraci s jedním strojem nebo pro uložení zálohy při vícestrojové konfiguraci přes "Soubor -> Exportovat -> Závod") je každý závod představován samostatným souborem s příponou .qbe
-- při použití databáze PostgreSQL se musí nejprve ručně vytvořit databáze, která se jmenuje přesně quickevent (na rozdíl od uživatelského jména a hesla, která lze zvolit), jednotlivé závody jsou v ní pak představovány samostatnými schématy – **jméno (ID) závodu nesmí začínat číslicí a nesmí obsahovat VELKÁ písmena**
+- při použití databáze SQLite (lze jen při konfiguraci s jedním strojem nebo pro uložení zálohy při vícestrojové konfiguraci přes "Soubor → Exportovat → Závod") je každý závod představován samostatným souborem s příponou `.qbe`
+- při použití databáze PostgreSQL se musí nejprve ručně vytvořit databáze, která se jmenuje přesně quickevent (na rozdíl od uživatelského jména a hesla, která lze zvolit), jednotlivé závody jsou v ní pak představovány samostatnými schématy – **jméno (ID) závodu musí začínat malým písmenem a může obsahovat pouze malá písmena, číslovky a podtržítka.**
   - pokud (na OS Windows) QuickEvent při pokusu o přístup k PostgreSQL dává chybu (nemůže načíst driver), je potřeba z internetu zdarma stáhnout a na příslušný stroj doinstalovat Visual C++ Redistributable Packages for Visual Studio 2013 ve verzi 32bit. Pokud to nepomůže a program stále hlásí stejnou chybu, zkopírujte soubor libiconv-2.dll z instalačního adresáře PostgreSQL (v adresáři bin) do adresáře, kde je nainstalován QuickEvent
-  - závod uložený jako .qbe soubor lze do PostgreSQL načíst pomocí "Soubor -> Importovat -> Závod"
+  - závod uložený jako `.qbe` soubor lze do PostgreSQL načíst pomocí "Soubor → Importovat → Závod"
 - dále je vhodné (na minimálně jeden stroj) nainstalovat:
   - ovladač pro vyčítací krabičku (nutné pro vyčítací jednotky typu BSM7/8; USB Driver lze stáhnout ze stránek [SPORTident](https://www.sportident.com/products.html#software))
   - ovladač pro malou tiskárničku na tisk "lístečku" po vyčtení čipu (nenechávat tuto tiskárnu ve Windows jako výchozí!)
