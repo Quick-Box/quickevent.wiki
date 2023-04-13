@@ -152,20 +152,20 @@ _Tento návod je aktualizován pro verzi QuickEventu 2.6.16_
 
 ## Tisk výsledků
 
-- výsledky aktuální etapy lze tisknout v "Úseky / Etapy -> Tisk -> Výsledky -> Aktuální etapa", ale lepší je využívat okno "Statistiky závodu" _("Zobrazit -> Statistiky závodu")_
+- výsledky aktuální etapy lze tisknout v "Úseky / Etapy → Tisk → Výsledky → Aktuální etapa", ale lepší je využívat okno "Statistiky závodu" _("Zobrazit → Statistiky závodu")_
 - je možné vytisknout výsledky všech kategorií s novými závodníky (ikonka tiskárny s hvězdičkou) nebo vybrat ručně jednotlivé kategorie, které chceme vytisknout (většinou se řídit dle sloupečku "Nové výsledky" – počet doběhlých závodníků, kteří ještě nejsou ve vytisknutých výsledcích) a kliknout na "obyčejnou" tiskárnu
 - aby bylo vidět, které kategorie již lze uzavřít, je nutné provést krok "až se vrátí startovní listiny od startérů", který je popsaný jako poslední v [Prezentace](#prezentace)
-  - o kategorii lze říci, že je uzavřená, pokud počet doběhlých závodníků je stejný jako počet startujících (stejná čísla ve sloupci "Doběhlo" a "Závodníků")
+  - o kategorii lze říci, že je uzavřená, pokud počet doběhlých závodníků je stejný jako počet startujících (ve sloupci "Nedoběhlo" je 0 nebo jsou stejná čísla ve sloupci "Doběhlo" a "Závodníků")
   - pro přípravu vyhlášení lze také využít ukazatel "Čas do uzavření" (ukazuje dobu, po kterou někdo ještě může ovlivnit výsledky na prvních třech místech)
-  - POZOR: pokud je "Čas do uzavření" 0.00, ale vyčítání je dále od cíle, tak se může stát, že by někdo pořadí na prvních třech místech ještě mohl ovlivnit!!
+  - **POZOR**: pokud je "Čas do uzavření" 0.00, ale vyčítání je dále od cíle, tak se může stát, že by někdo pořadí na prvních třech místech ještě mohl ovlivnit!!
 
 ## Zálohování dat
 
 - během závodu provést čas od času raději zálohu všech dat _(alespoň po každé fázi závodu, včetně přípravných – po vytvoření startovek, prezentaci, několik během vyčítání a po skončení závodu)_
   - postup zálohování je stejný pro SQLite (konfigurace s jedním strojem) i pro PostgreSQL (více počítačů)
-  - záloha se vytvoří pomocí "Soubor -> Exportovat -> Závod" a nejlépe by se měla uložit na externí pevný disk
+  - záloha se vytvoří pomocí "Soubor → Exportovat → Závod (*.qbe)" a nejlépe by se měla uložit na externí pevný disk
 
 # Po závodě
 ## Zveřejnění výsledků
 
-- vyexportovat výsledky z QE "Úseky / Etapy -> Exportovat -> Výsledky -> IOF XML 3.0" a nahrát do ORISu přes "Akce -> Nahrát výsledky"
+- vyexportovat výsledky z QE "Úseky / Etapy → Exportovat → Výsledky → Aktuální etapa → IOF XML 3.0" a nahrát do ORISu přes "Akce → Nahrát výsledky"
