@@ -1,4 +1,3 @@
-# Online mezičasy (výsledky)
 - pro online výsledky lze využít např. jednu z níže uvedených služeb
 - služba OResults je na rozdíl od služby EmmaClient přímo integrovaná do QuickEventu, díky čemuž není potřeba stahovat další aplikaci, která by nahrávala výsledky na server
 
