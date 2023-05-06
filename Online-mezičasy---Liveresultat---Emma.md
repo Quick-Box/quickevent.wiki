@@ -1,16 +1,30 @@
-# Online mezičasy
+# Online mezičasy (výsledky)
+- pro online výsledky lze využít např. jednu z níže uvedených služeb
+- služba OResults je na rozdíl od služby EmmaClient přímo integrovaná do QuickEventu, díky čemuž není potřeba stahovat další aplikaci, která by nahrávala výsledky na server
+
+## [OResults](https://oresults.eu/)
+- přihlásit (registrovat) se na stránkách OResults.eu - https://oresults.eu/login
+- v administraci OResults založit nový závod, oficiální dokumentace k založení závodu: https://docs.oresults.eu/cs/tutorials/setup/
+- zkopírovat API klíč závodu a vložit ho do QuickEventu (Hlavní menu → Zobrazit → Služby; ze záložky služeb otevřít nastavení OResults a vložit zkopírovaný API klíč)
+- výsledky jsou po zapnutí exportu (po kliknutí na tlačítko ▶️ v záložce služeb) automaticky exportovány dle zadaného intervalu v nastavení služby OResults
+- startovní listiny a výsledky mohou být též exportovány (odeslány) manuálně pomocí tlačítek z nastavení
+- pokud je služba zapnutá, jsou navíc výsledky konkrétního závodníka zasílány po vyčtení čipu a při uložení formuláře pro úpravu závodníka
+
+![OResults](https://user-images.githubusercontent.com/15065907/236648842-7df5cc0d-4212-4bfe-a11f-e74ecbfd702f.png)
+
+## EmmaClient / liveresultat
 * server: https://liveresultat.orientering.se/
 * klient:
     * https://github.com/petlof/liveresults/releases
     * s aktualizacemi pro RaCom : https://github.com/arnost00/liveresults/releases
     * CLI klient pro Linux a jen pro Racom: https://github.com/otahirs/liveresults/releases
 
-## Postup 
+### Postup 
 * založit závod na stránce [Liveresultat (vkládání závodů)](https://liveresultat.orientering.se/adm/admincompetitions.php)
 * nastavit pravidelný export z QE
 * spustit LiveResults.Client (EmmaClient) a nastavit čtení dat z QE
 
-## Nastavení exportu z QE a LiveResults.Client
+### Nastavení exportu z QE a LiveResults.Client
 * exporty obstarává v QuickEventu služba "EmmaClient" _(Zobrazit/Služby/EmmaClient)_, kde se dají udělat jak jednorázové exporty, tak zapnout pravidelné exportování
 * nastavit adresář, kam se mají soubory exportovat, interval exportu a prefix pro jména exportovaných souborů _(společné nastavení pro IOF XML 3.0 i RACOM; např. při nastavení prefixu "emmaClient" budou do zvoleného adresáře v případě RACOM typu exportovány soubory "emmaClient.start.txt" a "emmaClient.finish.txt")_
 
