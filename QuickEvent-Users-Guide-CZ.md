@@ -6,7 +6,7 @@
 * [[Často kladené otázky, FAQ]]
 * [[Instalace QE a PostgreSQL|Instalace]]
 * [[Instalace tiskárny a nastavení tisku mezičasů]]
-* [[Online mezičasy / Liveresultat / Emma ]]
+* [[Online mezičasy (OResults, Liveresultat)]]
 * [[Postup při pořádání závodů]]
 * [[Tipy, triky a upozornění]]
 * [[Specifika při pořádání štafet]]
