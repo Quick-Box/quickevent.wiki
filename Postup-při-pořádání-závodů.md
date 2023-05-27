@@ -68,13 +68,14 @@ _Tento návod je aktualizován pro verzi QuickEventu 2.6.16_
 - zadat počty map pro kategorie (pokud máte počty map v excelu nebo jiném tabulkovém procesoru, je možné je "překopírovat" do QE najednou)
   - pro úspěšné překopírování je nutné mít v excelu kategorie ve stejném pořadí jako v QE
   - v excelu označit buňky s počtem map → CTRL+C, v QE označit první buňku ve sloupci s počtem map → pravé tlačítko myši → Vložit (možnost "Vložit řádky" v tomto případě chceme nechat vypnutou)
-- kategoriím s volným startem (T, P, HDR) nastavit "Interval" na 0 a zaškrtnout "LU" = Losování uzamčeno
+- kategoriím s volným časem startu (T, P, HDR) nastavit "Interval" na libovolnou kladnou hodnotu (např. na 1/2 minuty) a zaškrtnout "LU" = Losování uzamčeno
 - ostatním kategoriím nastavit v souladu s pravidly interval podle typu závodu
 - do všech kategorií s losovaným startem přidat počet vakantů
   - POZOR, zatímco číslo zadané do kolonky "Vakanti před" a "Vakanti po" udává kolik má být vakantů před prvním respektive posledním závodníkem, číslo zadávané do "Vakant každých" znamená "kolikátý je opakovaně vakant" (např. číslo 8 znamená, že se nalosuje 8 závodníků, potom vakant, pak 8 závodníků, zase vakant atd.)!!!
   - pomocí funkce "Použít všechny mapy" se dá vyhnout zadávání počtu vakantů, jejich počet se vypočítá jako = Počet map - počet závodníků v kategorii
     - _např. při zadání počtu do "Vakanti před" a "Vakanti po" se počet "Vakant každých" spočítá jako = Počet map - Počet závodníků - Vakanti před - Vakanti po_
 - zkontrolovat a nastavit v "Kategorie → Upravit → Rozvržení startu kategorií" pořadí kategorií _(např. pro NOB mladší dříve)_
+  - u kategorií s volným časem startu (T, P, HDR) vypnout kontrolu kolizí pomocí kliknutí na zámeček
   - kategorie, které mají stejnou trať _(POZOR, QE tuto skutečnost nerozpozná, pokud tratě mají sice stejný sled kontrol, ale jmenují se jinak)_, dá nástroj pro losování do slotu za sebe. Jelikož kategorie se stejnou tratí by měly mezi sebou mít alespoň mezeru dvou startovních intervalů, je nutné vytvořit nový slot (kliknout do prvního sloupce se zámečky pravým tlačítkem → "Přidat další řádek"), přetáhnout jednu z kategorií do tohoto nového řádku, kliknout do buňky se zámečkem tohoto řádku → "Nastavit start v řádku" a zadat takový startovní interval, aby daná kategorie startovala až po kategorii se stejnou tratí a aby mezi nimi byl odpovídající rozestup _(alternativně lze start kategorie v řádku posunout pomocí myši – najet na číslo vedle zámečku a točit kolečkem)_
   - nastavit starty kategorií tak, aby kategorie se stejnou 1. kontrolou měly různé časy startu, jinak jsou označené červeně _(podle pravidel to sice není zakázané, ale neměly by na stejnou první kontrolu spolu startovat třeba kategorie H20 a H21)_
   - dále posunout starty i dalších kategorií takovým způsobem, aby se rovnoměrně využil startovací čas
