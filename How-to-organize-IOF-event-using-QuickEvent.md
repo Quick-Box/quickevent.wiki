@@ -1,4 +1,3 @@
-# How to organize IOF event using QuickEvent
 _under construction_
 
 ## Race import
