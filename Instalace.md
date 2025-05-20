@@ -16,7 +16,7 @@ ps: po přidání do skupin je třeba se znovu přihlásit, někdy i restartovat
 # Instalace a nastavení PostgreSQL
 ## OS Windows
 * stáhnout instalační balíček z [https://www.enterprisedb.com/downloads/postgres-postgresql-downloads](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads)
-* funkčnost je ověřena s verzí PostreSQL 12.7
+* funkčnost je ověřena s verzí PostreSQL 12.7, 15, 17
 * provést instalaci (lze ponechat výchozí hodnoty, jen je potřeba vyplnit heslo pro superusera)
 * po instalaci se vám možná otevře Stack Builder, zde není třeba vybírat pro instalaci žádné další věci
 
