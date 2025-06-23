@@ -23,6 +23,7 @@ Useful links:
 * [[List of events organized using the QuickEvent]]
 * [[Printing of receipts via bluetooth printer]]
 * [[How to organize IOF event using QuickEvent]]
+* [Semi2final - Tool for make final startlist from semifinal results](https://kear.cz/semi2final)
 
 České návody:
 * [[Uživatelská příručka|QuickEvent-Users-Guide-CZ]]
