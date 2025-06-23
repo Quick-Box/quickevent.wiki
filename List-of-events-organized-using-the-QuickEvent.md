@@ -1,3 +1,5 @@
+Obsolete / ready to delete
+
 - [Link to list of events organized using the QE](https://github.com/Quick-Event/quickbox/issues?q=is%3Aissue+label%3A%22QE+organized+event+data%22+is%3Aclosed)
 
 - Previous records
