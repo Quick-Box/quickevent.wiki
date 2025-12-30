@@ -28,3 +28,6 @@ Useful links:
 České návody:
 * [[Uživatelská příručka|QuickEvent-Users-Guide-CZ]]
 * [Zlínská uživatelská příručka](https://docs.google.com/document/d/1W8cPFhdmi7qP76Qv8TkzROivUucRSOzlqyeKix4pB7U/edit?usp=sharing), děkujeme uživateli [Tomaqa](https://github.com/Tomaqa)
+* [Vidonávody ](https://www.youtube.com/playlist?list=PLVgDCJ29lrhDWTnzczCUOCi16sydyuD9C) od Vojty Blažka.
+* [Výpočet přeboru škol](https://github.com/ok-dobris/TeamResults)
+* [Losování podle oficiálního startovního pořadí](https://github.com/Quick-Box/quickevent/issues/806)
