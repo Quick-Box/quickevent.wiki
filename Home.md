@@ -31,3 +31,4 @@ Useful links:
 * [Vidonávody ](https://www.youtube.com/playlist?list=PLVgDCJ29lrhDWTnzczCUOCi16sydyuD9C) od Vojty Blažka.
 * [Výpočet přeboru škol](https://github.com/ok-dobris/TeamResults)
 * [Losování podle oficiálního startovního pořadí](https://github.com/Quick-Box/quickevent/issues/806)
+* Informace k neoficiálním verzím https://quickevent.cz/
