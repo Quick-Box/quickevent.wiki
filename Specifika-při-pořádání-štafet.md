@@ -1,4 +1,4 @@
-* Při importu tratí je podporován formát OCAD v8, a IOF XML3.0. Názvy kategorií v ORISu, v QE a importu tratí se musí shodovat - [#700](https://github.com/fvacek/quickbox/issues/700)
+* Při importu tratí je podporován formát OCAD v8 a IOF XML3.0. Názvy kategorií v ORISu, v QE a importu tratí se musí shodovat - [#700](https://github.com/fvacek/quickbox/issues/700)
 
 * POZOR - Import soupisek z Orisu nefunguje jako u normálního závodu (žádné okno s přícházejícími změnamy, které se potvrzuje), data se prostě při synchronizaci přepíšou, případné změny v quickeventu nejsou zachovány - [#700](https://github.com/fvacek/quickbox/issues/700)
 
