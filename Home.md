@@ -24,6 +24,7 @@ Useful links:
 * [[Printing of receipts via bluetooth printer]]
 * [[How to organize IOF event using QuickEvent]]
 * [Semi2final - Tool for make final startlist from semifinal results](https://kear.cz/semi2final)
+* [[How to use Qt Styles in QE]]
 
 České návody:
 * [[Uživatelská příručka|QuickEvent-Users-Guide-CZ]]
