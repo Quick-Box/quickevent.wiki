@@ -25,6 +25,7 @@ Useful links:
 * [[How to organize IOF event using QuickEvent]]
 * [Semi2final - Tool for make final startlist from semifinal results](https://kear.cz/semi2final)
 * [[How to use Qt Styles in QE]]
+* [[Problems with SPORTident USB driver on Windows 11]]
 
 České návody:
 * [[Uživatelská příručka|QuickEvent-Users-Guide-CZ]]
