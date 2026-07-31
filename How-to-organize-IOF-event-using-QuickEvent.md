@@ -12,7 +12,7 @@ _under construction_
       * Export entries
 * Import files in QE :
    * Open QE, connect to DB, but don't open any race
-   * `File` -> `Import` -> `Import IOF XML 3.0`
+   * `File` -> `Import` -> `Import IOF XML 3.0` (files must be downloaded from eventor as zip file!)
    * Choose file `event_xyz.xml`, load it and create the race
    * Next load basics XML files in order : `organisations.xml`, `competitors.xml`
    * Next loead XML files from race in order : `classes_xyz.xml`, `entries_xyz.xml`
