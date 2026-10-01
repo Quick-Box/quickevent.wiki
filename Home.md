@@ -26,6 +26,7 @@ Useful links:
 * [Semi2final - Tool for make final startlist from semifinal results](https://kear.cz/semi2final)
 * [[How to use Qt Styles in QE]]
 * [[Problems with SPORTident USB driver on Windows 11]]
+* [[Services]]
 
 České návody:
 * [[Uživatelská příručka|QuickEvent-Users-Guide-CZ]]
