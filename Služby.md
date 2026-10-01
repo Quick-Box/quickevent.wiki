@@ -16,6 +16,7 @@ Seznam služeb/pluginů, které jsou v QuickEventu dostupné:
   - Elektronické dohlášky
   - https://qxqx.org/
 - `Radio Sender`
+  - TODO: doplnit, tady ani základní fci nevím
 - `Punching test`
   - Slouží pro učení se sprogramem a testování, generuje náhodná data ražení a simuluje situace co mohou nastat během skutečného závodu. Vygenerovaná data mají v posledním sloupci napsáno `TEST`.
   - **Nespouštěj** v ostrém závodě. Spuštění vyžaduje potvrzení.
