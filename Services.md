@@ -16,7 +16,7 @@ List of services/plugins available in QuickEvent:
   - Electronic late entries
   - https://qxqx.org/
 - `Radio Sender`
-  - TODO: fill in, I don't even know the basic function here
+  - TCP service for broadcasting run data, with start/stop controls in the UI (start gate use case)
 - `Punching test`
   - Used for learning the program and for testing; it generates random punch data and simulates situations that can occur during a real race. The generated data has `TEST` written in the last column.
   - **Do not** run it in a live race. Launching requires confirmation.
