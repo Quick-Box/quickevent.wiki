@@ -4,7 +4,7 @@
 
 # Česky
 
-QuickEvent je program, se kterým zvládneš většinu agendy potřebné při pořádání závodů v orientačním běhu: závody jednotlivců, víceetapové závody i štafety. Díky importům a exportům z portálu [ORIS](https://oris.orientacnisporty.cz/) vynikne hlavně při pořádání závodů v ČR, závody lze ale importovat i z [IOF Eventoru](IOF-Eventor). Umí také importovat tratě (sledy kontrol) pro jednotlivé kategorie z programu [OCAD](https://www.ocad.com/en/).
+QuickEvent je program, se kterým zvládneš většinu agendy potřebné při pořádání závodů v orientačním běhu: závody jednotlivců, víceetapové závody i štafety. Díky importům a exportům z portálu [ORIS](https://oris.ceskyorientak.cz/) vynikne hlavně při pořádání závodů v ČR, závody lze ale importovat i z [IOF Eventoru](IOF-Eventor). Umí také importovat tratě (sledy kontrol) pro jednotlivé kategorie z programu [OCAD](https://www.ocad.com/en/).
 
 Program běží na samostatném PC (data v jednom souboru SQLite) nebo na více PC propojených sítí se společnou databází PostgreSQL, takže nad stejnými daty může pracovat více organizátorů zároveň. Funguje na Windows i Linuxu a je přeložený do více jazyků.
 
@@ -68,7 +68,7 @@ Program běží na samostatném PC (data v jednom souboru SQLite) nebo na více 
 
 # English
 
-QuickEvent is a program that handles most of the work needed to organize orienteering events: individual events, multi-stage events and relays. Thanks to imports and exports from the [ORIS](https://oris.orientacnisporty.cz/) portal it shines especially for events in the Czech Republic, but events can also be imported from [IOF Eventor](IOF-Eventor). It can also import courses (control sequences) for each class from [OCAD](https://www.ocad.com/en/).
+QuickEvent is a program that handles most of the work needed to organize orienteering events: individual events, multi-stage events and relays. Thanks to imports and exports from the [ORIS](https://oris.ceskyorientak.cz/) portal it shines especially for events in the Czech Republic, but events can also be imported from [IOF Eventor](IOF-Eventor). It can also import courses (control sequences) for each class from [OCAD](https://www.ocad.com/en/).
 
 The program runs on a single PC (data in one SQLite file) or on several PCs connected over a network to a shared PostgreSQL database, so several organizers can work with the same data at the same time. It runs on Windows and Linux and is translated into several languages.
 
