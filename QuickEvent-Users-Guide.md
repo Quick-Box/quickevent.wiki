@@ -22,6 +22,7 @@
   * [Zlínská uživatelská příručka](https://docs.google.com/document/d/1W8cPFhdmi7qP76Qv8TkzROivUucRSOzlqyeKix4pB7U/edit)
 * [Installation](https://github.com/fvacek/quickbox/wiki/Instalace)
 * [[Specifika při pořádání štafet]]
+* [[Co program umí]]
 * [FAQ](https://github.com/fvacek/quickbox/wiki/%C4%8Casto-kladen%C3%A9-ot%C3%A1zky,-FAQ)
 
 ## TODO:
