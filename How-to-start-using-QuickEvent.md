@@ -36,8 +36,8 @@ SKP7801,H21,8012345,Novák,Jan,A,
 SKP8552,D21,2034567,Svobodová,Petra,B,late entry
 TJN0601,H10,,Dvořák,Tomáš,,needs rental SI
 ```
-> [!IMPORTANT]
-> Class name must match with the existing one.
+> [!CAUTION]
+> Class name must match with the existing/imported one.
 
 ### 5. Draw startlist
 1. Set start interval - on the tab `Classes` fill in `Interval` column with start interval value, e.g. 2 for 2 minutes. For classes with free start (punching start unit) set `0` or leave empty. 
