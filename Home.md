@@ -14,8 +14,8 @@ Single, multi-day events, relays and teams can be organized currently. Tester fe
 ## Data storage
 There are two modes:
 
-* `Single file` - Single user with `SQLite SQL` storage in the folder
-* `SQL server` - Multiuser with `PostgreSQL` storage and SQLite backup. You have to [install & configure PostgreSQL](Instalace) on your own in this case (manual in Czech).
+* `Single file` - single user with `SQLite SQL` storage in the folder
+* `SQL server` - multiuser with `PostgreSQL` storage and SQLite backup. You have to [install & configure PostgreSQL](Instalace) on your own in this case (manual in Czech).
 
 <img width="302" height="342" alt="image" src="https://github.com/user-attachments/assets/f7d46755-d0ce-491a-aed3-125df82a6b27" />
 
