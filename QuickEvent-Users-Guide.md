@@ -24,6 +24,7 @@
 ## TODO:
 - [ ] Tips and tricks - table with rented cards, sounds, custom receipt (logo + QR code), check punch check, events stats (readout tab), radio control at start, bt reader
 - [ ] Live results - liveresultat/emma/oresults
+- [ ] Separated languages and link to the language section
 
 <img width="935" height="782" alt="image" src="https://github.com/user-attachments/assets/ad146392-49f1-42d2-966c-ef7a53e2ddb0" />
 
