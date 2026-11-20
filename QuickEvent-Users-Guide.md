@@ -1,5 +1,6 @@
 ![QuickEvent](https://raw.githubusercontent.com/Quick-Event/quickbox/main/quickevent/app/quickevent/images/quickevent64.png)
 
+* [Basic concepts](https://github.com/Quick-Box/quickevent/wiki/%C4%8Cipy%2C-mezi%C4%8Dasy-a-trocha-z%C3%A1kladn%C3%AD-filozofie-programu) (in Czech)
 * [[How to start using QuickEvent]]
 * [[How to organize IOF event using QuickEvent]]
 * [Installation](https://github.com/fvacek/quickbox/wiki/Instalace) (in Czech)
