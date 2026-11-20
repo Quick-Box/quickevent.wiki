@@ -5,6 +5,7 @@
 * [Drawing Tool](https://github.com/fvacek/quickbox/wiki/Drawing-Tool,-Vacants)
 * [OCAD courses import](https://github.com/fvacek/quickbox/wiki/OCAD-courses-import)
 * [Event import export backup](https://github.com/fvacek/quickbox/wiki/Event-import,-export-(backup))
+* [[Services]]
 * [[Printing award diplomas]]
 * [FAQ](https://github.com/fvacek/quickbox/wiki/%C4%8Casto-kladen%C3%A9-ot%C3%A1zky,-FAQ) (in Czech)
 
