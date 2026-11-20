@@ -1,5 +1,11 @@
 You can print award diplomas for the best competitors in each class, using one of the built-in templates or your own design created in the built-in **Award Designer**.
 
+> [!TIP]
+> **Why print awards in QuickEvent?**
+> - **Always up to date** – diplomas are filled in directly from the current results, so names, clubs and places are always correct, even after last-minute protests or corrections.
+> - **Ready in seconds** – no manual typing or preparing diplomas in advance; print them right before the award ceremony, only for the classes that are finished.
+> - **Nothing special needed** – all you need is a printer and some thicker paper (e.g. 160–250 g/m²). Add a pre-printed background or your logo in the designer for a nicer look.
+
 ## Contents
 - [Before you start](#before-you-start)
 - [Printing awards](#printing-awards)
