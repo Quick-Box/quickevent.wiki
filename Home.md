@@ -1,7 +1,7 @@
 # Welcome to the QuickBox wiki!
 
 ## Localisation
-Many thanks to Michal Cihar and https://weblate.org/ for free localization hosting.
+Many thanks to Michal Cihar and https://weblate.org/ for free localization hosting. You can contribute [here](https://hosted.weblate.org/projects/quickbox/) - adding a new language or updating/improving actual translation.
 
 ## About
 **QuickBox is a set of aplications to organize the Orienteering Events.**
