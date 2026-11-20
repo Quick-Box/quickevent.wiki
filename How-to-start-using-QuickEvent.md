@@ -37,3 +37,9 @@ TJN0601,H10,,Dvořák,Tomáš,,needs rental SI
 > Class name must match with the existing one.
 
 ### 5. Draw startlist
+1. Set start interval - on the tab `Classes` fill in `Interval` column with start interval value, e.g. 2 for 2 minutes. For classes with free start (punching start unit) set `0` or leave empty. 
+
+<img width="340" height="200" alt="image" src="https://github.com/user-attachments/assets/a6e4d230-56f6-47d0-93a2-5dd855578196" />
+
+
+
