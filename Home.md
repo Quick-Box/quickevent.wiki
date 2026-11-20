@@ -17,7 +17,9 @@ There are two modes:
 * `Single file` - single user with `SQLite SQL` storage in the folder
 * `SQL server` - multiuser with `PostgreSQL` storage and SQLite backup. You have to [install & configure PostgreSQL](Instalace) on your own in this case (manual in Czech).
 
-<img width="302" height="342" alt="image" src="https://github.com/user-attachments/assets/f7d46755-d0ce-491a-aed3-125df82a6b27" />
+<img width="301" height="342" alt="image" src="https://github.com/user-attachments/assets/f7d46755-d0ce-491a-aed3-125df82a6b27" />
+<img width="301" height="342" alt="image" src="https://github.com/user-attachments/assets/a72cb671-516a-4fa7-a937-778e6aa339a6" />
+
 
 You can migrate your event from SQLite to Postgres and vice versa whenever you need. Just import (SQLite -> Postgres) or export and import (Postgres -> SQLite) `Event (*.qbe)` file.
 
