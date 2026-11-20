@@ -38,9 +38,9 @@ Fill in the event details used on the diploma in `Event -> Edit event`:
      - `Doesn't match` – inverts the filter
 4. Confirm – a preview window opens. From there you can `Print`, use `Print preview` or `Export PDF`.
 
-<img width="543" height="294" alt="image" src="https://github.com/user-attachments/assets/5d1d18c9-23c8-4e2e-a5f2-efb8b02cc1d9" />
+<img width="542" height="298" alt="image" src="https://github.com/user-attachments/assets/1b846a63-06ff-409d-ad36-81bcf533e3f1" />
 
-<!-- screenshot: Awards preview window -->
+<img width="1046" height="807" alt="image" src="https://github.com/user-attachments/assets/b237f2f0-c7af-4aa2-95b0-8a9b6cd4a890" />
 
 > ℹ️ **Relays:** use `Print -> Results -> Awards` in the `Relays` module. The diploma lists the relay name and all its runners.
 
