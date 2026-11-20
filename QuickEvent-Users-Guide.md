@@ -1,18 +1,22 @@
 ![QuickEvent](https://raw.githubusercontent.com/Quick-Event/quickbox/main/quickevent/app/quickevent/images/quickevent64.png)
 
-* [Basic concepts](https://github.com/Quick-Box/quickevent/wiki/%C4%8Cipy%2C-mezi%C4%8Dasy-a-trocha-z%C3%A1kladn%C3%AD-filozofie-programu) (in Czech)
-* [Organising workflow](https://github.com/Quick-Box/quickevent/wiki/Postup-p%C5%99i-po%C5%99%C3%A1d%C3%A1n%C3%AD-z%C3%A1vod%C5%AF) (in Czech)
+## English
 * [[How to start using QuickEvent]]
 * [[How to organize IOF event using QuickEvent]]
-* [Installation](https://github.com/fvacek/quickbox/wiki/Instalace) (in Czech)
 * [Drawing Tool](https://github.com/fvacek/quickbox/wiki/Drawing-Tool,-Vacants)
 * [OCAD courses import](https://github.com/fvacek/quickbox/wiki/OCAD-courses-import)
 * [Event import export backup](https://github.com/fvacek/quickbox/wiki/Event-import,-export-(backup))
 * [[Services]]
-* [Receipts printing](https://github.com/Quick-Box/quickevent/wiki/Instalace-tisk%C3%A1rny-a-nastaven%C3%AD-tisku-mezi%C4%8Das%C5%AF) (in Czech)
 * [[Printing award diplomas]]
 * [Semi2final - Tool for make final startlist from semifinal results](https://kear.cz/semi2final)
-* [FAQ](https://github.com/fvacek/quickbox/wiki/%C4%8Casto-kladen%C3%A9-ot%C3%A1zky,-FAQ) (in Czech)
+
+## Czech
+* [Basic concepts](https://github.com/Quick-Box/quickevent/wiki/%C4%8Cipy%2C-mezi%C4%8Dasy-a-trocha-z%C3%A1kladn%C3%AD-filozofie-programu)
+* [Organising workflow](https://github.com/Quick-Box/quickevent/wiki/Postup-p%C5%99i-po%C5%99%C3%A1d%C3%A1n%C3%AD-z%C3%A1vod%C5%AF)
+  * [Zlínská uživatelská příručka](https://docs.google.com/document/d/1W8cPFhdmi7qP76Qv8TkzROivUucRSOzlqyeKix4pB7U/edit)
+* [Installation](https://github.com/fvacek/quickbox/wiki/Instalace)
+* [Receipts printing](https://github.com/Quick-Box/quickevent/wiki/Instalace-tisk%C3%A1rny-a-nastaven%C3%AD-tisku-mezi%C4%8Das%C5%AF)
+* [FAQ](https://github.com/fvacek/quickbox/wiki/%C4%8Casto-kladen%C3%A9-ot%C3%A1zky,-FAQ)
 
 <img width="935" height="782" alt="image" src="https://github.com/user-attachments/assets/ad146392-49f1-42d2-966c-ef7a53e2ddb0" />
 
