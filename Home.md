@@ -1,18 +1,31 @@
 # Welcome to the QuickBox wiki!
 
+## Localisation
 Many thanks to Michal Cihar and https://weblate.org/ for free localization hosting.
 
+## About
 **QuickBox is a set of aplications to organize the Orienteering Events.**
+- QuickEvent - the major app - software for organising
+- QuickShow - A Qt GUI app for showing live data on a big screen or TV at the event centre or finish area
+- QuickHttpd - A headless app that publishes start lists and results as HTML pages over HTTP. Runners can then view them on their phones over local Wi-Fi
 
 Single, multi-day events, relays and teams can be organized currently. Tester feedback is very appreciated, so feel free to organize your trainings or events on our QuickEvent application. Releases are available on the [Releases page](https://github.com/fvacek/quickbox/releases/).
 
+## Data storage
 There are two modes:
 
-* Single user with SQLite SQL storage.
-* Multiuser with PostgreSQL storage and SQLite backup. You have to [install & configure PostgreSQL](Instalace) on your own in this case (manual in Czech).
-* You can migrate your event from SQLite to Postgres and vice versa whenever you need.
+* `Single file` - Single user with `SQLite SQL` storage in the folder
+* `SQL server` - Multiuser with `PostgreSQL` storage and SQLite backup. You have to [install & configure PostgreSQL](Instalace) on your own in this case (manual in Czech).
 
-Useful links:
+<img width="302" height="342" alt="image" src="https://github.com/user-attachments/assets/f7d46755-d0ce-491a-aed3-125df82a6b27" />
+
+You can migrate your event from SQLite to Postgres and vice versa whenever you need. Just import (SQLite -> Postgres) or export and import (Postgres -> SQLite) `Event (*.qbe)` file.
+
+<img width="253" height="166" alt="image" src="https://github.com/user-attachments/assets/d2611164-e583-4abd-8973-1ce1036dd628" />
+<img width="236" height="116" alt="image" src="https://github.com/user-attachments/assets/ce04475e-34b9-4feb-b371-638bc460a2b8" />
+
+
+## Useful links:
 * [[QuickEvent Users Guide]]
 * [[QuickShow Users Guide]]
 * [[quickhttpd Users Guide]]
