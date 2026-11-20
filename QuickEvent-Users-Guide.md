@@ -6,8 +6,6 @@
 * [Event import export backup](https://github.com/fvacek/quickbox/wiki/Event-import,-export-(backup))
 * [FAQ](https://github.com/fvacek/quickbox/wiki/%C4%8Casto-kladen%C3%A9-ot%C3%A1zky,-FAQ) (in Czech)
 
-<img width="934" height="773" alt="image" src="https://github.com/user-attachments/assets/0446d131-7306-4fef-aad6-876201ea9501" />
-
-
+<img width="935" height="782" alt="image" src="https://github.com/user-attachments/assets/ad146392-49f1-42d2-966c-ef7a53e2ddb0" />
 
 
