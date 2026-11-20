@@ -60,6 +60,7 @@ TJN0601,H10,,Dvořák,Tomáš,,needs rental SI
     <img width="408" height="294" alt="image" src="https://github.com/user-attachments/assets/6f31814a-305b-40d4-bb93-5a281f44228d" />
 
 4. Draw the startlist
+
    Switch to `Runs` tab and click `Draw options` button.
 
    <img width="796" height="157" alt="image" src="https://github.com/user-attachments/assets/4e9091e7-e058-4694-bee0-a0ba074bb305" />
@@ -67,6 +68,7 @@ TJN0601,H10,,Dvořák,Tomáš,,needs rental SI
    Select method of your choice and click `Draw class`. You can draw all classes or single one, it depends on the selection in `Class` combobox (`---all---` in this case).
 
 5. Manually adjust start order
+
    To swap the start times of two competitors, select a class and sort the table by the `Start` column (ascending) by clicking its header. Then drag a competitor's row and drop it onto the competitor you want to swap with. The two start times are exchanged; all other start times stay unchanged.
    > 💡 **Tip:** Dragging works only when the table is sorted by `Start` in ascending order and the filter field is empty.
 
