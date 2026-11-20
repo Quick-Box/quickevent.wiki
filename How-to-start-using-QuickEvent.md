@@ -71,8 +71,15 @@ TJN0601,H10,,Dvořák,Tomáš,,needs rental SI
    > 💡 **Tip:** Dragging works only when the table is sorted by `Start` in ascending order and the filter field is empty.
 
 6. Check warnings
-   There are hihglighted start time check:
-   - red - error, eg.g. same start time eith other competitor
-   - purple - competitors from the same club starting 
 
-   > ℹ️ **Info:** Green line indicates vacant or vacants.
+   When a single class is selected, the table is sorted by `Start` and the filter field is empty, start times are checked and highlighted:
+
+   - 🟥 **red** – invalid start time:
+     - same start time as the previous competitor, or
+     - start time is not on the class start interval (e.g. `10:03` in a class with a 2-minute interval starting at `10:00`)
+   - 🟪 **purple** – competitor from the same club (first 3 characters of registration) starts right after another one from that club
+   - 🟩 **green line** – a gap in the start list (vacant start time) above or below the competitor, including free slots at the beginning or end of the class
+
+   > ℹ️ **Info:** Checks are shown only for classes with a start interval greater than 0.
+
+   > ℹ️ **Relays:** start time of the 1st leg is highlighted 🟥 **red** when it differs from the class start time.
