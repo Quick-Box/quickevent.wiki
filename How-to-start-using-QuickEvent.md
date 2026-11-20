@@ -1,93 +1,250 @@
-### 1. Install QuickEvent
-Go to [Releases page](https://github.com/fvacek/quickbox/releases/) or use auto build from main branch (you have to be signed in) in [Actions](https://github.com/Quick-Box/quickevent/actions?query=branch%3Amain). QuickEvent is builded for:
+**[Česky](#česky)** | **[English](#english)**
+
+| Česky | English |
+|---|---|
+| [1. Instalace QuickEventu](#1-instalace-quickeventu) | [1. Install QuickEvent](#1-install-quickevent) |
+| [2. Datové úložiště](#2-datové-úložiště) | [2. Data storage](#2-data-storage) |
+| [3. Vytvoření závodu](#3-vytvoření-závodu) | [3. Create an event](#3-create-an-event) |
+| [4. Kategorie a tratě](#4-kategorie-a-tratě) | [4. Classes and courses](#4-classes-and-courses) |
+| [5. Import závodníků](#5-import-závodníků) | [5. Import competitors](#5-import-competitors) |
+| [6. Losování startovky](#6-losování-startovky) | [6. Draw the start list](#6-draw-the-start-list) |
+
+---
+
+# Česky
+
+## 1. Instalace QuickEventu
+
+Stáhni QuickEvent ze stránky [Releases](https://github.com/fvacek/quickbox/releases/), nebo použij automatický build z větve `main` v [Actions](https://github.com/Quick-Box/quickevent/actions?query=branch%3Amain) (musíš být přihlášený na GitHubu). QuickEvent je k dispozici pro:
 - Linux
 - Windows
-- MacOS
+- macOS
 
-Unofficial releases are also published at https://quickevent.cz/ with additional descriptions for non-technical users.
+Neoficiální verze s dalšími popisy pro netechnické uživatele vycházejí také na https://quickevent.cz/.
 
-### 2. Set data storage `File -> Connect to database` and start with `Single file` option
+## 2. Datové úložiště
 
-   <img width="305" height="340" alt="image" src="https://github.com/user-attachments/assets/6ef8fb2e-0080-49d0-af55-018d0d444d48" />
+Otevři `Soubor -> Připojit k databázi` a pro začátek zvol `Samostatný soubor`.
 
-### 3. Create a new event `Event -> Create event`
+<img width="305" height="340" alt="image" src="https://github.com/user-attachments/assets/6ef8fb2e-0080-49d0-af55-018d0d444d48" />
+
+## 3. Vytvoření závodu
+
+Otevři `Závod -> Vytvořit závod`.
 
 > [!TIP]
-> When using `ORIS` just click `File -> Import -> ORIS -> Event` and select your event - prefilled create event dialog will show up.
+> Při použití ORISu klikni na `Soubor -> Importovat -> ORIS -> Závod` a vyber svůj závod. Zobrazí se předvyplněný dialog pro vytvoření závodu.
 
-   `Event ID` is mandatory - can use only small letters and has to start with letter, e.g. `quickevent_in_action_261120`. It's name of the scheme in the database.
+`ID závodu` je povinné. Musí začínat malým písmenem a smí obsahovat jen malá písmena, číslice a podtržítka, např. `quickevent_in_action_261120`. Je to název schématu v databázi.
 
-   <img width="597" height="512" alt="image" src="https://github.com/user-attachments/assets/275f669c-feca-4645-b9f9-45500eb29d5a" />
+<img width="597" height="512" alt="image" src="https://github.com/user-attachments/assets/275f669c-feca-4645-b9f9-45500eb29d5a" />
 
-### 4. Import or create classes and courses
+## 4. Kategorie a tratě
+
 > [!NOTE]
-> When using `ORIS` the classes are automatically imported and courses are needed. Follow the same procedure.
+> Při použití ORISu se kategorie naimportují automaticky, tratě je ale potřeba naimportovat. Postup je stejný.
 
-Open tab `Classes` and select `Import -> Your format`
+1. Otevři záložku `Kategorie` a zvol `Importovat -> tvůj formát`.
 
-<img width="260" height="182" alt="image" src="https://github.com/user-attachments/assets/d6b3ea2e-80ee-489c-b883-2b0d94877e3c" />
+   <img width="260" height="182" alt="image" src="https://github.com/user-attachments/assets/d6b3ea2e-80ee-489c-b883-2b0d94877e3c" />
 
-Confirm dialog
+2. Potvrď dialog.
 
-<img width="305" height="145" alt="image" src="https://github.com/user-attachments/assets/d2c4cd73-710d-4c58-9b19-bcd9cb38152e" />
+   <img width="305" height="145" alt="image" src="https://github.com/user-attachments/assets/d2c4cd73-710d-4c58-9b19-bcd9cb38152e" />
 
-Both classes and courses should appear. More information about courses import [[here|OCAD courses import]].
+Objeví se kategorie i tratě. Více o importu tratí najdeš [[zde|OCAD courses import]].
 
-### 5. Import competitors `File -> Import -> Text file -> Competitors CSV`
+## 5. Import závodníků
+
 > [!NOTE]
-> When using `ORIS` the competitors are automatically imported.
+> Při použití ORISu se závodníci naimportují automaticky.
 
-Prepare CSV file that follows recommended `Competitors CSV` format:
+Připrav CSV soubor v doporučeném formátu `Competitors CSV` a naimportuj ho přes `Soubor -> Importovat -> Textový soubor -> Seznam závodníků ve formátu CSV`:
+
 ```csv
 Registration (optional),Class,SI (optional),LastName,FirstName (optional),Licence (optional),Note (optional)
 SKP7801,H21,8012345,Novák,Jan,A,
 SKP8552,D21,2034567,Svobodová,Petra,B,late entry
 TJN0601,H10,,Dvořák,Tomáš,,needs rental SI
 ```
+
 > [!CAUTION]
-> Class name must match with the existing/imported one.
+> Název kategorie musí odpovídat existující (naimportované) kategorii.
 
-### 6. Draw startlist
-1. Set start interval - on the tab `Classes` fill in `Interval` column with start interval value, e.g. 2 for 2 minutes. For classes with free start (punching start unit) set `0` or leave empty. 
+## 6. Losování startovky
 
-   <img width="340" height="200" alt="image" src="https://github.com/user-attachments/assets/a6e4d230-56f6-47d0-93a2-5dd855578196" />
+### Startovní interval
 
-2. Set number of vacants - there are three options:
-   - `VB` - before the start field
-   - `VE` - every
-   - `VA` - after the start field
+V záložce `Kategorie` vyplň sloupec `Interval`, např. `2` pro 2 minuty. Pro kategorie se startem na krabičku zadej `0` nebo nech prázdné.
 
-   <img width="293" height="225" alt="image" src="https://github.com/user-attachments/assets/b33e6a3e-ae75-47ee-a7bf-4da2bf6abe73" />
+<img width="340" height="200" alt="image" src="https://github.com/user-attachments/assets/a6e4d230-56f6-47d0-93a2-5dd855578196" />
 
-3. Set `Start` and `Last` values
+### Vakanty
 
-    You can integrated [[Drawing tool|Drawing Tool, Vacants]]  that sets the values or use e.g. Google tables and copy&paste calculated values.
+Počet vakantů nastavíš ve třech sloupcích:
 
-    <img width="408" height="294" alt="image" src="https://github.com/user-attachments/assets/6f31814a-305b-40d4-bb93-5a281f44228d" />
+| Sloupec | Význam |
+|---|---|
+| `VB` | vakanty před prvním závodníkem |
+| `VE` | jeden vakant po každých N závodnících |
+| `VA` | vakanty za posledním závodníkem |
 
-4. Draw the startlist
+<img width="293" height="225" alt="image" src="https://github.com/user-attachments/assets/b33e6a3e-ae75-47ee-a7bf-4da2bf6abe73" />
 
-   Switch to `Runs` tab and click `Draw options` button.
+### Start a Poslední
+
+Nastav hodnoty `Start` a `Poslední`. Můžeš k tomu použít vestavěný [[Drawing tool|Drawing Tool, Vacants]], nebo třeba Google tabulky a spočítané hodnoty zkopírovat.
+
+<img width="408" height="294" alt="image" src="https://github.com/user-attachments/assets/6f31814a-305b-40d4-bb93-5a281f44228d" />
+
+### Losování
+
+1. Přepni na záložku `Úseky / Etapy` a klikni na `Nastavení losování`.
 
    <img width="796" height="157" alt="image" src="https://github.com/user-attachments/assets/4e9091e7-e058-4694-bee0-a0ba074bb305" />
 
-   Select method of your choice and click `Draw class`. You can draw all classes or single one, it depends on the selection in `Class` combobox (`---all---` in this case).
+2. Vyber losovací metodu a klikni na `Losovat kategorii`. Podle výběru v poli `Kategorie` se vylosuje jedna kategorie, nebo všechny (`-- všechny --`).
 
-5. Manually adjust start order
+### Ruční úprava pořadí
 
-   To swap the start times of two competitors, select a class and sort the table by the `Start` column (ascending) by clicking its header. Then drag a competitor's row and drop it onto the competitor you want to swap with. The two start times are exchanged; all other start times stay unchanged.
-   > 💡 **Tip:** Dragging works only when the table is sorted by `Start` in ascending order and the filter field is empty.
+Pro prohození startovních časů dvou závodníků vyber kategorii a seřaď tabulku vzestupně podle sloupce `Start` (kliknutím na záhlaví). Pak přetáhni řádek závodníka na závodníka, se kterým ho chceš prohodit. Prohodí se jen tyto dva startovní časy, ostatní zůstanou beze změny.
 
-6. Check warnings
+> [!TIP]
+> Přetahování funguje jen v tabulce seřazené vzestupně podle `Start` a s prázdným filtrem.
 
-   When a single class is selected, the table is sorted by `Start` and the filter field is empty, start times are checked and highlighted:
+### Kontrola upozornění
 
-   - 🟥 **red** – invalid start time:
-     - same start time as the previous competitor, or
-     - start time is not on the class start interval (e.g. `10:03` in a class with a 2-minute interval starting at `10:00`)
-   - 🟪 **purple** – competitor from the same club (first 3 characters of registration) starts right after another one from that club
-   - 🟩 **green line** – a gap in the start list (vacant start time) above or below the competitor, including free slots at the beginning or end of the class
+Když je vybraná jedna kategorie, tabulka je seřazená podle `Start` a filtr je prázdný, QE startovní časy zkontroluje a zvýrazní:
 
-   > ℹ️ **Info:** Checks are shown only for classes with a start interval greater than 0.
+| Barva | Význam |
+|---|---|
+| 🟥 červená | neplatný startovní čas: stejný jako u předchozího závodníka, nebo mimo startovní interval kategorie (např. `10:03` v kategorii s 2minutovým intervalem od `10:00`) |
+| 🟪 fialová | závodník startuje hned po jiném závodníkovi ze stejného oddílu (první 3 znaky registrace) |
+| 🟩 zelená čára | mezera ve startovce (vakant) nad nebo pod závodníkem, včetně volných časů na začátku a konci kategorie |
 
-   > ℹ️ **Relays:** start time of the 1st leg is highlighted 🟥 **red** when it differs from the class start time.
+> [!NOTE]
+> Kontroly se zobrazují jen u kategorií se startovním intervalem větším než 0.
+>
+> U štafet je startovní čas 1. úseku 🟥 červený, když se liší od startovního času kategorie.
+
+[↑ Nahoru](#česky)
+
+---
+
+# English
+
+## 1. Install QuickEvent
+
+Download QuickEvent from the [Releases page](https://github.com/fvacek/quickbox/releases/), or use the automatic build from the `main` branch in [Actions](https://github.com/Quick-Box/quickevent/actions?query=branch%3Amain) (you have to be signed in to GitHub). QuickEvent is built for:
+- Linux
+- Windows
+- macOS
+
+Unofficial releases with additional descriptions for non-technical users are also published at https://quickevent.cz/.
+
+## 2. Data storage
+
+Open `File -> Connect to database` and start with the `Single file` option.
+
+<img width="305" height="340" alt="image" src="https://github.com/user-attachments/assets/6ef8fb2e-0080-49d0-af55-018d0d444d48" />
+
+## 3. Create an event
+
+Open `Event -> Create event`.
+
+> [!TIP]
+> When using ORIS, click `File -> Import -> ORIS -> Event` and select your event. A prefilled create event dialog will show up.
+
+`Event ID` is mandatory. It must start with a lowercase letter and may contain only lowercase letters, digits and underscores, e.g. `quickevent_in_action_261120`. It is the name of the schema in the database.
+
+<img width="597" height="512" alt="image" src="https://github.com/user-attachments/assets/275f669c-feca-4645-b9f9-45500eb29d5a" />
+
+## 4. Classes and courses
+
+> [!NOTE]
+> When using ORIS, classes are imported automatically, but courses still have to be imported. Follow the same procedure.
+
+1. Open the `Classes` tab and select `Import -> your format`.
+
+   <img width="260" height="182" alt="image" src="https://github.com/user-attachments/assets/d6b3ea2e-80ee-489c-b883-2b0d94877e3c" />
+
+2. Confirm the dialog.
+
+   <img width="305" height="145" alt="image" src="https://github.com/user-attachments/assets/d2c4cd73-710d-4c58-9b19-bcd9cb38152e" />
+
+Both classes and courses should appear. More about courses import [[here|OCAD courses import]].
+
+## 5. Import competitors
+
+> [!NOTE]
+> When using ORIS, competitors are imported automatically.
+
+Prepare a CSV file in the recommended `Competitors CSV` format and import it with `File -> Import -> Text file -> Competitors CSV`:
+
+```csv
+Registration (optional),Class,SI (optional),LastName,FirstName (optional),Licence (optional),Note (optional)
+SKP7801,H21,8012345,Novák,Jan,A,
+SKP8552,D21,2034567,Svobodová,Petra,B,late entry
+TJN0601,H10,,Dvořák,Tomáš,,needs rental SI
+```
+
+> [!CAUTION]
+> The class name must match an existing (imported) class.
+
+## 6. Draw the start list
+
+### Start interval
+
+On the `Classes` tab fill in the `Interval` column, e.g. `2` for 2 minutes. For classes with a free start (punching the start unit) set `0` or leave it empty.
+
+<img width="340" height="200" alt="image" src="https://github.com/user-attachments/assets/a6e4d230-56f6-47d0-93a2-5dd855578196" />
+
+### Vacants
+
+The number of vacants is set in three columns:
+
+| Column | Meaning |
+|---|---|
+| `VB` | vacants before the first competitor |
+| `VE` | one vacant after every N competitors |
+| `VA` | vacants after the last competitor |
+
+<img width="293" height="225" alt="image" src="https://github.com/user-attachments/assets/b33e6a3e-ae75-47ee-a7bf-4da2bf6abe73" />
+
+### Start and Last
+
+Set the `Start` and `Last` values. You can use the integrated [[Drawing tool|Drawing Tool, Vacants]], or e.g. Google Sheets and copy&paste the calculated values.
+
+<img width="408" height="294" alt="image" src="https://github.com/user-attachments/assets/6f31814a-305b-40d4-bb93-5a281f44228d" />
+
+### Drawing
+
+1. Switch to the `Runs` tab and click `Draw options`.
+
+   <img width="796" height="157" alt="image" src="https://github.com/user-attachments/assets/4e9091e7-e058-4694-bee0-a0ba074bb305" />
+
+2. Select a draw method and click `Draw class`. Depending on the selection in the `Class` combobox, a single class or all classes (`--- all ---`) are drawn.
+
+### Manual start order adjustment
+
+To swap the start times of two competitors, select a class and sort the table by the `Start` column (ascending) by clicking its header. Then drag a competitor's row and drop it onto the competitor you want to swap with. Only these two start times are exchanged, all others stay unchanged.
+
+> [!TIP]
+> Dragging works only when the table is sorted by `Start` in ascending order and the filter field is empty.
+
+### Checking warnings
+
+When a single class is selected, the table is sorted by `Start` and the filter field is empty, QE checks and highlights start times:
+
+| Color | Meaning |
+|---|---|
+| 🟥 red | invalid start time: same as the previous competitor, or not on the class start interval (e.g. `10:03` in a class with a 2-minute interval starting at `10:00`) |
+| 🟪 purple | the competitor starts right after another one from the same club (first 3 characters of registration) |
+| 🟩 green line | a gap in the start list (vacant) above or below the competitor, including free slots at the beginning or end of the class |
+
+> [!NOTE]
+> Checks are shown only for classes with a start interval greater than 0.
+>
+> In relays, the start time of the 1st leg is 🟥 red when it differs from the class start time.
+
+[↑ Back to top](#english)
