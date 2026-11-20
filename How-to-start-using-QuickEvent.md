@@ -72,4 +72,4 @@ TJN0601,H10,,Dvořák,Tomáš,,needs rental SI
 
 6. Check warnings
 
-> ! **Info:** Green line indicates vacant or vacants.
+   > ℹ️ **Info:** Green line indicates vacant or vacants.
