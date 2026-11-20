@@ -31,7 +31,7 @@ QuickEvent přiřazuje závodníkům startovní časy losováním. Pro každou k
 
    Startovní časy kategorií, které sdílejí stejný start, si naplánuj v [Drawing Tool](Drawing-Tool,-Vacants).
 
-<!-- screenshot: modul Classes se sloupci pro losování -->
+<img width="636" height="749" alt="image" src="https://github.com/user-attachments/assets/64e01aac-1cfd-415d-8d9f-f5924ef305c1" />
 
 > [!WARNING]
 > S `Interval` = 0 dostanou všichni závodníci stejný startovní čas. QuickEvent se před losováním takové kategorie zeptá na potvrzení (kromě štafet).
@@ -44,7 +44,7 @@ QuickEvent přiřazuje závodníkům startovní časy losováním. Pro každou k
 4. Zvol `Method` a klikni na `Draw class`.
 5. Zkontroluj výsledek: seřaď tabulku podle `Start` a uvidíš [upozornění u startovních časů](#) (stejné časy, stejný oddíl za sebou, vakanty).
 
-<!-- screenshot: panel Draw options -->
+<img width="722" height="425" alt="image" src="https://github.com/user-attachments/assets/ff29c5a7-61ba-4649-b96d-d3de8b6f0f1b" />
 
 ## Losovací metody
 
@@ -146,7 +146,7 @@ QuickEvent assigns start times to competitors by drawing. You choose a draw meth
 
    Use the [Drawing Tool](Drawing-Tool,-Vacants) to plan start times of classes sharing the same start.
 
-<!-- screenshot: Classes module with drawing columns -->
+<img width="636" height="749" alt="image" src="https://github.com/user-attachments/assets/77ffa9cd-5572-4b69-a249-e02d09265286" />
 
 > [!WARNING]
 > With `Interval` = 0 all competitors get the same start time. QuickEvent asks for confirmation before drawing such a class (except relays).
@@ -159,7 +159,7 @@ QuickEvent assigns start times to competitors by drawing. You choose a draw meth
 4. Choose a `Method` and click `Draw class`.
 5. Check the result – sort the table by `Start` to see [start time warnings](#) (duplicate times, same club in a row, vacants).
 
-<!-- screenshot: Draw options panel -->
+<img width="722" height="425" alt="image" src="https://github.com/user-attachments/assets/82372c57-7b7a-48a5-945f-adb815081e40" />
 
 ## Draw methods
 
