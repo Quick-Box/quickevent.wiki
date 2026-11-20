@@ -1,3 +1,5 @@
+# Tips and tricks
+
 **[Česky](#česky)** | **[English](#english)**
 
 | Česky | English |
@@ -111,8 +113,6 @@ Data from spreadsheets (Excel etc.) or text editors can be pasted into QE:
 - Select cells -> right-click -> `Copy`. This is often enough for single columns.
 - Select cells -> right-click -> `Copy special`. You can choose the field and row separators.
 - Right-click any cell -> `Export` -> `CSV`. The export has many more options.
-
-# Tipy a triky / Tips and tricks
 
 ## Sorting with SQLite
 
