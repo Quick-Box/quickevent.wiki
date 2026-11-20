@@ -48,7 +48,7 @@ Fill in the event details used on the diploma in `Event -> Edit event`:
 
 Click `Designer...` next to the **Awards report** selection in the print dialog.
 
-<img width="1111" height="860" alt="image" src="https://github.com/user-attachments/assets/d393e2e5-4498-480e-bafd-c1009e5a62f8" />
+<img width="1113" height="868" alt="image" src="https://github.com/user-attachments/assets/d0fe8cd3-e589-43b6-a388-063d7470f030" />
 
 1. **Page** – choose size (`A4` / `A5`), orientation (`Portrait` / `Landscape`) and optionally a full-page **background** image (PNG, JPG, SVG, BMP).
 2. **Add items**
