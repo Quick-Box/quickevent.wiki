@@ -31,7 +31,7 @@ QuickEvent přiřazuje závodníkům startovní časy losováním. Pro každou k
 
    Startovní časy kategorií, které sdílejí stejný start, si naplánuj v [Drawing Tool](Drawing-Tool,-Vacants).
 
-<img width="636" height="749" alt="image" src="https://github.com/user-attachments/assets/64e01aac-1cfd-415d-8d9f-f5924ef305c1" />
+   <img width="556" height="750" alt="image" src="https://github.com/user-attachments/assets/706335b7-9cd2-4896-9d7c-73e0e92b9f89" />
 
 > [!WARNING]
 > S `Interval` = 0 dostanou všichni závodníci stejný startovní čas. QuickEvent se před losováním takové kategorie zeptá na potvrzení (kromě štafet).
@@ -146,7 +146,7 @@ QuickEvent assigns start times to competitors by drawing. You choose a draw meth
 
    Use the [Drawing Tool](Drawing-Tool,-Vacants) to plan start times of classes sharing the same start.
 
-<img width="636" height="749" alt="image" src="https://github.com/user-attachments/assets/77ffa9cd-5572-4b69-a249-e02d09265286" />
+   <img width="556" height="750" alt="image" src="https://github.com/user-attachments/assets/7ca52efe-44cb-44c8-a39e-d15b014eb01e" />
 
 > [!WARNING]
 > With `Interval` = 0 all competitors get the same start time. QuickEvent asks for confirmation before drawing such a class (except relays).
