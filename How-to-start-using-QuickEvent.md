@@ -23,7 +23,7 @@ Confirm dialog
 
 <img width="305" height="145" alt="image" src="https://github.com/user-attachments/assets/d2c4cd73-710d-4c58-9b19-bcd9cb38152e" />
 
-Both classes and courses should appear.
+Both classes and courses should appear. More information about courses import [[here|OCAD courses import]].
 
 ### 4. Import competitors `File -> Import -> Text file -> Competitors CSV`
 > [!NOTE]
@@ -44,11 +44,20 @@ TJN0601,H10,,Dvořák,Tomáš,,needs rental SI
 
    <img width="340" height="200" alt="image" src="https://github.com/user-attachments/assets/a6e4d230-56f6-47d0-93a2-5dd855578196" />
 
-2. Set number of vacants - theren are three options:
+2. Set number of vacants - there are three options:
    - `VB` - before the start field
    - `VE` - every
    - `VA` - after the start field
 
    <img width="293" height="225" alt="image" src="https://github.com/user-attachments/assets/b33e6a3e-ae75-47ee-a7bf-4da2bf6abe73" />
+
+3. Set `Start` and `Last` values
+
+    You can integrated [[Drawing tool|Drawing Tool, Vacants]]  that sets the values or use e.g. Google tables and copy&paste calculated values.
+
+    <img width="408" height="294" alt="image" src="https://github.com/user-attachments/assets/6f31814a-305b-40d4-bb93-5a281f44228d" />
+
+4. Draw the star tlist
+
 
 
