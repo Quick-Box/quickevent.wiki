@@ -1,9 +1,13 @@
 ![QuickEvent](https://github.com/fvacek/quickbox/blob/master/quickevent/app/quickevent/images/quickevent64.png)
+
 * [Installation](https://github.com/fvacek/quickbox/wiki/Instalace) (in Czech)
 * [Drawing Tool](https://github.com/fvacek/quickbox/wiki/Drawing-Tool,-Vacants)
 * [OCAD courses import](https://github.com/fvacek/quickbox/wiki/OCAD-courses-import)
 * [Event import export backup](https://github.com/fvacek/quickbox/wiki/Event-import,-export-(backup))
 * [FAQ](https://github.com/fvacek/quickbox/wiki/%C4%8Casto-kladen%C3%A9-ot%C3%A1zky,-FAQ) (in Czech)
+
+<img width="934" height="773" alt="image" src="https://github.com/user-attachments/assets/0446d131-7306-4fef-aad6-876201ea9501" />
+
 
 
 
