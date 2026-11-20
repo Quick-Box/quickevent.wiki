@@ -57,7 +57,7 @@ TJN0601,H10,,Dvořák,Tomáš,,needs rental SI
 
     <img width="408" height="294" alt="image" src="https://github.com/user-attachments/assets/6f31814a-305b-40d4-bb93-5a281f44228d" />
 
-4. Draw the star tlist
+4. Draw the startlist
 
 
 
