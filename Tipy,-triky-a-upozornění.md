@@ -1,5 +1,3 @@
-# Tips and tricks
-
 **[Česky](#česky)** | **[English](#english)**
 
 | Česky | English |
