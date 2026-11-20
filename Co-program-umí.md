@@ -1,38 +1,95 @@
-QuickEvent je program, prostřednictvím kterého je možné zvládnout většinu agendy nutné při pořádání závodů (i víceetapových) v orientačním běhu. Vzhledem k provázání s portálem ORIS ([https://oris.orientacnisporty.cz/](https://oris.orientacnisporty.cz/)) prostřednictvím importů a exportů jeho síla vynikne zejména při pořádání závodu v ČR. Program rovněž podporuje importy tratí (sledů kontrol) pro jednotlivé kategorie z programu OCAD ([https://www.ocad.com/en/](https://www.ocad.com/en/)).
-Program lze provozovat buď na samostatném PC nebo na více PC propojených počítačovou sítí, tj. nad stejnými daty může pracovat více organizátorů zároveň. Program lze provozovat na více platformách (OS Windows, Linux).
+**[Česky](#česky)** | **[English](#english)**
 
-Pomocí programu lze provádět zejména následující:
-* Přihlašování a dohlašování závodníků do jednotlivých kategorií před závody a při prezentaci 
-  * možnost importu přihlášených z ORISu
-  * možnost předvyplňování údajů závodníka dle jeho registrace v ORISu
-  * možnost importu rankingu z ORISu
-  * možnost nalézt závodníka dle jeho běžně používaného čipu
-  * možnost přidávat i odebírat závodníky a editovat jejich parametry v jednotlivých etapách závodu
-* Stanovení parametrů jednotlivých kategorií
-  * možnost startu daného pevným časem i "na krabičku"
-  * možnost importu sledů kontrol jednotlivých kategorií z OCAD
-  * možnost volit offsety jednotlivých kategorií a intervaly startů závodníků v nich
-  * možnost graficky řadit jednotlivé kategorie tak, aby byla dodržena pravidla a rovnoměrněji se využil startovací čas
-* Losování časů startů v jednotlivých kategoriích
-  * možnost automatického losování všech nebo jen vybraných kategorií, a to různými metodami
-  * možnost volit počty vakantů v jednotlivých kategoriích, a to na začátku, na konci i mezi již přihlášenými závodníky
-  * možnost ručně upravovat losování (např. při přání závodníků ohledně času startu) metodou drag'n'drop s grafickým zobrazením volných míst, podpora automatické kontroly porušení pravidel (závodníci za sebou ze stejného oddílu)
-  * sledování počtu volných map k dispozici
-  * možnost exportovat výsledné startovky do ORISu
-* Sledování čipů zapůjčených závodníkům v etapě
-  * před závodem se do QE zadají všechny čísla "půjčovacích" čipů do seznamu "půjčovacích" čipů
-  * akustická signalizace při vyčítání čipu, který byl zapůjčen
-* Rozsáhlé možnosti zobrazení a/nebo tisku tiskových sestav v různých fázích závodu pro všechny nebo vybrané kategorie
-  * startovky po kategoriích, po klubech, startovky pro startéry, statistiky závodníků, výsledky po kategoriích, diplomy, ...
-  * automatické tisky průběžných výsledků kategorií podle zvolené strategie
-* Vyčítání čipů v cíli
-  * kontrola správného průchodu kontrolami
-  * automatický tisk mezičasů s průběžným pořadím pro závodníka na termotiskárně (s možností u toho pracovat v jiné části programu)
-  * možnost zobrazení a/nebo tisku i surových dat na vyčteném čipu
-* Podpora pro komentátora v cíli
-* Okno s průběžnými statistikami závodu
-  * Sledování celkového počtu závodníků, závodníků v lese a závodníků v cíli pro jednotlivé kategorie i celkově
-  * Sledování časů nejlepších závodníků v jednotlivých kategoriích a odhad času, za jak dlouho bude možné u jednotlivých kategorií vyhlašovat výsledky
-* Export výsledků s mezičasy do ORISu (i na web)
+---
+
+# Česky
+
+QuickEvent je program, se kterým zvládneš většinu agendy potřebné při pořádání závodů v orientačním běhu, i víceetapových. Díky importům a exportům z portálu [ORIS](https://oris.ceskyorientak.cz/) vynikne hlavně při pořádání závodů v ČR. Umí také importovat tratě (sledy kontrol) pro jednotlivé kategorie z programu [OCAD](https://www.ocad.com/cs/).
+
+Program běží na samostatném PC nebo na více PC propojených sítí, takže nad stejnými daty může pracovat více organizátorů zároveň. Funguje na Windows i Linuxu.
+
+## Co QuickEvent umí
+
+- **Přihlašování a dohlašování závodníků** do kategorií před závodem i při prezentaci
+  - import přihlášených z ORISu
+  - předvyplnění údajů závodníka podle jeho registrace v ORISu
+  - import rankingu z ORISu
+  - vyhledání závodníka podle jeho obvyklého čipu
+  - přidávání a odebírání závodníků a úprava jejich údajů v jednotlivých etapách
+- **Nastavení kategorií**
+  - start v pevný čas i „na krabičku“
+  - import sledů kontrol z OCADu
+  - nastavení offsetů kategorií a startovních intervalů
+  - grafické řazení kategorií tak, aby se dodržela pravidla a rovnoměrně využil startovní čas
+- **Losování startovních časů**
+  - automatické losování všech nebo jen vybraných kategorií různými metodami
+  - nastavení počtu vakantů na začátku, na konci i mezi přihlášenými závodníky
+  - ruční úprava losování (např. podle přání závodníků) přetahováním myší s grafickým zobrazením volných míst a automatickou kontrolou pravidel (závodníci ze stejného oddílu za sebou)
+  - sledování počtu volných map
+  - export startovek do ORISu
+- **Sledování zapůjčených čipů** v etapě
+  - před závodem zadáš do QE čísla všech půjčovacích čipů
+  - při vyčtení zapůjčeného čipu zazní zvukový signál
+- **Tiskové sestavy** v různých fázích závodu pro všechny nebo vybrané kategorie, k zobrazení i tisku
+  - startovky po kategoriích, po oddílech, startovky pro startéry, statistiky závodníků, výsledky po kategoriích, diplomy, ...
+  - automatický tisk průběžných výsledků kategorií podle zvolené strategie
+- **Vyčítání čipů v cíli**
+  - kontrola správného průchodu kontrolami
+  - automatický tisk mezičasů s průběžným pořadím na termotiskárně, zatímco pracuješ v jiné části programu (viz [Tiskárna mezičasů](Receipt-Printer))
+  - zobrazení a tisk surových dat z vyčteného čipu
+- **Podpora pro komentátora** v cíli
+- **Okno s průběžnými statistikami závodu**
+  - celkový počet závodníků, závodníků v lese a v cíli pro jednotlivé kategorie i celkem
+  - časy nejlepších závodníků v kategoriích a odhad, kdy bude možné kategorii vyhlásit
+- **Export výsledků s mezičasy** do ORISu (i na web)
 
 ... a řadu dalších věcí!
+
+[↑ Nahoru](#česky)
+
+---
+
+# English
+
+QuickEvent is a program that handles most of the work needed to organize orienteering events, including multi-stage ones. Thanks to imports and exports from the [ORIS](https://oris.ceskyorientak.cz/) portal it shines especially for events in the Czech Republic. It can also import courses (control sequences) for each class from [OCAD](https://www.ocad.com/en/).
+
+The program runs on a single PC or on several PCs connected over a network, so several organizers can work with the same data at the same time. It runs on Windows and Linux.
+
+## What QuickEvent can do
+
+- **Entries and late entries** of competitors into classes before the event and at registration
+  - import of entries from ORIS
+  - pre-filling competitor data from their ORIS registration
+  - import of ranking from ORIS
+  - finding a competitor by their usual SI card
+  - adding and removing competitors and editing their data in each stage
+- **Class setup**
+  - fixed start times as well as punching start
+  - import of control sequences from OCAD
+  - setting class offsets and start intervals
+  - graphical ordering of classes so the rules are kept and the start time is used evenly
+- **Start time draw**
+  - automatic draw of all or only selected classes using various methods
+  - setting the number of vacants at the start, at the end and between entered competitors
+  - manual draw edits (e.g. on competitors' requests) by drag and drop, with free slots shown graphically and automatic rule checks (competitors from the same club in a row)
+  - tracking of the number of free maps
+  - export of start lists to ORIS
+- **Tracking of rented SI cards** in a stage
+  - before the event, enter the numbers of all rental cards into QE
+  - a sound signal plays when a rented card is read out
+- **Reports** for all or selected classes in different phases of the event, to view or print
+  - start lists by class, by club, start lists for starters, competitor statistics, results by class, diplomas, ...
+  - automatic printing of current class results using the chosen strategy
+- **SI card readout at the finish**
+  - check of the correct control sequence
+  - automatic printing of split times with current ranking on a thermal printer while you work in another part of the program (see [Receipt printer](Receipt-Printer))
+  - viewing and printing of the raw data from the read-out card
+- **Support for the finish commentator**
+- **Window with live event statistics**
+  - total number of competitors, competitors in the forest and at the finish, per class and overall
+  - times of the best competitors in each class and an estimate of when results can be announced
+- **Export of results with split times** to ORIS (and to the web)
+
+... and much more!
+
+[↑ Back to top](#english)
