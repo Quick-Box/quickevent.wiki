@@ -18,6 +18,10 @@
 * [Receipts printing](https://github.com/Quick-Box/quickevent/wiki/Instalace-tisk%C3%A1rny-a-nastaven%C3%AD-tisku-mezi%C4%8Das%C5%AF)
 * [FAQ](https://github.com/fvacek/quickbox/wiki/%C4%8Casto-kladen%C3%A9-ot%C3%A1zky,-FAQ)
 
+## TODO:
+- [ ] Tips and tricks - table with rented cards, sounds, custom receipt (logo + QR code), check punch check, events stats (readout tab), radio control at start, bt reader
+- [ ] Live results - liveresultat/emma/oresults
+
 <img width="935" height="782" alt="image" src="https://github.com/user-attachments/assets/ad146392-49f1-42d2-966c-ef7a53e2ddb0" />
 
 
