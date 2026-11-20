@@ -1,5 +1,5 @@
 # Uživatelská příručka
-![QuickEvent](https://github.com/fvacek/quickbox/blob/master/quickevent/app/quickevent/images/quickevent64.png)
+![QuickEvent](https://raw.githubusercontent.com/Quick-Event/quickbox/main/quickevent/app/quickevent/images/quickevent64.png)
 
 * [[Co program umí]]
 * [[Čipy, mezičasy a trocha základní filozofie programu]]
