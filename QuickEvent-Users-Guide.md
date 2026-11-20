@@ -1,6 +1,7 @@
 ![QuickEvent](https://raw.githubusercontent.com/Quick-Event/quickbox/main/quickevent/app/quickevent/images/quickevent64.png)
 ## Both
 * [Losovací metody pro tvorbu startovky / Startlist draw methods](https://github.com/Quick-Box/quickevent/wiki/cs:-Losovac%C3%AD-metody-pro-tvorbu-startovky,-en:-Startlist-draw-methods)
+* [Basic QuickEvent concepts](https://github.com/Quick-Box/quickevent/wiki/%C4%8Cipy%2C-mezi%C4%8Dasy-a-trocha-z%C3%A1kladn%C3%AD-filozofie-programu)
 * [Tipy a triky / Tips and tricks](https://github.com/Quick-Box/quickevent/wiki/Tipy,-triky-a-upozorn%C4%9Bn%C3%AD)
 
 ## English
@@ -14,7 +15,6 @@
 * [Semi2final - Tool for make final startlist from semifinal results](https://kear.cz/semi2final)
 
 ## Czech
-* [Basic QuickEvent concepts](https://github.com/Quick-Box/quickevent/wiki/%C4%8Cipy%2C-mezi%C4%8Dasy-a-trocha-z%C3%A1kladn%C3%AD-filozofie-programu)
 * [Organising workflow](https://github.com/Quick-Box/quickevent/wiki/Postup-p%C5%99i-po%C5%99%C3%A1d%C3%A1n%C3%AD-z%C3%A1vod%C5%AF)
   * [Zlínská uživatelská příručka](https://docs.google.com/document/d/1W8cPFhdmi7qP76Qv8TkzROivUucRSOzlqyeKix4pB7U/edit)
 * [Installation](https://github.com/fvacek/quickbox/wiki/Instalace)
