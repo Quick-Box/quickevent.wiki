@@ -12,6 +12,15 @@
    <img width="597" height="512" alt="image" src="https://github.com/user-attachments/assets/275f669c-feca-4645-b9f9-45500eb29d5a" />
 
 ### 3. Import or create classes and courses
+Open tab `Classes` and select `Import -> Your format`
+
+<img width="260" height="182" alt="image" src="https://github.com/user-attachments/assets/d6b3ea2e-80ee-489c-b883-2b0d94877e3c" />
+
+Confirm dialog
+
+<img width="305" height="145" alt="image" src="https://github.com/user-attachments/assets/d2c4cd73-710d-4c58-9b19-bcd9cb38152e" />
+
+Both classes and courses should appear.
 
 ### 4. Import competitors `File -> Import -> Text file -> Competitors CSV`
 > [!NOTE]
