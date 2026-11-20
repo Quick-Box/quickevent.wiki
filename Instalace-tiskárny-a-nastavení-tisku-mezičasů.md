@@ -5,12 +5,13 @@
 | [Typy tisku](#typy-tisku) | [Print modes](#print-modes) |
 | [Grafický tisk](#grafický-tisk) | [Graphics printing](#graphics-printing) |
 | [Znakový tisk](#znakový-tisk) | [Character printing](#character-printing) |
+| [Bluetooth tiskárna](#bluetooth-tiskárna) | [Bluetooth printer](#bluetooth-printer) |
 
 ---
 
 # Česky
 
-Návod je zatím jen pro Windows, vyzkoušeno s tiskárnou EPSON TM-T20.
+Návod pro USB tiskárnu je zatím jen pro Windows, vyzkoušeno s tiskárnou EPSON TM-T20. Bluetooth tiskárnu viz [Bluetooth tiskárna](#bluetooth-tiskárna).
 
 Nejdřív nainstaluj ovladač tiskárny.
 
@@ -52,13 +53,48 @@ V QE otevři `Mezičasy -> Tiskárna -> Grafická tiskárna` a vyber tiskárnu z
 > [!TIP]
 > Pokud se místo diakritiky tisknou paznaky, zkus jiné kódování, nebo `ASCII7` (bez diakritiky).
 
+## Bluetooth tiskárna
+
+Bluetooth tiskárna se nastavuje jako [znaková tiskárna](#znakový-tisk), jen se jako `LPT zařízení` zadá její sériový port.
+
+### Linux
+
+Vyzkoušeno s tiskárnou **Cashino PTP-II** na **Ubuntu 20.04**.
+
+1. Spáruj tiskárnu běžným bluetooth nástrojem v systému.
+2. Zjisti adresu (BDADDR) tiskárny:
+   ```bash
+   hcitool scan
+   ```
+   Výstup vypadá např. takto, adresa tiskárny je `DC:0D:30:8F:3A:B8`:
+   ```
+   Scanning ...
+   	DC:0D:30:8F:3A:B8	PTP-II
+   	D4:9D:C0:43:68:C5	[TV] Samsung 7 Series (55)
+   ```
+3. Vytvoř RFCOMM spojení (emulace sériového portu RS-232):
+   ```bash
+   sudo rfcomm connect /dev/rfcomm0 DC:0D:30:8F:3A:B8
+   ```
+   Spojení trvá, dokud příkaz běží. Ukončíš ho `CTRL-C`.
+4. V QE otevři `Mezičasy -> Tiskárna -> Znaková tiskárna` a nastav:
+   - `LPT zařízení`: `/dev/rfcomm0`
+   - `Délka řádku`: `32`
+   - `Kódování textu`: `ASCII7`
+
+### Windows
+
+1. Spáruj bluetooth tiskárnu.
+2. Otevři vlastnosti tiskárny, záložku `Porty`, a zjisti port pro zápis, např. `COM5`.
+3. V QE otevři `Mezičasy -> Tiskárna -> Znaková tiskárna` a do `LPT zařízení` zadej `\\.\COM5`.
+
 [↑ Nahoru](#česky)
 
 ---
 
 # English
 
-This guide is for Windows only so far, tested with an EPSON TM-T20 printer.
+The USB printer guide is for Windows only so far, tested with an EPSON TM-T20 printer. For a bluetooth printer see [Bluetooth printer](#bluetooth-printer).
 
 First install the printer driver.
 
@@ -99,5 +135,40 @@ In QE open `Receipts -> Printer -> Graphics printer` and select the printer from
 
 > [!TIP]
 > If garbage characters are printed instead of diacritics, try another encoding, or `ASCII7` (no diacritics).
+
+## Bluetooth printer
+
+A bluetooth printer is set up as a [character printer](#character-printing), only its serial port is used as the `LPT device`.
+
+### Linux
+
+Tested with a **Cashino PTP-II** printer on **Ubuntu 20.04**.
+
+1. Pair the printer with the standard bluetooth tool of your system.
+2. Find the printer address (BDADDR):
+   ```bash
+   hcitool scan
+   ```
+   The output looks like this, the printer address is `DC:0D:30:8F:3A:B8`:
+   ```
+   Scanning ...
+   	DC:0D:30:8F:3A:B8	PTP-II
+   	D4:9D:C0:43:68:C5	[TV] Samsung 7 Series (55)
+   ```
+3. Set up an RFCOMM connection (RS-232 serial port emulation):
+   ```bash
+   sudo rfcomm connect /dev/rfcomm0 DC:0D:30:8F:3A:B8
+   ```
+   The connection lasts while the command runs. Press `CTRL-C` to hang up.
+4. In QE open `Receipts -> Printer -> Character printer` and set:
+   - `LPT device`: `/dev/rfcomm0`
+   - `Line length`: `32`
+   - `Text encoding`: `ASCII7`
+
+### Windows
+
+1. Pair the bluetooth printer.
+2. Open the printer properties, the `Ports` tab, and find the port used for writing, e.g. `COM5`.
+3. In QE open `Receipts -> Printer -> Character printer` and set `LPT device` to `\\.\COM5`.
 
 [↑ Back to top](#english)
