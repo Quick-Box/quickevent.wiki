@@ -22,6 +22,8 @@ There are two modes:
 
 You can migrate your event from SQLite to Postgres and vice versa whenever you need. Just import (SQLite -> Postgres) or export and import (Postgres -> SQLite) `Event (*.qbe)` file. More details [[here|Event-import,-export-(backup)]].
 
+## Development
+
 ## Useful links:
 * [[How to start using QuickEvent]]
 * [[How to organize IOF event using QuickEvent]]
