@@ -37,13 +37,15 @@ Fill in the event details used on the diploma in `Event -> Edit event`:
      - `RegExp` – POSIX regular expression
      - `Class names` – comma separated list, e.g. `H21,D21`
      - `Doesn't match` – inverts the filter
-4. Confirm – a preview window opens. From there you can `Print`, use `Print preview` or `Export PDF`.
 
-<img width="542" height="298" alt="image" src="https://github.com/user-attachments/assets/1b846a63-06ff-409d-ad36-81bcf533e3f1" />
+   <img width="542" height="298" alt="image" src="https://github.com/user-attachments/assets/1b846a63-06ff-409d-ad36-81bcf533e3f1" />
+
+4. Confirm – a preview window opens. From there you can `Print`, use `Print preview` or `Export PDF`.
 
 <img width="1046" height="807" alt="image" src="https://github.com/user-attachments/assets/b237f2f0-c7af-4aa2-95b0-8a9b6cd4a890" />
 
-> ℹ️ **Relays:** use `Print -> Results -> Awards` in the `Relays` module. The diploma lists the relay name and all its runners.
+> [!NOTE]
+> **Relays:** use `Print -> Results -> Awards` in the `Relays` module. The diploma lists the relay name and all its runners.
 
 ## Creating your own award
 
