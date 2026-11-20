@@ -1,6 +1,7 @@
 ![QuickEvent](https://raw.githubusercontent.com/Quick-Event/quickbox/main/quickevent/app/quickevent/images/quickevent64.png)
 ## Both
 * [Losovací metody pro tvorbu startovky / Startlist draw methods](https://github.com/Quick-Box/quickevent/wiki/Losovac%C3%AD-metody-pro-tvorbu-startovky---Startlist-draw-methods)
+* [Tipy a triky / Tips and tricks](https://github.com/Quick-Box/quickevent/wiki/Tipy,-triky-a-upozorn%C4%9Bn%C3%AD)
 
 ## English
 * [[How to start using QuickEvent]]
