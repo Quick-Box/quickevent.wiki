@@ -8,6 +8,7 @@
 * [OCAD courses import](https://github.com/fvacek/quickbox/wiki/OCAD-courses-import)
 * [Event import export backup](https://github.com/fvacek/quickbox/wiki/Event-import,-export-(backup))
 * [[Services]]
+* [Receipts printing](https://github.com/Quick-Box/quickevent/wiki/Instalace-tisk%C3%A1rny-a-nastaven%C3%AD-tisku-mezi%C4%8Das%C5%AF) (in Czech)
 * [[Printing award diplomas]]
 * [Semi2final - Tool for make final startlist from semifinal results](https://kear.cz/semi2final)
 * [FAQ](https://github.com/fvacek/quickbox/wiki/%C4%8Casto-kladen%C3%A9-ot%C3%A1zky,-FAQ) (in Czech)
