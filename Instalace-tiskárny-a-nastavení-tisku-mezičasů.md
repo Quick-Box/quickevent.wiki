@@ -24,9 +24,11 @@ QuickEvent umí tisknout mezičasy dvěma způsoby:
 | [Grafický tisk](#grafický-tisk) | o něco pomalejší, rozdíl ale není velký | jednoduché |
 | [Znakový tisk](#znakový-tisk) | velmi rychlý, lze nastavit délku řádku | o něco složitější |
 
+Nastavení tiskárny otevřeš v `Soubor -> Nastavení -> Mezičasy`: v části `Nastavení tiskárny` klikni u `Tiskárna` na tlačítko s názvem aktuální tiskárny.
+
 ## Grafický tisk
 
-V QE otevři `Mezičasy -> Tiskárna -> Grafická tiskárna` a vyber tiskárnu ze seznamu. Nic dalšího není potřeba.
+V QE otevři nastavení tiskárny, zvol `Grafická tiskárna` a vyber tiskárnu ze seznamu. Nic dalšího není potřeba.
 
 ## Znakový tisk
 
@@ -44,7 +46,7 @@ V QE otevři `Mezičasy -> Tiskárna -> Grafická tiskárna` a vyber tiskárnu z
 
 ### 2. Nastavení v QE
 
-1. Otevři `Mezičasy -> Tiskárna -> Znaková tiskárna`.
+1. V QE otevři nastavení tiskárny a zvol `Znaková tiskárna`.
 2. Do `LPT zařízení` zadej `\\localhost\GenericTextOnly` (na začátku jsou opravdu dvě zpětná lomítka).
 3. Zaškrtni `Generovat kontrolní znaky pro tiskárnu (escape sekvence)`. Pokud je tiskárna kompatibilní, bude odřezávat lístečky.
 4. Vyber `Kódování textu` `iso8859-2` a typ tiskárny.
@@ -77,7 +79,7 @@ Vyzkoušeno s tiskárnou **Cashino PTP-II** na **Ubuntu 20.04**.
    sudo rfcomm connect /dev/rfcomm0 DC:0D:30:8F:3A:B8
    ```
    Spojení trvá, dokud příkaz běží. Ukončíš ho `CTRL-C`.
-4. V QE otevři `Mezičasy -> Tiskárna -> Znaková tiskárna` a nastav:
+4. V QE otevři nastavení tiskárny, zvol `Znaková tiskárna` a nastav:
    - `LPT zařízení`: `/dev/rfcomm0`
    - `Délka řádku`: `32`
    - `Kódování textu`: `ASCII7`
@@ -86,7 +88,7 @@ Vyzkoušeno s tiskárnou **Cashino PTP-II** na **Ubuntu 20.04**.
 
 1. Spáruj bluetooth tiskárnu.
 2. Otevři vlastnosti tiskárny, záložku `Porty`, a zjisti port pro zápis, např. `COM5`.
-3. V QE otevři `Mezičasy -> Tiskárna -> Znaková tiskárna` a do `LPT zařízení` zadej `\\.\COM5`.
+3. V QE otevři nastavení tiskárny, zvol `Znaková tiskárna` a do `LPT zařízení` zadej `\\.\COM5`.
 
 [↑ Nahoru](#česky)
 
@@ -107,9 +109,11 @@ QuickEvent can print receipts in two ways:
 | [Graphics printing](#graphics-printing) | a bit slower, but not by much | simple |
 | [Character printing](#character-printing) | very fast, line length can be set | a bit more complex |
 
+Open the printer setup in `File -> Settings -> Receipts`: in the `Printer setup` section click the button with the current printer name next to `Printer`.
+
 ## Graphics printing
 
-In QE open `Receipts -> Printer -> Graphics printer` and select the printer from the list. Nothing else is needed.
+In QE open the printer setup, choose `Graphics printer` and select the printer from the list. Nothing else is needed.
 
 ## Character printing
 
@@ -127,7 +131,7 @@ In QE open `Receipts -> Printer -> Graphics printer` and select the printer from
 
 ### 2. Set up QE
 
-1. Open `Receipts -> Printer -> Character printer`.
+1. In QE open the printer setup and choose `Character printer`.
 2. Set `LPT device` to `\\localhost\GenericTextOnly` (yes, two backslashes at the start).
 3. Check `Generate printer control codes (escape sequences)`. If the printer is compatible, it will cut the receipts.
 4. Choose `Text encoding` `iso8859-2` and the printer type.
@@ -160,7 +164,7 @@ Tested with a **Cashino PTP-II** printer on **Ubuntu 20.04**.
    sudo rfcomm connect /dev/rfcomm0 DC:0D:30:8F:3A:B8
    ```
    The connection lasts while the command runs. Press `CTRL-C` to hang up.
-4. In QE open `Receipts -> Printer -> Character printer` and set:
+4. In QE open the printer setup, choose `Character printer` and set:
    - `LPT device`: `/dev/rfcomm0`
    - `Line length`: `32`
    - `Text encoding`: `ASCII7`
@@ -169,6 +173,6 @@ Tested with a **Cashino PTP-II** printer on **Ubuntu 20.04**.
 
 1. Pair the bluetooth printer.
 2. Open the printer properties, the `Ports` tab, and find the port used for writing, e.g. `COM5`.
-3. In QE open `Receipts -> Printer -> Character printer` and set `LPT device` to `\\.\COM5`.
+3. In QE open the printer setup, choose `Character printer` and set `LPT device` to `\\.\COM5`.
 
 [↑ Back to top](#english)
