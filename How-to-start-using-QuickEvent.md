@@ -71,5 +71,8 @@ TJN0601,H10,,Dvořák,Tomáš,,needs rental SI
    > 💡 **Tip:** Dragging works only when the table is sorted by `Start` in ascending order and the filter field is empty.
 
 6. Check warnings
+   There are hihglighted start time check:
+   - red - error, eg.g. same start time eith other competitor
+   - purple - competitors from the same club starting 
 
    > ℹ️ **Info:** Green line indicates vacant or vacants.
