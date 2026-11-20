@@ -26,17 +26,18 @@ You can migrate your event from SQLite to Postgres and vice versa whenever you n
 <img width="236" height="116" alt="image" src="https://github.com/user-attachments/assets/ce04475e-34b9-4feb-b371-638bc460a2b8" />
 
 ## Useful links:
+* [[How to organize IOF event using QuickEvent]]
+* [[Problems with SPORTident USB driver on Windows 11]]
+* [[Services]]
+* [Semi2final - Tool for make final startlist from semifinal results](https://kear.cz/semi2final)
 * [[Developers Guide]]
 * [WishList](https://docs.google.com/spreadsheets/d/1wMTDGIyZrm6GxbnsNBCTqHj5E9Dw-WYKujqbf4Mf4Vc/edit?usp=sharing)
 * [Releases](https://github.com/fvacek/quickbox/releases/)
 * [Other Open Source Implementations](https://github.com/fvacek/quickbox/wiki/Other-open-source-implementations)
 * [[List of events organized using the QuickEvent]]
 * [[Printing of receipts via bluetooth printer]]
-* [[How to organize IOF event using QuickEvent]]
-* [Semi2final - Tool for make final startlist from semifinal results](https://kear.cz/semi2final)
 * [[How to use Qt Styles in QE]]
-* [[Problems with SPORTident USB driver on Windows 11]]
-* [[Services]]
+
 
 České návody:
 * [[Uživatelská příručka|QuickEvent-Users-Guide-CZ]]
