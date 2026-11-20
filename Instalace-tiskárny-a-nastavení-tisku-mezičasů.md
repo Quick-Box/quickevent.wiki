@@ -1,18 +1,103 @@
-Popis je zatím jen pro Windows, vyzkoušeno s tiskárnou typu EPSON TM-T20.
+**[Česky](#česky)** | **[English](#english)**
 
-1. Nainstalujte ovladač tiskárny
-2. QE podporuje dva typy tisku:
-- **grafický tisk** (ve srovnání se znakovým tiskem maličko pomalejší, ale velký rozdíl to není)
-  * pro zprovoznění tisku stačí jen tiskárnu vybrat ze seznamu v záložce Mezičasy / Tiskárna / Grafická tiskárna
-- **znakový tisk** (velice rychlý; je možno nastavit šířku řádku; nastavení je to maličko složitější)
-  * přidejte (ručně) novou tiskárnu do Windows – zvolte, že není v seznamu a chcete ji přidat pomocí ručního nastavení
-  * zvolit port tiskárny: Použít stávající port; vybrat USB001 (Virtuální port tiskárny pro USB)
-  * vybrat výrobce "Generic" a ovladač tiskárny "Generic / Text only" _(možná by šlo vybrat i konkrétní ovladač, ale s tímto to jde také)_
-  * zadejte název tiskárny _(na tom moc nezáleží, můžete ponechat)_
-  * sdílení tiskárny: toto je důležité, vyberte **Sdílet** a zadejte název sdílení třeba **GenericTextOnly** _(v tomto názvu je vhodné nezadávat mezery, diakritiku apod.; umístění a komentář není třeba vyplňovat)_
-  * potvrďte dialog
-  * v QuickEventu v záložce Mezičasy / Tiskárna / Znaková tiskárna zadejte LPT device = "\\\localhost\GenericTextOnly"
-    - na začátku jsou opravdu dvě zpětná lomítka
-  * zaškrtněte Generovat kontrolní znaky pro tiskárnu (escape sekvence) – pokud je tiskárna kompatibilní, zajistí to odřezávání lístečků
-  * vyberte kódování iso8859-2, typ tiskárny a nastavte délku řádku, aby byla využita celá šířka papíru
-    - pokud se vám tisknou paznaky místo diakritiky, zkuste jiné kódování nebo ASCII7 (to je bez diakritiky)
+| Česky | English |
+|---|---|
+| [Typy tisku](#typy-tisku) | [Print modes](#print-modes) |
+| [Grafický tisk](#grafický-tisk) | [Graphics printing](#graphics-printing) |
+| [Znakový tisk](#znakový-tisk) | [Character printing](#character-printing) |
+
+---
+
+# Česky
+
+Návod je zatím jen pro Windows, vyzkoušeno s tiskárnou EPSON TM-T20.
+
+Nejdřív nainstaluj ovladač tiskárny.
+
+## Typy tisku
+
+QuickEvent umí tisknout mezičasy dvěma způsoby:
+
+| Typ | Rychlost | Nastavení |
+|---|---|---|
+| [Grafický tisk](#grafický-tisk) | o něco pomalejší, rozdíl ale není velký | jednoduché |
+| [Znakový tisk](#znakový-tisk) | velmi rychlý, lze nastavit délku řádku | o něco složitější |
+
+## Grafický tisk
+
+V QE otevři `Mezičasy -> Tiskárna -> Grafická tiskárna` a vyber tiskárnu ze seznamu. Nic dalšího není potřeba.
+
+## Znakový tisk
+
+### 1. Přidání tiskárny ve Windows
+
+1. Přidej ve Windows ručně novou tiskárnu: zvol `Tiskárna, kterou chci, není v seznamu` a pak přidání s ručním nastavením.
+2. Port tiskárny: `Použít stávající port` -> `USB001 (Virtuální port tiskárny pro USB)`.
+3. Výrobce `Generic`, ovladač `Generic / Text Only`. Možná by šel vybrat i konkrétní ovladač, ale s tímto to funguje.
+4. Název tiskárny: na něm moc nezáleží, můžeš ho nechat.
+5. Sdílení: vyber **Sdílet** a zadej název sdílení, např. **GenericTextOnly**. Umístění a komentář vyplňovat nemusíš.
+6. Potvrď dialog.
+
+> [!WARNING]
+> Sdílení tiskárny je nutné. V názvu sdílení nepoužívej mezery, diakritiku ani jiné speciální znaky.
+
+### 2. Nastavení v QE
+
+1. Otevři `Mezičasy -> Tiskárna -> Znaková tiskárna`.
+2. Do `LPT zařízení` zadej `\\localhost\GenericTextOnly` (na začátku jsou opravdu dvě zpětná lomítka).
+3. Zaškrtni `Generovat kontrolní znaky pro tiskárnu (escape sekvence)`. Pokud je tiskárna kompatibilní, bude odřezávat lístečky.
+4. Vyber `Kódování textu` `iso8859-2` a typ tiskárny.
+5. Nastav `Délka řádku` tak, aby se využila celá šířka papíru.
+
+> [!TIP]
+> Pokud se místo diakritiky tisknou paznaky, zkus jiné kódování, nebo `ASCII7` (bez diakritiky).
+
+[↑ Nahoru](#česky)
+
+---
+
+# English
+
+This guide is for Windows only so far, tested with an EPSON TM-T20 printer.
+
+First install the printer driver.
+
+## Print modes
+
+QuickEvent can print receipts in two ways:
+
+| Mode | Speed | Setup |
+|---|---|---|
+| [Graphics printing](#graphics-printing) | a bit slower, but not by much | simple |
+| [Character printing](#character-printing) | very fast, line length can be set | a bit more complex |
+
+## Graphics printing
+
+In QE open `Receipts -> Printer -> Graphics printer` and select the printer from the list. Nothing else is needed.
+
+## Character printing
+
+### 1. Add the printer in Windows
+
+1. Add a new printer in Windows manually: choose `The printer that I want isn't listed` and then adding it with manual settings.
+2. Printer port: `Use an existing port` -> `USB001 (Virtual printer port for USB)`.
+3. Manufacturer `Generic`, driver `Generic / Text Only`. A specific driver might work too, but this one works.
+4. Printer name: it does not matter much, you can keep the default.
+5. Sharing: choose **Share** and enter a share name, e.g. **GenericTextOnly**. Location and comment can stay empty.
+6. Confirm the dialog.
+
+> [!WARNING]
+> Sharing the printer is required. Do not use spaces, diacritics or other special characters in the share name.
+
+### 2. Set up QE
+
+1. Open `Receipts -> Printer -> Character printer`.
+2. Set `LPT device` to `\\localhost\GenericTextOnly` (yes, two backslashes at the start).
+3. Check `Generate printer control codes (escape sequences)`. If the printer is compatible, it will cut the receipts.
+4. Choose `Text encoding` `iso8859-2` and the printer type.
+5. Set `Line length` so that the whole paper width is used.
+
+> [!TIP]
+> If garbage characters are printed instead of diacritics, try another encoding, or `ASCII7` (no diacritics).
+
+[↑ Back to top](#english)
