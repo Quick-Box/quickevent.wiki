@@ -5,9 +5,9 @@ Many thanks to Michal Cihar and https://weblate.org/ for free localization hosti
 
 ## About
 **QuickBox is a set of aplications to organize the Orienteering Events.**
-- **QuickEvent** - the **main** and most used application, software for organizing events
-- **QuickShow** - additional Qt GUI app for showing live data on a big screen or TV at the event centre or finish area
-- **QuickHttpd** - additional headless app that publishes start lists and results as HTML pages over HTTP. Runners can then view them on their phones over local Wi-Fi
+- **[[QuickEvent|QuickEvent Users Guide]]** - the **main** and most used application, software for organizing events
+- **[[QuickShow|QuickShow Users Guide]]** - additional Qt GUI app for showing live data on a big screen or TV at the event centre or finish area
+- **[[QuickHttpd|quickhttpd Users Guide]]** - additional headless app that publishes start lists and results as HTML pages over HTTP. Runners can then view them on their phones over local Wi-Fi
 
 Single, multi-day events, relays and teams can be organized currently. Tester feedback is very appreciated, so feel free to organize your trainings or events on our QuickEvent application. Releases are available on the [Releases page](https://github.com/fvacek/quickbox/releases/).
 
@@ -20,17 +20,12 @@ There are two modes:
 <img width="301" height="342" alt="image" src="https://github.com/user-attachments/assets/f7d46755-d0ce-491a-aed3-125df82a6b27" />
 <img width="301" height="342" alt="image" src="https://github.com/user-attachments/assets/a72cb671-516a-4fa7-a937-778e6aa339a6" />
 
-
 You can migrate your event from SQLite to Postgres and vice versa whenever you need. Just import (SQLite -> Postgres) or export and import (Postgres -> SQLite) `Event (*.qbe)` file.
 
 <img width="253" height="166" alt="image" src="https://github.com/user-attachments/assets/d2611164-e583-4abd-8973-1ce1036dd628" />
 <img width="236" height="116" alt="image" src="https://github.com/user-attachments/assets/ce04475e-34b9-4feb-b371-638bc460a2b8" />
 
-
 ## Useful links:
-* [[QuickEvent Users Guide]]
-* [[QuickShow Users Guide]]
-* [[quickhttpd Users Guide]]
 * [[Developers Guide]]
 * [WishList](https://docs.google.com/spreadsheets/d/1wMTDGIyZrm6GxbnsNBCTqHj5E9Dw-WYKujqbf4Mf4Vc/edit?usp=sharing)
 * [Releases](https://github.com/fvacek/quickbox/releases/)
