@@ -1,8 +1,10 @@
-### 1. Set data storage `File -> Connect to database` and start with `Single file` option
+### 1. Install QuickEvent
+
+### 2. Set data storage `File -> Connect to database` and start with `Single file` option
 
    <img width="305" height="340" alt="image" src="https://github.com/user-attachments/assets/6ef8fb2e-0080-49d0-af55-018d0d444d48" />
 
-### 2. Create a new event `Event -> Create event`
+### 3. Create a new event `Event -> Create event`
 
 > [!TIP]
 > When using `ORIS` just click `File -> Import -> ORIS -> Event` and select your event - prefilled create event dialog will show up.
@@ -11,7 +13,7 @@
 
    <img width="597" height="512" alt="image" src="https://github.com/user-attachments/assets/275f669c-feca-4645-b9f9-45500eb29d5a" />
 
-### 3. Import or create classes and courses
+### 4. Import or create classes and courses
 > [!NOTE]
 > When using `ORIS` the classes are automatically imported and courses are needed. Follow the same procedure.
 
@@ -25,7 +27,7 @@ Confirm dialog
 
 Both classes and courses should appear. More information about courses import [[here|OCAD courses import]].
 
-### 4. Import competitors `File -> Import -> Text file -> Competitors CSV`
+### 5. Import competitors `File -> Import -> Text file -> Competitors CSV`
 > [!NOTE]
 > When using `ORIS` the competitors are automatically imported.
 
@@ -39,7 +41,7 @@ TJN0601,H10,,Dvořák,Tomáš,,needs rental SI
 > [!CAUTION]
 > Class name must match with the existing/imported one.
 
-### 5. Draw startlist
+### 6. Draw startlist
 1. Set start interval - on the tab `Classes` fill in `Interval` column with start interval value, e.g. 2 for 2 minutes. For classes with free start (punching start unit) set `0` or leave empty. 
 
    <img width="340" height="200" alt="image" src="https://github.com/user-attachments/assets/a6e4d230-56f6-47d0-93a2-5dd855578196" />
@@ -62,6 +64,12 @@ TJN0601,H10,,Dvořák,Tomáš,,needs rental SI
 
    <img width="796" height="157" alt="image" src="https://github.com/user-attachments/assets/4e9091e7-e058-4694-bee0-a0ba074bb305" />
 
+   Select method of your choice and click `Draw class`. You can draw all classes or single one, it depends on the selection in `Class` combobox (`---all---` in this case).
 
+5. Manually adjust start order
+   To swap the start times of two competitors, select a class and sort the table by the `Start` column (ascending) by clicking its header. Then drag a competitor's row and drop it onto the competitor you want to swap with. The two start times are exchanged; all other start times stay unchanged.
+   > 💡 **Tip:** Dragging works only when the table is sorted by `Start` in ascending order and the filter field is empty.
 
+6. Check warnings
 
+> ! **Info:** Green line indicates vacant or vacants.
