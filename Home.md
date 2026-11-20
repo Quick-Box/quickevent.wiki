@@ -5,9 +5,9 @@ Many thanks to Michal Cihar and https://weblate.org/ for free localization hosti
 
 ## About
 **QuickBox is a set of aplications to organize the Orienteering Events.**
-- QuickEvent - the main application, software for organizing events
-- QuickShow - A Qt GUI app for showing live data on a big screen or TV at the event centre or finish area
-- QuickHttpd - A headless app that publishes start lists and results as HTML pages over HTTP. Runners can then view them on their phones over local Wi-Fi
+- **QuickEvent** - the **main** and most used application, software for organizing events
+- **QuickShow** - additional Qt GUI app for showing live data on a big screen or TV at the event centre or finish area
+- **QuickHttpd** - additional headless app that publishes start lists and results as HTML pages over HTTP. Runners can then view them on their phones over local Wi-Fi
 
 Single, multi-day events, relays and teams can be organized currently. Tester feedback is very appreciated, so feel free to organize your trainings or events on our QuickEvent application. Releases are available on the [Releases page](https://github.com/fvacek/quickbox/releases/).
 
