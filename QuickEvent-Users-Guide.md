@@ -1,6 +1,7 @@
 ![QuickEvent](https://raw.githubusercontent.com/Quick-Event/quickbox/main/quickevent/app/quickevent/images/quickevent64.png)
 
 * [[How to start using QuickEvent]]
+* [[How to organize IOF event using QuickEvent]]
 * [Installation](https://github.com/fvacek/quickbox/wiki/Instalace) (in Czech)
 * [Drawing Tool](https://github.com/fvacek/quickbox/wiki/Drawing-Tool,-Vacants)
 * [OCAD courses import](https://github.com/fvacek/quickbox/wiki/OCAD-courses-import)
