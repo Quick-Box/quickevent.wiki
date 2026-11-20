@@ -17,7 +17,7 @@ You can print award diplomas for the best competitors in each class, using one o
 
 Fill in the event details used on the diploma in `Event -> Edit event`:
 - event name, date and venue
-- `Main referee` and `Director` – their names are printed at the signature lines
+- `Main referee` and `Director` – their names are printed at the signature lines (if used)
 
 <!-- screenshot: Edit event dialog -->
 
