@@ -1,0 +1,4 @@
+- create a new event
+- import competitors
+- import courses
+- draw startlist
