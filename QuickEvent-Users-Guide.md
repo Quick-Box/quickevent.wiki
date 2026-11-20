@@ -1,4 +1,4 @@
-![QuickEvent](https://github.com/fvacek/quickbox/blob/master/quickevent/app/quickevent/images/quickevent64.png)
+![QuickEvent](https://raw.githubusercontent.com/Quick-Event/quickbox/main/quickevent/app/quickevent/images/quickevent64.png)
 
 * [Installation](https://github.com/fvacek/quickbox/wiki/Instalace) (in Czech)
 * [Drawing Tool](https://github.com/fvacek/quickbox/wiki/Drawing-Tool,-Vacants)
