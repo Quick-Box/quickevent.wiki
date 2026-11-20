@@ -23,6 +23,8 @@ There are two modes:
 You can migrate your event from SQLite to Postgres and vice versa whenever you need. Just import (SQLite -> Postgres) or export and import (Postgres -> SQLite) `Event (*.qbe)` file. More details [[here|Event-import,-export-(backup)]].
 
 ## Development
+* [[How to use Qt Styles in QE]]
+* [[Developers Guide]]
 
 ## Useful links:
 * [[How to start using QuickEvent]]
@@ -30,13 +32,11 @@ You can migrate your event from SQLite to Postgres and vice versa whenever you n
 * [[Problems with SPORTident USB driver on Windows 11]]
 * [[Services]]
 * [Semi2final - Tool for make final startlist from semifinal results](https://kear.cz/semi2final)
-* [[Developers Guide]]
 * [WishList](https://docs.google.com/spreadsheets/d/1wMTDGIyZrm6GxbnsNBCTqHj5E9Dw-WYKujqbf4Mf4Vc/edit?usp=sharing)
 * [Releases](https://github.com/fvacek/quickbox/releases/)
 * [Other Open Source Implementations](https://github.com/fvacek/quickbox/wiki/Other-open-source-implementations)
 * [[List of events organized using the QuickEvent]]
 * [[Printing of receipts via bluetooth printer]]
-* [[How to use Qt Styles in QE]]
 
 
 České návody:
