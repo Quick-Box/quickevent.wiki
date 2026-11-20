@@ -1,4 +1,10 @@
 ### 1. Install QuickEvent
+Go to [Releases page](https://github.com/fvacek/quickbox/releases/) or use auto build from main branch (you have to be signed in) in [Actions](https://github.com/Quick-Box/quickevent/actions?query=branch%3Amain). QuickEvent is builded for:
+- Linux
+- Windows
+- MacOS
+
+Unofficial releases are also published at https://quickevent.cz/ with additional descriptions for non-technical users.
 
 ### 2. Set data storage `File -> Connect to database` and start with `Single file` option
 
