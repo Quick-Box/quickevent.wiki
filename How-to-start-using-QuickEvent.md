@@ -12,6 +12,9 @@
    <img width="597" height="512" alt="image" src="https://github.com/user-attachments/assets/275f669c-feca-4645-b9f9-45500eb29d5a" />
 
 ### 3. Import or create classes and courses
+> [!NOTE]
+> When using `ORIS` the classes are automatically imported and courses are needed. Follow the same procedure.
+
 Open tab `Classes` and select `Import -> Your format`
 
 <img width="260" height="182" alt="image" src="https://github.com/user-attachments/assets/d6b3ea2e-80ee-489c-b883-2b0d94877e3c" />
@@ -39,7 +42,13 @@ TJN0601,H10,,Dvořák,Tomáš,,needs rental SI
 ### 5. Draw startlist
 1. Set start interval - on the tab `Classes` fill in `Interval` column with start interval value, e.g. 2 for 2 minutes. For classes with free start (punching start unit) set `0` or leave empty. 
 
-<img width="340" height="200" alt="image" src="https://github.com/user-attachments/assets/a6e4d230-56f6-47d0-93a2-5dd855578196" />
+   <img width="340" height="200" alt="image" src="https://github.com/user-attachments/assets/a6e4d230-56f6-47d0-93a2-5dd855578196" />
 
+2. Set number of vacants - theren are three options:
+   - `VB` - before the start field
+   - `VE` - every
+   - `VA` - after the start field
+
+   <img width="293" height="225" alt="image" src="https://github.com/user-attachments/assets/b33e6a3e-ae75-47ee-a7bf-4da2bf6abe73" />
 
 
