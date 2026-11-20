@@ -26,6 +26,7 @@ You can migrate your event from SQLite to Postgres and vice versa whenever you n
 <img width="236" height="116" alt="image" src="https://github.com/user-attachments/assets/ce04475e-34b9-4feb-b371-638bc460a2b8" />
 
 ## Useful links:
+* [[How to start using QuickEvent]
 * [[How to organize IOF event using QuickEvent]]
 * [[Problems with SPORTident USB driver on Windows 11]]
 * [[Services]]
