@@ -25,7 +25,7 @@ Fill in the event details used on the diploma in `Event -> Edit event`:
 
 ## Printing awards
 
-1. Open the `Competitors` / `Runs` module.
+1. Open the `Runs` tab
 2. Select `Print -> Results -> Current stage awards` (or `N stages awards` for overall results after several stages).
 3. In the dialog set:
    - **Number of places in each class** – how many diplomas per class (default 3)
@@ -38,7 +38,8 @@ Fill in the event details used on the diploma in `Event -> Edit event`:
      - `Doesn't match` – inverts the filter
 4. Confirm – a preview window opens. From there you can `Print`, use `Print preview` or `Export PDF`.
 
-<!-- screenshot: Print awards options dialog -->
+<img width="543" height="294" alt="image" src="https://github.com/user-attachments/assets/5d1d18c9-23c8-4e2e-a5f2-efb8b02cc1d9" />
+
 <!-- screenshot: Awards preview window -->
 
 > ℹ️ **Relays:** use `Print -> Results -> Awards` in the `Relays` module. The diploma lists the relay name and all its runners.
