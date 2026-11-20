@@ -75,9 +75,7 @@ QuickEvent expects SI cards made by SPORTident.
 
 ## Receipts
 
-By _receipts_ (Czech _mezičasy_) QE means **the slips printed from the thermal printer for competitors after their card is read out at the finish**.
-
-Finding a good Czech word for them is surprisingly hard – „výčetky“, „lístky“, „mezičasové lístky“ or a literal „stvrzenky“ / „účtenky“ (and a receipt for running would be a „běženka“, for MTBO a „kolenka“…). None of them is „sexy“ enough. Too bad Jára Cimrman did not care more about orienteering – he would surely have left us a proper term, or at least sent us an industrial poet to help…
+By _receipts_  QE means **the slips printed from the thermal printer for competitors after their card is read out at the finish**.
 
 ## Receipts vs. raw card data
 
