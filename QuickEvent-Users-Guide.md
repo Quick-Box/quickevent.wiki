@@ -5,10 +5,10 @@
 * [Basic QuickEvent concepts](https://github.com/Quick-Box/quickevent/wiki/%C4%8Cipy%2C-mezi%C4%8Dasy-a-trocha-z%C3%A1kladn%C3%AD-filozofie-programu)
 * [Receipts printing](https://github.com/Quick-Box/quickevent/wiki/Instalace-tisk%C3%A1rny-a-nastaven%C3%AD-tisku-mezi%C4%8Das%C5%AF)
 * [Tipy a triky / Tips and tricks](https://github.com/Quick-Box/quickevent/wiki/Tipy,-triky-a-upozorn%C4%9Bn%C3%AD)
+* [[How to organize IOF event using QuickEvent]]
 
 ## English
 
-* [[How to organize IOF event using QuickEvent]]
 * [Drawing Tool](https://github.com/fvacek/quickbox/wiki/Drawing-Tool,-Vacants)
 * [OCAD courses import](https://github.com/fvacek/quickbox/wiki/OCAD-courses-import)
 * [Event import export backup](https://github.com/fvacek/quickbox/wiki/Event-import,-export-(backup))
