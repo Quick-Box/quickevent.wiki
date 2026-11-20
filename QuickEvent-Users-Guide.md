@@ -7,6 +7,7 @@
 * [Event import export backup](https://github.com/fvacek/quickbox/wiki/Event-import,-export-(backup))
 * [[Services]]
 * [[Printing award diplomas]]
+* [Semi2final - Tool for make final startlist from semifinal results](https://kear.cz/semi2final)
 * [FAQ](https://github.com/fvacek/quickbox/wiki/%C4%8Casto-kladen%C3%A9-ot%C3%A1zky,-FAQ) (in Czech)
 
 <img width="935" height="782" alt="image" src="https://github.com/user-attachments/assets/ad146392-49f1-42d2-966c-ef7a53e2ddb0" />
