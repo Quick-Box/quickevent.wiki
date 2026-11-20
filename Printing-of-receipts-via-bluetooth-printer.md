@@ -1,1 +1,1 @@
-Content moved to https://github.com/Quick-Box/quickevent/wiki/Instalace-tisk%C3%A1rny-a-nastaven%C3%AD-tisku-mezi%C4%8Das%C5%AF
+Content moved to another [page](https://github.com/Quick-Box/quickevent/wiki/Instalace-tisk%C3%A1rny-a-nastaven%C3%AD-tisku-mezi%C4%8Das%C5%AF).
