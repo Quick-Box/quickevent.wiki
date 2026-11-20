@@ -5,7 +5,7 @@
 ### 2. Create a new event `Event -> Create event`
 
 > [!TIP]
-> When using `ORIS` just select `File -> Import -> ORIS -> Event` and select you event - prefilled create event dialog will show up.
+> When using `ORIS` just click `File -> Import -> ORIS -> Event` and select you event - prefilled create event dialog will show up.
 
    `Event ID` is mandatory - can use only small letters and has to start with letter, e.g. `quickevent_in_action_261120`. It's name of the scheme in the database.
 
