@@ -11,6 +11,20 @@
 
    <img width="597" height="512" alt="image" src="https://github.com/user-attachments/assets/275f669c-feca-4645-b9f9-45500eb29d5a" />
 
-- import competitors
-- import courses
-- draw startlist
+### 3. Import or create classes and courses
+
+### 4. Import competitors `File -> Import -> Text file -> Competitors CSV`
+> [!NOTE]
+> When using `ORIS` the competitors are automatically imported.
+
+Prepare CSV file that follows recommended `Competitors CSV` format:
+```csv
+Registration (optional),Class,SI (optional),LastName,FirstName (optional),Licence (optional),Note (optional)
+SKP7801,H21,8012345,Novák,Jan,A,
+SKP8552,D21,2034567,Svobodová,Petra,B,late entry
+TJN0601,H10,,Dvořák,Tomáš,,needs rental SI
+```
+> [!IMPORTANT]
+> Class name must match with the existing one.
+
+### 5. Draw startlist
