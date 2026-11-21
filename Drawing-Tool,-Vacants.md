@@ -5,6 +5,8 @@
 * **Equidistant clubs** - Start times are set by random number, clubs are spread equidistantly to avoid starting of two runners from same club in the row.
 * **Randomized equidistant clubs** - Like _Equidistant clubs_, but the result is randomized afterwards. Two runners from same club still do not run in the row after randomization. It is preferred and recommended method.
 
+more details are on [[Startlist draw methods]] page.
+
 ## Gap between classes
 If you need a gap between classes within a start slot, insert some "vacants after". The gap is not visible in the drawing diagram.
 
