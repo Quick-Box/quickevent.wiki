@@ -4,7 +4,7 @@
 Many thanks to Michal Cihar and https://weblate.org/ for free localization hosting. You can contribute [here](https://hosted.weblate.org/projects/quickbox/) - adding a new language or updating/improving actual translation.
 
 ## About
-**QuickBox is a set of aplications to organize the Orienteering Events.**
+**QuickBox is a set of aplications to organize the Orienteering Events.**:
 - **[[QuickEvent|QuickEvent Users Guide]]** - the **main** and most used application, software for organizing events
 - **[[QuickShow|QuickShow Users Guide]]** - additional Qt GUI app for showing live data on a big screen or TV at the event centre or finish area
 - **[[QuickHttpd|quickhttpd Users Guide]]** - additional headless app that publishes start lists and results as HTML pages over HTTP. Runners can then view them on their phones over local Wi-Fi
@@ -23,7 +23,6 @@ There are two modes:
 You can migrate your event from SQLite to Postgres and vice versa whenever you need. Just import (SQLite -> Postgres) or export and import (Postgres -> SQLite) `Event (*.qbe)` file. More details [[here|Event-import,-export-(backup)]].
 
 ## Development
-* [[How to use Qt Styles in QE]]
 * [[Developers Guide]]
 
 ## Useful links:
