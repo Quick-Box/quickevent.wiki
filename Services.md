@@ -4,9 +4,22 @@
 
 # Česky
 
-Služby slouží k napojení na systémy třetích stran, tj. ke vzájemné výměně dat. Najdeš je v panelu `Služby`.
+Služby slouží k napojení na systémy třetích stran, tj. ke vzájemné výměně dat. U aždé služby se po najetí myší na otazník ukáže základní popis.
 
-<img width="741" height="535" alt="image" src="https://github.com/user-attachments/assets/152b1cb0-9d82-426a-954b-7a0bc0f264b8" />
+<img width="372" height="637" alt="image" src="https://github.com/user-attachments/assets/f469e836-8a8d-4e1c-a339-e28d5d14db32" />
+
+Panel se zapíná výběrem `View -> Services`.
+
+<img width="375" height="184" alt="image" src="https://github.com/user-attachments/assets/021f4fe8-43ab-43c9-9dc9-3dad185333f0" />
+
+Zobrazené služby jde omezit pomocí ikony oka - zapne se konfigurační mód a u každé služby jde nastavit jesti se má nebo nemá ukazovat. Nově přidaná služba se vždy ukazuje.
+
+<img width="372" height="649" alt="image" src="https://github.com/user-attachments/assets/3f32837c-3653-4012-bff2-7548f64a68d5" />
+
+Výsledná podoba pak může vypadat například takto:
+
+<img width="370" height="253" alt="image" src="https://github.com/user-attachments/assets/2d38a7bf-ca03-41b5-bb76-2c75cbeae50b" />
+
 
 ## Dostupné služby
 
