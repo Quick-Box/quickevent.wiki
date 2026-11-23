@@ -1,34 +1,85 @@
-![QuickEvent](https://raw.githubusercontent.com/Quick-Event/quickbox/main/quickevent/app/quickevent/images/quickevent64.png)
-## Česky | English
-* [[How to start using QuickEvent]]
-* [Losovací metody pro tvorbu startovky / Startlist draw methods](https://github.com/Quick-Box/quickevent/wiki/Startlist-draw-methods)
-* [Basic QuickEvent concepts](https://github.com/Quick-Box/quickevent/wiki/%C4%8Cipy%2C-mezi%C4%8Dasy-a-trocha-z%C3%A1kladn%C3%AD-filozofie-programu)
-* [Receipts printing](https://github.com/Quick-Box/quickevent/wiki/Instalace-tisk%C3%A1rny-a-nastaven%C3%AD-tisku-mezi%C4%8Das%C5%AF)
-* [Tipy a triky / Tips and tricks](https://github.com/Quick-Box/quickevent/wiki/Tipy,-triky-a-upozorn%C4%9Bn%C3%AD)
-* [[How to organize IOF event using QuickEvent]]
+![QuickEvent](https://raw.githubusercontent.com/Quick-Box/quickevent/main/quickevent/app/quickevent/images/quickevent64.png)
 
-## English
+**[Česky](#česky)** | **[English](#english)**
 
-* [Drawing Tool](https://github.com/fvacek/quickbox/wiki/Drawing-Tool,-Vacants)
-* [OCAD courses import](https://github.com/fvacek/quickbox/wiki/OCAD-courses-import)
-* [Event import export backup](https://github.com/fvacek/quickbox/wiki/Event-import,-export-(backup))
-* [[Services]]
-* [[Printing award diplomas]]
-* [Semi2final - Tool for make final startlist from semifinal results](https://kear.cz/semi2final)
+---
 
-## Czech
-* [Online mezičasy](https://github.com/Quick-Box/quickevent/wiki/Online-mezi%C4%8Dasy-%28OResults%2C-Liveresultat%29)
-* [Organising workflow](https://github.com/Quick-Box/quickevent/wiki/Postup-p%C5%99i-po%C5%99%C3%A1d%C3%A1n%C3%AD-z%C3%A1vod%C5%AF)
-  * [Zlínská uživatelská příručka](https://docs.google.com/document/d/1W8cPFhdmi7qP76Qv8TkzROivUucRSOzlqyeKix4pB7U/edit)
-* [Installation](https://github.com/fvacek/quickbox/wiki/Instalace)
-* [[Specifika při pořádání štafet]]
-* [[Co program umí]]
-* [FAQ](https://github.com/fvacek/quickbox/wiki/%C4%8Casto-kladen%C3%A9-ot%C3%A1zky,-FAQ)
+# Česky
 
-## TODO:
-- [ ] Tips and tricks - table with rented cards, sounds, custom receipt (logo + QR code), check punch check, events stats (readout tab), radio control at start, bt reader
-- [ ] Separated languages and link to the language section, e.g. https://github.com/Quick-Box/quickevent/wiki/Tipy,-triky-a-upozorn%C4%9Bn%C3%AD#%C4%8Desky and https://github.com/Quick-Box/quickevent/wiki/Tipy,-triky-a-upozorn%C4%9Bn%C3%AD#english
+## Uživatelská příručka QuickEventu
 
-<img width="935" height="782" alt="image" src="https://github.com/user-attachments/assets/ad146392-49f1-42d2-966c-ef7a53e2ddb0" />
+### Začínáme
+- [Instalace](Installation): QuickEvent na Windows, Linuxu a macOS, PostgreSQL pro síťový provoz
+- [Začínáme s QuickEventem](Getting-Started): první závod krok za krokem
+- [Základní pojmy](Basic-Concepts): čipy, mezičasy a trocha filozofie programu
 
+### Pořádání závodu
+- [Postup při pořádání závodu](Organizing-an-Event): před závodem, během závodu a po něm
+- [Losovací metody](Startlist-draw-methods): losování startovky, vakanty
+- [Štafety](Relays)
+- [Závod z IOF Eventoru](IOF-Eventor)
+- [Import a export](Import-Export): záloha závodu, tratě z OCADu, startovky a výsledky
+- [Tiskárna mezičasů](Receipt-Printer): USB a Bluetooth termotiskárna
+- [Tisk diplomů](Printing-award-diplomas): včetně návrháře diplomů
 
+### Služby a online výsledky
+- [Služby](Services): napojení na systémy třetích stran
+- [Online výsledky](Online-Results): OResults, liveresultat (EmmaClient)
+
+### Rady a řešení problémů
+- [Tipy a triky](Tips-and-Tricks)
+- [Časté otázky (FAQ)](FAQ)
+- [Známé problémy](Known-Issues#česky): přehled známých a opravených problémů podle verzí
+
+### Další aplikace
+- [QuickShow](QuickShow-Users-Guide): výsledky na velké obrazovce
+- [QuickHttpd](quickhttpd-Users-Guide): výsledky přes webový server
+
+### Další zdroje
+- [Zlínská uživatelská příručka](https://docs.google.com/document/d/1W8cPFhdmi7qP76Qv8TkzROivUucRSOzlqyeKix4pB7U/edit?usp=sharing), děkujeme uživateli [Tomaqa](https://github.com/Tomaqa)
+- [Videonávody](https://www.youtube.com/playlist?list=PLVgDCJ29lrhDWTnzczCUOCi16sydyuD9C) od Vojty Blažka
+- [Výpočet přeboru škol](https://github.com/ok-dobris/TeamResults)
+- [Semi2final](https://kear.cz/semi2final): startovka finále z výsledků semifinále
+- [quickevent.cz](https://quickevent.cz/): neoficiální verze a návody
+
+[↑ Zpět nahoru](#česky)
+
+---
+
+# English
+
+## QuickEvent Users Guide
+
+### Getting started
+- [Installation](Installation): QuickEvent on Windows, Linux and macOS, PostgreSQL for network use
+- [Getting started with QuickEvent](Getting-Started): your first event step by step
+- [Basic concepts](Basic-Concepts): cards, receipts and a bit of the program's philosophy
+
+### Organizing an event
+- [Organizing an event](Organizing-an-Event): before, during and after the event
+- [Draw methods](Startlist-draw-methods): start list draw, vacants
+- [Relays](Relays)
+- [Event from IOF Eventor](IOF-Eventor)
+- [Import and export](Import-Export): event backup, OCAD courses, start lists and results
+- [Receipt printer](Receipt-Printer): USB and Bluetooth thermal printer
+- [Printing award diplomas](Printing-award-diplomas): including the award designer
+
+### Services and online results
+- [Services](Services): integration with third-party systems
+- [Online results](Online-Results): OResults, liveresultat (EmmaClient)
+
+### Tips and troubleshooting
+- [Tips and tricks](Tips-and-Tricks)
+- [FAQ](FAQ)
+- [Known issues](Known-Issues#english): known and fixed issues by version
+
+### Other applications
+- [QuickShow](QuickShow-Users-Guide): results on a big screen
+- [QuickHttpd](quickhttpd-Users-Guide): results via a web server
+
+### More resources
+- [Semi2final](https://kear.cz/semi2final): final start list from semifinal results
+- [quickevent.cz](https://quickevent.cz/): unofficial builds and guides (Czech)
+- Czech only: [Zlín users guide](https://docs.google.com/document/d/1W8cPFhdmi7qP76Qv8TkzROivUucRSOzlqyeKix4pB7U/edit?usp=sharing), [video tutorials](https://www.youtube.com/playlist?list=PLVgDCJ29lrhDWTnzczCUOCi16sydyuD9C)
+
+[↑ Back to top](#english)

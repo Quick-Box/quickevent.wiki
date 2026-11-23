@@ -1,1 +1,4 @@
-Content moved to another [page](https://github.com/Quick-Box/quickevent/wiki/Instalace-tisk%C3%A1rny-a-nastaven%C3%AD-tisku-mezi%C4%8Das%C5%AF).
+> [!IMPORTANT]
+> **Tato stránka byla zrušena.** Aktuální obsah najdeš na stránce [Receipt Printer](Receipt-Printer#bluetooth-tiskárna).
+>
+> **This page is no longer maintained.** The current content is on the [Receipt Printer](Receipt-Printer#bluetooth-printer) page.

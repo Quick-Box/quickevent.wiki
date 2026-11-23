@@ -1,8 +1,28 @@
-## Users guides:
-* [[QuickEvent Users Guide]]  
-* [[QuickShow Users Guide]]  
-* [[QuickHttpd Users Guide|quickhttpd-Users-Guide]]  
+### [Úvod / Home](Home)
 
-## České návody:
-* [[Uživatelská příručka|QuickEvent-Users-Guide-CZ]]  
-* [Zlínská uživatelská příručka](https://docs.google.com/document/d/1W8cPFhdmi7qP76Qv8TkzROivUucRSOzlqyeKix4pB7U/edit?usp=sharing)
+### Česky
+* [Uživatelská příručka](QuickEvent-Users-Guide#česky)
+* [Instalace](Installation#česky)
+* [Začínáme](Getting-Started#česky)
+* [Postup při pořádání](Organizing-an-Event#česky)
+* [Služby](Services#česky)
+* [Tipy a triky](Tips-and-Tricks#česky)
+* [FAQ](FAQ#česky)
+* [Známé problémy](Known-Issues#česky)
+
+### English
+* [Users Guide](QuickEvent-Users-Guide#english)
+* [Installation](Installation#english)
+* [Getting Started](Getting-Started#english)
+* [Organizing an Event](Organizing-an-Event#english)
+* [Services](Services#english)
+* [Tips and Tricks](Tips-and-Tricks#english)
+* [FAQ](FAQ#english)
+* [Known issues](Known-Issues#english)
+
+### Apps
+* [QuickShow](QuickShow-Users-Guide)
+* [QuickHttpd](quickhttpd-Users-Guide)
+
+### Development
+* [Developers Guide](Developers-guide)
