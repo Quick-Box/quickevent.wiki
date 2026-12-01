@@ -53,6 +53,8 @@ Nástroj pro losování ukazuje kategorie jako časovou osu po řádcích (start
 - `Kolize závodníků` zvýrazní kategorie, které startují ve stejnou dobu na stejnou první kontrolu. `Kolize tratí` zvýrazní kategorie na stejné trati. `Zobrazit všechny konflikty` ukáže jejich seznam, kliknutím na konflikt ho najdeš v rozvržení.
 - `Najít` vyhledá kategorii podle názvu.
 - `Uložit` zapíše startovní časy a intervaly všech kategorií zpět do tabulky kategorií.
+- `Zobrazit kategorie pro` zobrazí pouze kategorie pro vybraný start.
+- `Uzamknout intervaly` ja globalní zámek pro délku intervalu.
 
 > [!NOTE]
 > Kategorie bez startovního intervalu se v rozvržení nezobrazí. QuickEvent na to při otevření upozorní.
@@ -216,6 +218,8 @@ The draw tool shows classes on a time line, in rows (start slots / corridors). O
 - `Runners clash` highlights classes starting at the same time to the same first control. `Courses clash` highlights classes on the same course. `Show all conflicts` lists them; click a conflict to find it in the layout.
 - `Find` searches a class by name.
 - `Save` writes start times and intervals of all classes back to the classes table.
+- `Show classes for` show classes only for given start
+- `Lock intervals` is global lock for interval length.
 
 > [!NOTE]
 > Classes without a start interval are not shown in the layout. QuickEvent warns you about it when opening it.
