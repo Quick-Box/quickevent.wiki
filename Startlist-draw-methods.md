@@ -45,7 +45,7 @@ QuickEvent přiřazuje závodníkům startovní časy losováním. Pro každou k
 
 Nástroj pro losování ukazuje kategorie jako časovou osu po řádcích (startovních koridorech). Otevřeš ho v modulu `Kategorie` přes `Upravit → Rozvržení startu kategorií` (`Ctrl+L`).
 
-![Nástroj pro losování](https://cloud.githubusercontent.com/assets/4949019/7281248/a1eb6d80-e928-11e4-85aa-9f912b8b6edc.png)
+<img width="1000" alt="Nástroj pro losování" src="https://github.com/user-attachments/assets/636b68e7-480a-4172-9ae9-84aeb26dcac6" />
 
 - Délka kategorie na ose zahrnuje závodníky i vakanty (`Vak. P`, `Vak. K`, `Vak. Po`, případně `Map` při `Použít všechny mapy`).
 - Kategorii přesuneš tažením myší do jiného řádku nebo na jiné místo. Pravým tlačítkem na kategorii otevřeš `Edit class` a upravíš její nastavení.
@@ -208,7 +208,7 @@ QuickEvent assigns start times to competitors by drawing. You choose a draw meth
 
 The draw tool shows classes on a time line, in rows (start slots / corridors). Open it in the `Classes` module via `Edit → Classes layout` (`Ctrl+L`).
 
-![Draw tool](https://cloud.githubusercontent.com/assets/4949019/7281248/a1eb6d80-e928-11e4-85aa-9f912b8b6edc.png)
+<img width="1000" alt="Draw tool" src="https://github.com/user-attachments/assets/636b68e7-480a-4172-9ae9-84aeb26dcac6" />
 
 - The length of a class on the time line includes competitors and vacants (`VB`, `VE`, `VA`, or `Maps` with `Use all maps`).
 - Drag a class with the mouse to another slot or position. Right-click a class and choose `Edit class` to change its settings.
